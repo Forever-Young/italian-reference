@@ -17,6 +17,7 @@ h1 { text-align: center; text-transform: uppercase; font-size: 1.6rem; border-bo
 h2 { background: var(--soft); border-left: 4px solid var(--accent); padding: .25rem .6rem; margin-top: 2.2rem; }
 h3 { margin-top: 1.6rem; }
 a { color: var(--accent); }
+.ai-note { text-align: center; color: var(--muted); font-size: .85rem; }
 .build-timestamp { text-align: center; color: var(--muted); font-size: .85rem; }
 #TOC, nav#TOC { background: var(--soft); border: 1px solid var(--line); border-radius: .5rem; padding: .5rem 1rem; margin: 1rem 0 2rem; }
 #TOC ul { margin: .2rem 0; padding-left: 1.2rem; }
@@ -48,6 +49,7 @@ main { padding: 1rem 16px 4rem 2rem; min-width: 0; }
 #sidebar .toc-list a { display: block; padding: .22rem .5rem; border-radius: .3rem; color: var(--fg); }
 #sidebar [aria-current="page"] { background: var(--accent); color: #fff; }
 #sidebar.searching .toc-list { display: none; }
+.start.searching .start-toc, .start.searching .start-list { display: none; }
 .toc-scroll { flex: 1; min-height: 0; overflow-y: auto; padding-bottom: 2rem; position: relative; }
 #search { overflow-y: auto; }
 #sidebar:not(.searching) #search { flex: none; }
@@ -91,13 +93,17 @@ main h2:first-of-type { margin-top: .6rem; }
 
 /* Search box in the sidebar */
 #search .pagefind-ui__form { width: 100%; }
-#search .pagefind-ui__search-input { width: 100%; box-sizing: border-box; font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: .4rem; padding: .35rem .6rem; }
 #search .pagefind-ui__form { position: relative; }
-#search .pagefind-ui__search-input:focus { outline: 0; border-color: var(--accent); }
+#search .pagefind-ui__search-input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
 #search .pagefind-ui__search-input { padding-right: 2rem !important; }
-#search .pagefind-ui__search-clear { position: absolute; top: .25rem; right: .3rem; width: 1.7rem; height: 1.7rem; padding: 0 !important; font-size: 0 !important; text-decoration: none !important; border-radius: 50%; background: transparent; border: 0; cursor: pointer; }
+#search .pagefind-ui__search-clear { position: absolute; top: .25rem; right: .3rem; width: 1.7rem; height: 1.7rem; padding: 0 !important; font-size: 0 !important; line-height: 1; text-decoration: none !important; border-radius: 50%; }
 #search .pagefind-ui__search-clear::before { content: "\00d7"; font-size: 1.4rem; line-height: 1.7rem; color: var(--muted); }
 #search .pagefind-ui__search-clear:hover::before, #search .pagefind-ui__search-clear:focus-visible::before { color: var(--fg); }
+.all-search { position: sticky; top: 0; z-index: 5; background: var(--bg); padding-top: .3rem; }
+.all-search #search { max-height: 60vh; margin-bottom: .4rem; }
+.all-search.collapsed .pagefind-ui__drawer { display: none; }
+#search .pagefind-ui__search-input { width: 100%; box-sizing: border-box; font: inherit; color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: .4rem; padding: .35rem .6rem; }
+#search .pagefind-ui__search-clear { font: inherit; background: transparent; border: 0; cursor: pointer; }
 #search .pagefind-ui__results { list-style: none; padding: 0; margin: 0; }
 #search .pagefind-ui__result { margin: 0 0 .9rem; padding: 0 0 .6rem; border-bottom: 1px solid var(--line); }
 #search .pagefind-ui__result-title { margin: 0 0 .2rem; font-size: .92rem; }
@@ -110,10 +116,3 @@ main h2:first-of-type { margin-top: .6rem; }
 h1 .subtitle { display: block; margin-top: .35rem; font-size: .62em; font-weight: 400; text-transform: none; letter-spacing: .02em; color: var(--muted); }
 
 h1.part { font-size: 1.25rem; border-bottom-width: 2px; margin-top: 3rem; }
-.ai-note { text-align: center; color: var(--muted); font-size: .85rem; }
-
-/* Search on the start page and on all.html */
-.start.searching .start-toc, .start.searching .start-list { display: none; }
-.all-search { position: sticky; top: 0; z-index: 5; background: var(--bg); padding-top: .3rem; }
-.all-search #search { max-height: 60vh; margin-bottom: .4rem; }
-.all-search.collapsed .pagefind-ui__drawer { display: none; }

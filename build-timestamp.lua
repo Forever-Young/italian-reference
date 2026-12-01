@@ -15,10 +15,11 @@ function Header(header)
       pandoc.Span({pandoc.Str(sub)}, pandoc.Attr('', {'subtitle'}))
     }
   end
-  local timestamp = assert(os.getenv('ITALIAN_REFERENCE_BUILT_AT'), 'Missing build timestamp')
+  local timestamp = assert(os.getenv('REFERENCE_BUILT_AT'), 'Missing build timestamp')
+  local version = assert(os.getenv('REFERENCE_VERSION'), 'Missing build version')
   return {
     header,
-    pandoc.Div({pandoc.Para({pandoc.Str('Создано: ' .. timestamp)})},
+    pandoc.Div({pandoc.Para({pandoc.Str('Версия ' .. version .. ' · ' .. timestamp)})},
       pandoc.Attr('', {'build-timestamp'}))
   }
 end
