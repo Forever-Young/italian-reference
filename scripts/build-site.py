@@ -204,6 +204,7 @@ def main() -> None:
     # start page
     header = read("site-header.html").replace("@VERSION@", VERSION).replace("@DATE@", BUILT_DATE)
     header = header.replace("@BOOK@", quote(os.environ["REFERENCE_BOOK"], safe=""))
+    header += read("site-projects.html")
     toc = grouped_list(sections, None, "start-list")
     body = f"""{THEME}
 <div class="start">
