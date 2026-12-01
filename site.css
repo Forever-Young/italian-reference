@@ -29,9 +29,9 @@ th, td { border: 1px solid var(--line); padding: .35rem .6rem; text-align: left;
 tbody tr:nth-child(even) { background: var(--soft); }
 header#title-block-header { display: none; }
 .alt { text-align: center; color: var(--muted); font-size: .9rem; margin: 0 0 1.5rem; }
-.projects { position: fixed; z-index: 8; top: 5rem; right: max(1rem, calc((100vw - 78rem) / 2)); width: 11rem; max-height: calc(100vh - 6rem); overflow-y: auto; padding: .55rem .7rem; border: 1px solid var(--line); border-radius: .45rem; background: var(--soft); font-size: .78rem; opacity: .82; }
+.projects { position: fixed; z-index: 8; top: 6.2rem; right: .6rem; box-sizing: border-box; width: 25.6rem; max-width: calc(100vw - 1.2rem); max-height: calc(100vh - 7rem); overflow-y: auto; padding: .75rem 1rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--soft); font-size: .9rem; text-align: center; }
 .projects:hover, .projects:focus-within { opacity: 1; }
-.projects h2 { margin: 0 0 .35rem; padding: 0; border: 0; background: transparent; font-size: .82rem; }
+.projects h2 { margin: 0 0 .35rem; padding: 0; border: 0; background: transparent; font-size: 1rem; text-align: center; }
 .projects ul { list-style: none; margin: 0; padding: 0; }
 .projects li { margin: .12rem 0; }
 .projects a { text-decoration: none; }
