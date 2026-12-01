@@ -16,6 +16,7 @@ mkdir -p "$OUTDIR"
 cp "$ROOT/site.css" "$OUTDIR/site.css"
 cp "$ROOT/$REFERENCE_BOOK.pdf" "$ROOT/$REFERENCE_BOOK.epub" "$OUTDIR/" 2>/dev/null || true
 cp "$ROOT/favicon.svg" "$OUTDIR/"
+cp "$ROOT/og-image.png" "$OUTDIR/" 2>/dev/null || true
 for icon in favicon-48.png apple-touch-icon.png; do
   if [ -f "$ROOT/$icon" ]; then cp "$ROOT/$icon" "$OUTDIR/"; fi
 done

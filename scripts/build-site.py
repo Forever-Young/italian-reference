@@ -102,6 +102,9 @@ def seo_head(title: str, description: str, path: str, noindex: bool = False, kin
     url = BASE_URL + path
     d, t = html.escape(description, quote=True), html.escape(title, quote=True)
     robots = '<meta name="robots" content="noindex, follow">\n' if noindex else ""
+    image = (f'<meta property="og:image" content="{BASE_URL}og-image.png">\n'
+             '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+             if (OUT / "og-image.png").is_file() else "")
     return f"""{robots}<meta name="description" content="{d}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="{kind}">
@@ -110,8 +113,8 @@ def seo_head(title: str, description: str, path: str, noindex: bool = False, kin
 <meta property="og:description" content="{d}">
 <meta property="og:url" content="{url}">
 <meta property="og:locale" content="ru_RU">
-<meta name="twitter:card" content="summary">
-"""
+<meta name="twitter:card" content="{'summary_large_image' if image else 'summary'}">
+{image}"""
 
 
 def document(title: str, body: str, css_class: str = "", seo: str = "") -> str:
