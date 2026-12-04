@@ -2905,6 +2905,31 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Здание, организация | **in, a** | *in banca, in ufficio, a scuola, in chiesa, a teatro, al cinema* |
 | Человек | **da** | *Vado da Maria. Sto dal dottore.* — Иду к Марии. Я у врача. |
 
+### A или in: как выбрать
+
+Главный принцип: **a** — для точки на карте (город, маленький остров), **in** — для территории, внутри которой находишься (страна, регион, большой остров, континент). Предлог один и тот же для «где» и «куда»: *Sono a Roma. Vado a Roma.* — Я в Риме. Еду в Рим. *Sono in Toscana. Vado in Toscana.* — Я в Тоскане. Еду в Тоскану. «Откуда» — всегда *da*: *Torno da Roma, torno dalla Toscana.* — Возвращаюсь из Рима, из Тосканы.
+
+Для мест в городе и в доме общего правила нет, сочетания запоминают целиком. Помогают несколько подсказок.
+
+| Подсказка | Предлог | Пример |
+|---|---|---|
+| Магазины и заведения на *-ia, -eria* | **in** | *in farmacia, in pizzeria, in libreria, in panetteria, in gelateria* — в аптеке, в пиццерии, в книжном, в булочной, в кафе-мороженом |
+| Комнаты | **in** | *in cucina, in camera, in bagno, in salotto* — на кухне, в спальне, в ванной, в гостиной |
+| Транспорт как способ передвижения | **in** | *in treno, in autobus, in macchina, in bici* — поездом, автобусом, на машине, на велосипеде |
+| Природа и открытые места | **in** | *in montagna, in campagna, in spiaggia, in giardino, in piazza* — в горах, за городом, на пляже, в саду, на площади |
+| Работа и учёба | **in, a** | *in ufficio, in banca, in biblioteca* — в офисе, в банке, в библиотеке; но *a scuola, a lezione, al lavoro* — в школе, на уроке, на работе |
+| Дом, сон, еда | **a** | *a casa, a letto, a tavola, a pranzo, a cena* — дома, в постели, за столом, на обеде, на ужине |
+| Развлечения | **a** (часто с артиклем) | *a teatro, al cinema, al bar, al ristorante, al mare, allo stadio* — в театре, в кино, в баре, в ресторане, на море, на стадионе |
+| Пешком, верхом | **a** | *a piedi, a cavallo* — пешком, верхом |
+
+Некоторые пары различаются смыслом:
+
+- *Sono a casa.* — Я дома (у себя). *Resto in casa, fuori piove.* — Остаюсь в доме (не выхожу), на улице дождь.
+- *Abito in centro.* — Я живу в центре (города). *Al centro della piazza c'è una fontana.* — Посреди площади фонтан.
+- *È in ospedale da una settimana.* — Он уже неделю лежит в больнице. *Vado all'ospedale a trovare Giulia.* — Иду в больницу навестить Джулию. Оба варианта встречаются и в одном значении; о пациенте чаще говорят *in ospedale*.
+
+Со временем: *in estate, in inverno* — летом, зимой; с месяцами годятся оба: *a maggio, in maggio* — в мае (*a* чаще в разговоре); с праздниками — *a*: *a Natale, a Pasqua* — на Рождество, на Пасху.
+
 ### Da: «к, у, от, с»
 
 *Da* + человек = «к, у»: *Vado dal medico. Sono dalla nonna.* *Da* + место = «из, от»: *Vengo da Roma. Da qui a lì.* Также *da* = «с (времени)», «в качестве» и «для, чтобы».
@@ -2938,6 +2963,31 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *per strada, in città* | *nella città di Roma* |
 
 *Vado a scuola* — иду в школу (учиться); *Vado alla scuola di Maria* — иду в школу Марии (определённую).
+
+### In или nel: когда нужен артикль
+
+*Nel, nella, nei…* — это тот же *in*, только с артиклем. Выбирать приходится не предлог, а артикль: нужен он или нет.
+
+**Без артикля (*in*)** — когда место названо обобщённо, как тип или привычная обстановка: *in ufficio, in cucina, in banca, in macchina, in Italia, in città* — в офисе, на кухне, в банке, на машине, в Италии, в городе.
+
+**С артиклем (*nel, nella…*)** — когда место конкретное:
+
+| Что делает место конкретным | Без артикля | С артиклем |
+|---|---|---|
+| Определение | *in ufficio* — в офисе | *nell'ufficio del direttore* — в кабинете директора |
+| Притяжательное перед существительным | *in camera* — в спальне | *nella mia camera* — в моей комнате (но *in camera mia* — без артикля) |
+| Прилагательное | *in Italia* — в Италии | *nell'Italia del Sud* — в Южной Италии |
+| Конкретный предмет | *Vado in macchina.* — Еду на машине. | *Ho lasciato le chiavi nella macchina di Luca.* — Я оставил ключи в машине Луки. |
+| Год, век, время с уточнением | *in estate* — летом | *nel 2019, nel Novecento, nell'estate del 2019* — в 2019 году, в XX веке, летом 2019 года |
+
+Кроме того, *nel, nella…* ставят:
+
+- С вещами-вместилищами: *nel cassetto, nella borsa, nel frigo, nella scatola* — в ящике, в сумке, в холодильнике, в коробке.
+- С местами, которые обычно и так идут с артиклем: *nel parco, nel bosco, nel fiume, nel lago* — в парке, в лесу, в реке, в озере.
+- Со странами во множественном числе: *negli Stati Uniti, nei Paesi Bassi, nelle Filippine* — в США, в Нидерландах, на Филиппинах.
+- С некоторыми регионами мужского рода: *nel Lazio, nel Molise* — в Лацио, в Молизе; но обычно *in Piemonte, in Veneto, in Trentino* — в Пьемонте, в Венето, в Трентино.
+
+С городами *nel* не бывает: *a Roma* — в Риме. Артикль появляется, только если у города есть определение (*nella Roma antica* — в Древнем Риме) или артикль входит в название (*all'Aia* — в Гааге).
 
 ### Предлоги с артиклем: больше примеров
 
@@ -2986,6 +3036,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Vado con macchina* | *Vado in macchina* |
 | *Aspetto per te* | *Ti aspetto* |
 | *Dopo di cena* | *Dopo cena* |
+| *In mia camera* | *Nella mia camera / In camera mia* |
+| *Ti amo così molto* | *Ti amo così tanto* |
 
 ### A + инфинитив и di + инфинитив
 
@@ -3986,6 +4038,34 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **troppo** | *troppi libri, troppa fretta* | *troppo caro, mangia troppo* |
 | **poco** | *pochi amici, poca acqua* | *poco bello, dorme poco* |
 | **abbastanza** | *abbastanza soldi* | *abbastanza bene* |
+
+### Molti или tanti: в чём разница
+
+Грамматически *molto* и *tanto* устроены одинаково: перед существительным согласуются (*molti libri, tanti libri*), при глаголе и прилагательном не меняются (*parla molto, parla tanto*). В большинстве фраз они взаимозаменяемы: *Ho molti amici. Ho tanti amici.* — У меня много друзей.
+
+Разница в оттенке и в нескольких конструкциях.
+
+| | **molto** | **tanto** |
+|---|---|---|
+| Оттенок | нейтральный, «много» | эмоциональнее, «так много, столько»; чаще в разговоре |
+| «Столько же, сколько» | нельзя | *Ho tanti libri quanti ne hai tu.* — У меня столько же книг, сколько у тебя. |
+| «Так много, что…» | нельзя | *Ho mangiato tanto che non riesco a muovermi.* — Я так наелся, что не могу пошевелиться. |
+| С *così* | нельзя (*così molto* — ошибка) | *Ti amo così tanto.* — Я тебя так сильно люблю. |
+| Письменная, деловая речь | обычно | реже |
+
+*Tanto* входит во множество устойчивых выражений, где *molto* не подходит:
+
+- *Tanti auguri!* — Поздравляю! / С днём рождения!
+- *Grazie tante!* — Большое спасибо! (иронично — «ну спасибо!»)
+- *Ti voglio tanto bene.* — Я тебя очень люблю (о родных и друзьях).
+- *ogni tanto, di tanto in tanto* — иногда, время от времени.
+- *tanto meglio, tanto peggio* — тем лучше, тем хуже.
+- *Tanto per cambiare.* [разг.] — Для разнообразия (часто иронично: «как обычно»).
+- *Non correre, tanto il treno è già partito.* [разг.] — Не беги, всё равно поезд уже ушёл. (*tanto* = «всё равно, ведь»)
+
+У *molto* свои сочетания: *di molto* — намного (*È migliorato di molto.* — Он сильно улучшился), *molto prima, molto dopo* — задолго до, намного позже (с *tanto* тоже можно, но разговорнее).
+
+В разговоре *tanto* звучит теплее и встречается чаще; в тексте, письме, на работе естественнее *molto*. Если сомневаетесь, *molto* почти всегда подходит, кроме конструкций с *quanto*, *che* и *così*.
 
 ### Mica, proprio, affatto, per niente
 
