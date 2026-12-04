@@ -2882,6 +2882,49 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Предлоги *con, per, tra / fra*** обычно не сливаются: *con il, per la, tra i.* Форма *col* (con + il) и *coi* (con + i) допустима, но редка.
 
+### Как выбрать слитную форму
+
+Отдельного правила для слитных форм нет: сначала выбирают артикль, потом приклеивают к нему предлог. Если артикль выбран верно, слитная форма получится сама.
+
+**Шаг 1. Артикль** (подробно — в разделе об артиклях). Его определяют род, число и **первый звук следующего слова**:
+
+| Следующее слово | М. ед. | М. мн. | Ж. ед. | Ж. мн. |
+|---|---|---|---|---|
+| согласная | il | i | la | le |
+| *s* + согласная, *z, gn, ps, x, y* | lo | gli | la | le |
+| гласная | l' | gli | l' | le |
+
+**Шаг 2. Предлог.** *Di* превращается в *de-*, *in* — в *ne-*; *a, da, su* не меняются. Затем:
+
+- с *il* и *i* предлог просто получает *-l* или *-i*: *al, del, nel; ai, dei, nei* — одна *l*;
+- с остальными артиклями (*lo, la, l', gli, le*) *l* удваивается: *allo, della, nell', agli, sulle*.
+
+**Примеры по шагам:**
+
+| Слово | Артикль | a | di | in |
+|---|---|---|---|---|
+| *treno* (м., согласная) | il / i | al treno, ai treni | del treno, dei treni | nel treno, nei treni |
+| *specchio* (м., *s* + согласная) | lo / gli | allo specchio, agli specchi | dello specchio, degli specchi | nello specchio, negli specchi |
+| *zaino* (м., *z*) | lo / gli | allo zaino, agli zaini | dello zaino, degli zaini | nello zaino, negli zaini |
+| *albergo* (м., гласная) | l' / gli | all'albergo, agli alberghi | dell'albergo, degli alberghi | nell'albergo, negli alberghi |
+| *piazza* (ж., согласная) | la / le | alla piazza, alle piazze | della piazza, delle piazze | nella piazza, nelle piazze |
+| *isola* (ж., гласная) | l' / le | all'isola, alle isole | dell'isola, delle isole | nell'isola, nelle isole |
+
+**Три правила, на которых чаще всего ошибаются:**
+
+1. **Апостроф только в единственном числе.** *dell'amico*, но *degli amici*; *all'amica*, но *alle amiche*. *Gli* и *le* в современном языке не сокращают: *agli occhi, delle ore.*
+2. **Смотрят на слово сразу после артикля**, а не на существительное: *dello studente*, но *del bravo studente*; *degli amici*, но *dei vecchi amici*; *all'ultima fermata*, но *alla prossima fermata*.
+3. **Мужское слово на *s* + согласная или *z* — это *lo / gli*,** значит *dello, allo, nello; degli, agli, negli*: *dello zucchero, negli Stati Uniti, agli zii.*
+
+| Ошибка | Правильно | Почему |
+|---|---|---|
+| *del studente* | *dello studente* | *studente* начинается на *s* + согласная → *lo* |
+| *dei amici* | *degli amici* | мн. ч. мужского рода перед гласной → *gli* |
+| *dell'amici* | *degli amici* | во мн. ч. апострофа нет |
+| *della amica* | *dell'amica* | в ед. ч. перед гласной → *l'* |
+| *ai zii* | *agli zii* | *z* → *gli* |
+| *nel zaino* | *nello zaino* | *z* → *lo* |
+
 ### Когда сливаются
 
 - *Vado al cinema.* — Иду в кино.
