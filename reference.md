@@ -2298,6 +2298,38 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 18. Похожие глаголы (2): речь, знание, восприятие {#похожие-глаголы-2}
 
+### Движение, учёба, бытовые действия и ощущения
+
+**Движение.** *spostare il tavolo* — передвинуть стол. *spostarsi* — подвинуться. *trasferirsi in un’altra città* — переехать в другой город.
+
+**Учёба.** *imparare parole* — учить слова. *studiare storia* — изучать историю. *insegnare storia* — преподавать историю.
+
+**Включить.** *accendere la luce* — включить свет. *mettere della musica* — поставить музыку. *attivare le notifiche* — включить уведомления. *inserire la spina* — вставить вилку в розетку.
+
+**Убрать.** *rimettere a posto i libri* — убрать книги на место. *tirare fuori la chiave* — вынуть ключ. *togliersi il cappotto* — снять пальто.
+
+**Ощущение.** *sentire dolore* — чувствовать боль. *sentirsi meglio* — чувствовать себя лучше.
+
+**Впечатление.** *sembrare stanco* — казаться усталым. *assomigliare al padre* — быть похожим на отца.
+
+### Попытка, ожидание и результат
+
+*Perdere* подходит и для вещи, и для упущенной возможности. *Ho perso le chiavi.* — Я потерял ключи. *Ho perso il treno.* — Я опоздал на поезд.
+
+**Попытка.** *cercare di addormentarsi* — пытаться уснуть. *assaggiare la zuppa* — попробовать суп. *sforzarsi di parlare chiaramente* — стараться говорить ясно.
+
+**Результат.** *è riuscito ad aprire la porta* — удалось открыть дверь. *ottenere un permesso* — получить разрешение.
+
+**Ожидание.** *aspettare l’autobus* — ждать автобус. *sperare in una risposta* — надеяться на ответ. *prevedere un ritardo* — ожидать задержку.
+
+**Деньги.** *vincere una partita* — выиграть матч. *guadagnare cento euro* — заработать сто евро. *ricevere lo stipendio* — получить зарплату.
+
+**Потеря.** *perdere una chiave* — потерять ключ. *perdere il treno* — опоздать на поезд. *avere nostalgia di casa* — скучать по дому.
+
+**Сохранить.** *risparmiare acqua* — экономить воду. *salvare una vita* — спасти жизнь. *salvare un file* — сохранить файл.
+
+**Нехватка и избыток.** *Manca una sedia.* — не хватает одного стула. *C’è una sedia di troppo.* — один стул лишний.
+
 ### Dire, parlare, raccontare
 
 | Глагол | Значение | Пример |
@@ -2424,6 +2456,12 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 # Часть 2. Слова и предлоги {.part}
 
 ## 19. Род и число существительных и прилагательных {#род-и-число}
+
+### Названия жителей, языков и прилагательные национальности
+
+*la Francia* — Франция. *una francese* — француженка. *il francese* — французский язык. *film francesi* — французские фильмы.
+
+Названия жителей, языков и прилагательные пишутся со строчной буквы. Сравните *un film francese* — французский фильм и *due commedie francesi* — две французские комедии.
 
 ### Род
 
@@ -3716,6 +3754,12 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *chi* | кто |
 
 ## 26. Вопросы: che, cosa, quale, quanto {#вопросительные-слова}
+
+### Открытый вопрос и выбор из двух
+
+Сначала решите, известны ли варианты собеседнику. Во второй реплике выбор ограничен двумя книгами.
+
+*Che cosa leggi?* — Что ты читаешь? *Quale dei due libri stai leggendo?* — Какую из двух книг ты читаешь?
 
 ### Вопросительные слова
 
@@ -5161,6 +5205,34 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 37. Ложные друзья переводчика {#ложные-друзья}
 
+### Одно русское слово, несколько переводов
+
+*Una camera* — комната, часто спальня или гостиничный номер. Для комнаты вообще подойдёт *una stanza*. Уточнение после *biglietto* (билет) показывает, куда по нему можно попасть.
+
+**Кусок.** *una fetta di pane* — ломтик хлеба. *un trancio di salmone* — кусок лосося поперёк тушки.
+
+**Комната.** *una camera d’albergo* — номер в гостинице. *un soggiorno* — гостиная.
+
+**Счёт и чек.** *il conto* — счёт в ресторане. *una fattura* — счёт за услуги. *uno scontrino* — кассовый чек.
+
+**Билет.** *un biglietto del treno* — билет на поезд. *un biglietto d’ingresso* — входной билет.
+
+**Время и раз.** *tempo libero* — свободное время. *per la prima volta* — в первый раз.
+
+**Место.** *un punto d’incontro* — место встречи. *un posto vicino al finestrino* — место у окна. *un posto vacante* — вакантное место.
+
+**Работа.** *cercare lavoro* — искать работу. *finire un compito* — закончить задание. *un’opera d’arte* — произведение искусства.
+
+**Дорога.** *la via di casa* — дорога домой. *la strada principale* — главная дорога.
+
+**Язык.** *lingua madre* — родной язык. *punta della lingua* — кончик языка.
+
+**Люди.** *tre persone* — три человека. *un solo popolo* — один народ.
+
+**Встреча.** *un appuntamento dal medico* — запись к врачу. *una riunione di lavoro* — рабочее совещание. *un incontro casuale* — случайная встреча.
+
+**Деньги.** *contanti* — наличные. *spiccioli* — мелочь. *il mio resto* — моя сдача.
+
 ### Русский → итальянский
 
 | Итальянское слово | Похоже на | Значит на самом деле |
@@ -6231,6 +6303,18 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 **Слова:** *il comune* — мэрия; *l'anagrafe* — отдел регистрации жителей; *la questura* — управление полиции, где иностранцам оформляют *il permesso di soggiorno* — вид на жительство; *il codice fiscale* — налоговый номер (нужен почти везде, даже для SIM-карты); *lo sportello* — окошко; *scaduto* — просроченный.
 
+#### От бланка до подтверждения
+
+Бланк заполняют, заявление подают. Подтверждение получения говорит о том, что документы дошли. Для подтверждения оплаты нужен отдельный документ.
+
+**Бланк.** *Dove posso trovare il modulo?* — Где взять бланк?
+
+**Заявление.** *Ho già presentato la domanda.* — Я уже отправил заявление.
+
+**Подтверждение подачи.** *Posso avere una ricevuta di presentazione?* — Можете подтвердить, что получили заявление?
+
+**Подтверждение факта.** *Va bene come prova del pagamento?* — Подойдёт ли это как подтверждение оплаты?
+
 ### Экстренные случаи
 
 | Фраза | Перевод |
@@ -6307,6 +6391,12 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Che cosa significa?* | Что это значит? |
 
 ## 48. Реакции, согласие и мнение {#реакции-и-мнение}
+
+### Как привлечь внимание и выразить эмоцию
+
+Первой репликой начинают разговор. В двух следующих по интонации и продолжению фразы слышно, радуется говорящий или досадует.
+
+*Senti, ho un’idea.* — Слушай, у меня идея. *Ma dai, che bello!* — Ух ты, как здорово! *Ma dai, piove di nuovo!* — Ну вот, опять дождь!
 
 ### Согласие
 
@@ -6562,6 +6652,28 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 - *La macchina si è rotta.* / *Sono rimasto in panne.* — Машина сломалась.
 - *Mi ha fermato la polizia.* — Меня остановила полиция.
 - *Accosta qui.* — Прижмись к обочине здесь.
+
+#### Прокат и устройство машины
+
+*Prendere la patente* — получить права, *prendere una macchina a noleggio* — взять машину напрокат.
+
+**Прокат.** *Posso noleggiare un’auto con il cambio automatico?* — Можно взять напрокат машину с автоматом?
+
+**Коробка передач.** *Sono abituato al cambio manuale.* — Я привык к механической коробке.
+
+**Детали.** *la frizione* — сцепление. *il freno* — тормоз. *lo specchietto retrovisore* — зеркало заднего вида.
+
+#### Дорога, документы и сервис
+
+**На перекрёстке.** *Chi ha la precedenza qui?* — У кого здесь преимущество?
+
+**На дороге.** *divieto di sorpasso* — обгон запрещён. *dare la precedenza* — уступить дорогу.
+
+**Документы.** *contratto di noleggio* — договор аренды. *certificato di assicurazione* — подтверждение страховки.
+
+**Автошкола.** *lezione di guida* — урок вождения. *esame pratico di guida* — экзамен по вождению.
+
+**В сервисе.** *Ho una gomma a terra. Potete ripararla?* — У меня спустило колесо. Вы можете его починить?
 
 ### Пешком, на велосипеде и самокате
 
