@@ -80,3 +80,10 @@ h1 .subtitle { display: block; margin-top: 1.5mm; font-size: 11pt; font-weight: 
 
 h1.part { font-size: 14pt; margin: 0 0 4mm; break-before: page; break-after: avoid; }
 h1.part + div { break-before: avoid; }
+
+/* Diagrams (inline SVG from assets/) */
+figure { margin: 3mm 0; break-inside: avoid; }
+figcaption { font-size: 7.5pt; color: #687786; text-align: center; margin-top: 1mm; }
+svg.diagram { display: block; width: 100%; height: auto; max-height: 200mm; }
+@page landscape { size: A4 landscape; }
+.diagram-wide { page: landscape; }

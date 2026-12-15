@@ -17,3 +17,8 @@ h1 .subtitle { display: block; font-size: 0.7em; font-weight: normal; margin-top
 
 h1.part { font-size: 1.3em; text-align: center; margin: 1.5em 0 0.5em; }
 .ai-note { text-align: center; font-size: 0.8em; color: #687786; }
+
+/* Diagrams (inline SVG from assets/) */
+figure { margin: 1em 0; }
+figcaption { font-size: 0.85em; text-align: center; }
+svg.diagram { display: block; width: 100%; height: auto; }

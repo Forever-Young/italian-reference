@@ -12,7 +12,7 @@ fi
 
 
 mkdir -p "$(dirname "$OUTPUT")"
-pandoc "$INPUT" --from=markdown --lua-filter="$ROOT/build-timestamp.lua" --lua-filter="$ROOT/epub-filter.lua" --to=epub3 \
+pandoc "$INPUT" --from=markdown --lua-filter="$ROOT/build-timestamp.lua" --lua-filter="$ROOT/epub-filter.lua" --lua-filter="$ROOT/inline-svg.lua" --to=epub3 \
   --metadata title="$REFERENCE_TITLE" --metadata lang=ru \
   --toc --toc-depth=2 --split-level=2 --css="$ROOT/epub.css" --output="$OUTPUT"
 echo "Created $OUTPUT"

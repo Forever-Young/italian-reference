@@ -1,0 +1,37 @@
+digraph blood {
+  graph [label=<Линия ведёт от старшего поколения к младшему>, labelloc=b, fontsize=10, fontcolor="#293747", rankdir=TB, nodesep=0.3, ranksep=0.4, fontname="Arial", bgcolor="white", pad=0.2, newrank=true];
+  node  [shape=box, style="rounded", fontname="Arial", fontsize=11, color="#293747", fontcolor="#293747", margin="0.16,0.06"];
+  edge  [color="#293747", arrowhead=none];
+
+  ta [label=<<b>trisavolo</b><br/>прапрадед>];
+  ba [label=<<b>bisnonno /<br/>bisnonna</b><br/>прадед / прабабушка>];
+  ab [label=<<b>nonno /<br/>nonna</b><br/>дедушка / бабушка>];
+  ta2 [label=<<b>prozio /<br/>prozia</b><br/>брат или сестра дедушки или<br/>бабушки>];
+  pa [label=<<b>padre /<br/>madre</b><br/>отец / мать>];
+  ti [label=<<b>zio /<br/>zia</b><br/>дядя / тётя>];
+  yo [label=<<b>io</b><br/>я>, penwidth=2];
+  he [label=<<b>fratello /<br/>sorella</b><br/>брат / сестра>];
+  pr [label=<<b>cugino /<br/>cugina</b><br/>двоюродный брат или сестра>];
+  pr2 [label=<<b>cugino di secondo grado /<br/>cugina di secondo grado</b><br/>троюродный брат или сестра>];
+  hi [label=<<b>figlio /<br/>figlia</b><br/>сын / дочь>];
+  so [label=<<b>il nipote /<br/>la nipote</b><br/>племянник / племянница>];
+  ni [label=<<b>il nipote /<br/>la nipote</b><br/>внук / внучка>];
+  sn [label=<<b>il pronipote /<br/>la pronipote</b><br/>внучатый племянник / внучатая<br/>племянница>];
+  bn [label=<<b>il pronipote /<br/>la pronipote</b><br/>правнук / правнучка>];
+  tn [label=<<b>figlio del mio pronipote in linea diretta</b><br/>праправнук>];
+  pti [label=<<b>il cugino di mio padre</b><br/>двоюродный брат отца>];
+
+  { rank=same; ab; ta2; }
+  { rank=same; pa; ti; pti; }
+  { rank=same; yo; he; pr; pr2; }
+  { rank=same; hi; so; }
+  { rank=same; ni; sn; }
+
+  ta -> ba -> ab -> pa -> yo -> hi -> ni -> bn -> tn;
+  ba -> ta2;
+  ab -> ti;
+  pa -> he;
+  ti -> pr;
+  ta2 -> pti -> pr2;
+  he -> so -> sn;
+}

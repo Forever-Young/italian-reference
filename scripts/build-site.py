@@ -30,7 +30,7 @@ ASSET_V = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in ("site.css", "r
 
 
 def pandoc(md: str, lua: bool = False) -> str:
-    cmd = ["pandoc", "--from=markdown", "--to=html5", "--wrap=none"]
+    cmd = ["pandoc", "--from=markdown", "--to=html5", "--wrap=none", f"--lua-filter={ROOT / 'inline-svg.lua'}"]
     if lua:
         cmd.append(f"--lua-filter={ROOT / 'build-timestamp.lua'}")
     return subprocess.run(cmd, input=md, capture_output=True, text=True, check=True).stdout

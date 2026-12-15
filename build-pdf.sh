@@ -19,6 +19,6 @@ TEMP_HTML="$(mktemp "${TMPDIR:-/tmp}/reference.XXXXXX")"
 trap 'rm -f "$TEMP_HTML"' EXIT
 
 
-pandoc "$INPUT" --from=markdown --lua-filter="$ROOT/build-timestamp.lua" --lua-filter="$ROOT/build-toc.lua" --to=html5 --standalone --metadata title="" --metadata pagetitle="$REFERENCE_TITLE" --metadata lang=ru --css="$ROOT/reference.css" --output="$TEMP_HTML"
+pandoc "$INPUT" --from=markdown --lua-filter="$ROOT/build-timestamp.lua" --lua-filter="$ROOT/build-toc.lua" --lua-filter="$ROOT/inline-svg.lua" --to=html5 --standalone --metadata title="" --metadata pagetitle="$REFERENCE_TITLE" --metadata lang=ru --css="$ROOT/reference.css" --output="$TEMP_HTML"
 weasyprint "$TEMP_HTML" "$OUTPUT"
 echo "Created $OUTPUT"

@@ -1,0 +1,44 @@
+// Родство через брак. Узлы стоят на заданных местах (pos), поэтому neato -n2.
+graph inlaws {
+  graph [label=<Сплошная линия — кровное родство, двойная — брак, пунктир — сваты>, labelloc=b, fontsize=11, fontcolor="#293747", fontname="Arial", bgcolor="white", pad=0.15, splines=true];
+  node  [shape=box, style="rounded", fontname="Arial", fontsize=12, color="#293747", fontcolor="#293747", margin="0.14,0.06"];
+  edge  [color="#293747", fontname="Arial", fontsize=11, fontcolor="#293747"];
+  M [label="", shape=point, width=0.01, height=0.01, pos="616,450!"];
+
+  hp  [pos="281,600!", label=<<b>suocero<br/>suocera</b><br/><font point-size="10">его отец и мать</font><br/>для неё:<br/><b>свёкор, свекровь</b>>];
+  wp  [pos="951,600!", label=<<b>suocero<br/>suocera</b><br/><font point-size="10">её отец и мать</font><br/>для него:<br/><b>тесть, тёща</b>>];
+
+  he  [pos="496,450!", penwidth=2, label=<<b>marito</b><br/>муж>];
+  she [pos="737,450!", penwidth=2, label=<<b>moglie</b><br/>жена>];
+
+  hs  [pos="94,450!",  label=<<b>cognata</b><br/><font point-size="10">его сестра</font><br/>для неё:<br/><b>золовка</b>>];
+  hb  [pos="281,450!", label=<<b>cognato</b><br/><font point-size="10">его брат</font><br/>для неё:<br/><b>деверь</b>>];
+  wb  [pos="951,450!", label=<<b>cognato</b><br/><font point-size="10">её брат</font><br/>для него:<br/><b>шурин</b>>];
+  ws  [pos="1139,450!", label=<<b>cognata</b><br/><font point-size="10">её сестра</font><br/>для него:<br/><b>свояченица</b>>];
+
+  hsh [pos="94,300!",  label=<<b>cognato</b><br/><font point-size="10">муж его сестры</font><br/>для него:<br/><b>зять</b>>];
+  hbw [pos="281,300!", label=<<b>cognata</b><br/><font point-size="10">жена его брата</font><br/>для него:<br/><b>невестка</b>>];
+  wbw [pos="951,300!", label=<<b>cognata</b><br/><font point-size="10">жена её брата</font><br/>для неё:<br/><b>невестка</b>>];
+  wsh [pos="1139,300!", label=<<b>cognato</b><br/><font point-size="10">муж её сестры</font><br/>для него: <b>свояк</b>>];
+
+  son [pos="536,320!", label=<<b>figlio</b><br/>сын>];
+  dau [pos="697,320!", label=<<b>figlia</b><br/>дочь>];
+  sw  [pos="536,180!", label=<<b>nuora</b><br/><font point-size="10">жена сына</font><br/><b>невестка,</b><br/><b>сноха</b>>];
+  dh  [pos="697,180!", label=<<b>genero</b><br/><font point-size="10">муж дочери</font><br/><b>зять</b>>];
+  swp [pos="322,180!", style="rounded,dashed", label=<<font point-size="10">родители невестки</font><br/><b>сват, сватья</b>>];
+  dhp [pos="911,180!", style="rounded,dashed", label=<<font point-size="10">родители зятя</font><br/><b>сват, сватья</b>>];
+
+  hp -- hs; hp -- hb; hp -- he;
+  wp -- she; wp -- wb; wp -- ws;
+
+  hp -- wp [style=dashed];
+  he -- M [color="#293747:#293747"]; M -- she [color="#293747:#293747"];
+  M -- son; M -- dau;
+  hs -- hsh [color="#293747:#293747"];
+  hb -- hbw [color="#293747:#293747"];
+  wb -- wbw [color="#293747:#293747"];
+  ws -- wsh [color="#293747:#293747"];
+  son -- sw [color="#293747:#293747"];
+  dau -- dh [color="#293747:#293747"];
+  sw -- swp [style=dashed]; dh -- dhp [style=dashed];
+}
