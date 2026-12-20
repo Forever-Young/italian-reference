@@ -10,6 +10,10 @@
 
 ## 1. Изъявительное наклонение (Indicativo) {#индикатив}
 
+::: {.drill}
+**Потренироваться:** формы presente и passato prossimo, глаголы на -isc- и неправильные причастия — [drills.f-y.name/it/indicativo](https://drills.f-y.name/it/indicativo).
+:::
+
 ### Названия времён: что чему соответствует
 
 У одного времени в учебниках бывает несколько имён. Ниже — название, которое используется в этом справочнике, другие названия и ближайшие формы в английском, испанском и русском.
@@ -189,6 +193,10 @@
 
 ## 2. Condizionale и «будущее в прошедшем» {#кондиционале}
 
+::: {.drill}
+**Потренироваться:** формы futuro и condizionale, неправильные основы и вежливые просьбы — [drills.f-y.name/it/futuro](https://drills.f-y.name/it/futuro).
+:::
+
 ### Condizionale semplice
 
 Основа та же, что и у *futuro semplice*, но окончания другие:
@@ -273,6 +281,10 @@
 4. **Для «хочу» в магазине** используйте *vorrei*.
 
 ## 3. Сослагательное наклонение (Congiuntivo) {#конгиунтиво}
+
+::: {.drill}
+**Потренироваться:** формы congiuntivo presente, passato и imperfetto — [drills.f-y.name/it/congiuntivo](https://drills.f-y.name/it/congiuntivo).
+:::
 
 ### Что такое congiuntivo
 
@@ -439,6 +451,10 @@ Congiuntivo нужно после слов с оттенком «любой, к�
 
 ## 4. Повелительное наклонение и неличные формы {#императив-и-неличные}
 
+::: {.drill}
+**Потренироваться:** imperativo для tu, Lei и voi, местоимения при нём — [drills.f-y.name/it/imperativo](https://drills.f-y.name/it/imperativo).
+:::
+
 ### Imperativo
 
 | Лицо | parlare | vendere | dormire | finire |
@@ -570,6 +586,10 @@ Gerundio соответствует и русскому деепричастию
 Как глагол встречается в юридических и научных текстах: *la persona richiedente* — подающее заявку лицо.
 
 ## 5. Неправильные глаголы и формы, которые легко перепутать {#неправильные-глаголы}
+
+::: {.drill}
+**Потренироваться:** неправильные формы presente и participio passato — [drills.f-y.name/it/indicativo](https://drills.f-y.name/it/indicativo).
+:::
 
 ### Сильные participi passati
 
@@ -725,6 +745,10 @@ Gerundio соответствует и русскому деепричастию
 - В *congiuntivo imperfetto* и *condizionale*: *parlassero, parlerebbero*.
 
 ## 6. Как выбирать времена прошедшего {#выбор-времён}
+
+::: {.drill}
+**Потренироваться:** passato prossimo или imperfetto — [drills.f-y.name/it/passato](https://drills.f-y.name/it/passato).
+:::
 
 В итальянском четыре «прошедших» времени для разговора и рассказа: *passato prossimo*, *passato remoto*, *imperfetto*, *trapassato prossimo*. Выбор зависит от трёх вопросов: **завершено ли действие**, **видим ли мы его целиком или как фон**, **связано ли оно с настоящим или с неоконченным периодом**. Маркеры времени помогают, но не заменяют контекст.
 
@@ -929,6 +953,10 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ## 7. Avere или essere: выбор вспомогательного глагола {#avere-essere}
 
+::: {.drill}
+**Потренироваться:** avere или essere и согласование причастия — [drills.f-y.name/it/avere-essere](https://drills.f-y.name/it/avere-essere).
+:::
+
 Для всех сложных времён (*passato prossimo, trapassato, futuro anteriore, condizionale composto, congiuntivo passato и trapassato*) нужно выбрать *avere* или *essere*. Ошибка здесь сразу выдаёт иностранца.
 
 ### Основное правило
@@ -1070,6 +1098,10 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ## 8. Модальные глаголы: potere, volere, dovere, sapere {#модальные}
 
+::: {.drill}
+**Потренироваться:** potere, volere, dovere и sapere — [drills.f-y.name/it/modali](https://drills.f-y.name/it/modali).
+:::
+
 ### Potere и sapere: «мочь»
 
 | Глагол | Значение | Пример |
@@ -1188,6 +1220,10 @@ Passato remoto уместен, когда событие **отрезано** о
 4. **Путаница *dovere* и *bisognare*:** *devo* — лично, *bisogna* — безлично.
 
 ## 9. Indicativo, congiuntivo или infinito: выбор {#выбор-наклонения}
+
+::: {.drill}
+**Потренироваться:** indicativo, congiuntivo или infinito — [drills.f-y.name/it/modi](https://drills.f-y.name/it/modi).
+:::
 
 Главное правило: **congiuntivo** употребляется в придаточных после *che*, когда главная часть выражает **мнение, сомнение, желание, эмоцию, необходимость** или условие. **Indicativo** — после слов, которые подчёркивают **факт, уверенность, знание**. **Infinito** — если подлежащее обеих частей **одно и то же**.
 
@@ -1475,6 +1511,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 11. Условные предложения (Periodo ipotetico) {#условные-предложения}
 
+::: {.drill}
+**Потренироваться:** условные предложения трёх типов — [drills.f-y.name/it/se](https://drills.f-y.name/it/se).
+:::
+
 ### Три типа
 
 | Тип | Условие | Следствие | Пример | Перевод |
@@ -1712,6 +1752,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 13. Глаголы-«перевёртыши»: piacere, mancare, servire, bastare {#пьячере}
 
+::: {.drill}
+**Потренироваться:** piacere, mancare, servire и bastare — [drills.f-y.name/it/piacere](https://drills.f-y.name/it/piacere).
+:::
+
 В русском «я люблю книги» — подлежащее «я». В итальянском *Mi piacciono i libri* — буквально «книги нравятся мне»: подлежащее — книги, а тот, кому нравится, стоит в косвенном дополнении (*mi, ti, gli, le, ci, vi, gli*). Глагол согласуется с тем, **что нравится**.
 
 ### Piacere
@@ -1865,6 +1909,27 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Взаимный** | действие друг над другом | *Si amano.* — Они любят друг друга. *Ci scriviamo ogni giorno.* — Мы пишем друг другу каждый день. |
 | **Пассивный** | si passivante | *Si vendono case.* — Продаются дома. |
 | **Безличный** | si impersonale | *Si mangia bene qui.* — Здесь хорошо едят. |
+
+
+### Три способа рассказать об одном событии
+
+Пассив (*Il bicchiere è stato rotto*) в разговоре звучит тяжеловато, его чаще встречают в новостях. Об одном и том же событии обычно рассказывают одним из трёх способов. Выбор показывает, называем ли мы того, кто это сделал.
+
+| Что сообщаем | Конструкция | Пример |
+|---|---|---|
+| **Кто сделал** | подлежащее + глагол | *Luca ha rotto il bicchiere.* — Лука разбил стакан. *L'ho rotto io.* — Это я его разбил. |
+| **Кто-то сделал, неважно кто** | глагол в 3-м лице мн. числа без подлежащего | *Hanno rotto il vetro.* — Стекло разбили. *Hanno chiuso il forno sotto casa.* — Пекарню у дома закрыли. |
+| **Само случилось** | *si* + глагол, согласованный с предметом; в сложных временах — *essere* | *Il bicchiere si è rotto.* — Стакан разбился. *I bicchieri si sono rotti.* — Стаканы разбились. |
+
+**С кем это случилось.** Ко второму и третьему способу можно добавить *mi, ti, gli, le, ci, vi*. Местоимение называет человека, которого событие затронуло:
+
+- *Mi hanno rubato la bici.* — У меня украли велосипед.
+- *Mi si è rotto il telefono.* — У меня сломался телефон.
+- *Le si è rotto un tacco.* — У неё сломался каблук.
+
+Порядок постоянный: сначала *mi / ti / gli…*, потом *si*: *mi si è rotto*, а не *si mi è rotto*. Глагол согласуется с предметом: *mi si è rotta la penna / mi si sono rotti gli occhiali* — у меня сломалась ручка / сломались очки.
+
+Глаголы, которые и так непереходные, обходятся без *si*: *Mi è caduta la chiave.* — У меня упал ключ. *Ci è finito il latte.* — У нас закончилось молоко. *Gli è morto il gatto.* — У него умер кот.
 
 ### Глаголы, которые часто возвратные
 
@@ -2459,6 +2524,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 19. Род и число существительных и прилагательных {#род-и-число}
 
+::: {.drill}
+**Потренироваться:** род существительных и множественное число — [drills.f-y.name/it/genere](https://drills.f-y.name/it/genere).
+:::
+
 ### Названия жителей, языков и прилагательные национальности
 
 *la Francia* — Франция. *una francese* — француженка. *il francese* — французский язык. *film francesi* — французские фильмы.
@@ -2654,6 +2723,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 5. **Использовать *i* для женского:** *le case, не le casi.*
 
 ## 20. Артикли: il / lo / la / l' / un / uno или без артикля? {#артикли}
+
+::: {.drill}
+**Потренироваться:** формы артикля и когда он нужен — [drills.f-y.name/it/articoli](https://drills.f-y.name/it/articoli).
+:::
 
 ### Определённый артикль
 
@@ -2908,6 +2981,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 21. Предлоги и слитные формы (preposizioni articolate) {#слитные-предлоги}
 
+::: {.drill}
+**Потренироваться:** слитные предлоги и выбор a или in — [drills.f-y.name/it/preposizioni-articolate](https://drills.f-y.name/it/preposizioni-articolate).
+:::
+
 ### Таблица слитных форм
 
 Предлоги **a, da, di, in, su** сливаются с определённым артиклем.
@@ -3143,6 +3220,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 22. Местоимения: прямые, косвенные, ударные {#местоимения}
 
+::: {.drill}
+**Потренироваться:** местоимения lo, gli, le и glielo — [drills.f-y.name/it/pronomi](https://drills.f-y.name/it/pronomi).
+:::
+
 ### Таблица
 
 | Лицо | Подлежащее | Прямое (кого, что) | Косвенное (кому) | Ударное (после предлога) |
@@ -3344,6 +3425,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 7. **Для вежливого «Вы»:** *La ringrazio* (с заглавной), *Le scrivo.*
 
 ## 23. Ci и ne: слова без прямого русского аналога {#ci-и-ne}
+
+::: {.drill}
+**Потренироваться:** ci и ne — [drills.f-y.name/it/ci-ne](https://drills.f-y.name/it/ci-ne).
+:::
 
 ### Ci
 
@@ -3652,6 +3737,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 25. Относительные конструкции: che, cui, il quale, chi {#относительные-конструкции}
 
+::: {.drill}
+**Потренироваться:** che, cui, il quale и chi — [drills.f-y.name/it/relativi](https://drills.f-y.name/it/relativi).
+:::
+
 ### Che
 
 **Che** — «который, что», подлежащее или прямое дополнение, **без предлога**, не изменяется:
@@ -3868,6 +3957,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 *Eh? Vero? No? Giusto? Ti piace, no?* — «верно?» В конце вопроса.
 
 ## 27. Сравнения, превосходная степень и прилагательные {#сравнения-и-прилагательные}
+
+::: {.drill}
+**Потренироваться:** сравнения, migliore и meglio — [drills.f-y.name/it/comparativi](https://drills.f-y.name/it/comparativi).
+:::
 
 ### Сравнительная степень
 
@@ -4289,6 +4382,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 30. Предлоги: per, da, a, in, di, su, con, tra / fra {#предлоги}
 
+::: {.drill}
+**Потренироваться:** предлоги per, da, a, in, di и tra — [drills.f-y.name/it/preposizioni](https://drills.f-y.name/it/preposizioni).
+:::
+
 ### Per
 
 | Значение | Пример |
@@ -4469,6 +4566,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 Итальянцу не нужно решать *por* или *para*; а вот *da* (*desde, de, a casa de*) и *a / in* вызывают трудности.
 
 ## 31. Глагол и предлог: учите сочетание целиком {#глагольные-предлоги}
+
+::: {.drill}
+**Потренироваться:** глаголы с предлогами a и di — [drills.f-y.name/it/preposizioni](https://drills.f-y.name/it/preposizioni).
+:::
 
 Предлог после глагола определяется конструкцией. Учите **глагол вместе с предлогом**.
 
@@ -5207,6 +5308,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 37. Ложные друзья переводчика {#ложные-друзья}
 
+::: {.drill}
+**Потренироваться:** ложные друзья — [drills.f-y.name/it/falsi-amici](https://drills.f-y.name/it/falsi-amici).
+:::
+
 ### Одно русское слово, несколько переводов
 
 *Una camera* — комната, часто спальня или гостиничный номер. Для комнаты вообще подойдёт *una stanza*. Уточнение после *biglietto* (билет) показывает, куда по нему можно попасть.
@@ -5492,6 +5597,34 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | L | elle | Z | zeta |
 | M | emme | | |
 
+
+### Как продиктовать слово по буквам {#по-буквам}
+
+Фамилию, адрес или e-mail часто просят продиктовать: *Me lo può dire lettera per lettera?* — Продиктуете по буквам? *Come si scrive?* — Как это пишется? Названия букв женского рода: *la erre, una zeta*. Буквы из заимствований называют так: *j* — *i lunga*, *k* — *cappa*, *w* — *doppia vu*, *x* — *ics*, *y* — *ipsilon* или *i greca*.
+
+Чтобы буквы не перепутали, к ним добавляют название итальянского города: *A come Ancona* — «А, как в Анконе». Обычный набор:
+
+| Буква | Слово | Буква | Слово | Буква | Слово |
+|---|---|---|---|---|---|
+| A | *Ancona* | I | *Imola* | R | *Roma* |
+| B | *Bologna* | L | *Livorno* | S | *Savona* |
+| C | *Como* | M | *Milano* | T | *Torino* |
+| D | *Domodossola* | N | *Napoli* | U | *Udine* |
+| E | *Empoli* | O | *Otranto* | V | *Venezia* |
+| F | *Firenze* | P | *Palermo* | Z | *Zara* |
+| G | *Genova* | Q | *Quarto* | | |
+| H | *hotel* | | | | |
+
+Полезные уточнения при диктовке:
+
+- *con due t / con la doppia t* — с двумя *t*.
+- *e con l'accento* — *e* с ударением; *senza accento* — без ударения.
+- *maiuscola / minuscola* — заглавная / строчная.
+- *tutto attaccato / staccato / con il trattino* — слитно / раздельно / через дефис.
+- *chiocciola* — @; *punto* — точка; *trattino basso* — нижнее подчёркивание.
+
+Примеры: *Rossetti: erre, o, esse, esse, e, ti, ti, i — con due esse e due ti.* — Россетти: *r*, *o*, две *s*, *e*, две *t*, *i*. *Volkova: vu come Venezia, o, elle, cappa, o, vu, a.* — Волкова: *v*, *o*, *l*, *k*, *o*, *v*, *a*. Адрес *anna_ferri@posta.it* диктуют так: *anna, trattino basso, ferri, chiocciola, posta, punto, it*.
+
 ### Гласные
 
 Гласные читаются **чётко**, без редукции: *a, e, i, o, u* всегда произносятся полностью, даже в безударных слогах. *E* и *o* бывают открытыми (è, ò) и закрытыми (é, ó); различие передаётся ударением на письме только в конце слова (*perché, caffè*), в остальных случаях правила произношения нужно запоминать.
@@ -5611,6 +5744,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 Повествование: падение. Вопрос: повышение к концу. Восклицание: резкое падение. *Vieni?* (↗) — *Vieni.* (↘).
 
 ## 40. Правила написания {#правила-написания}
+
+::: {.drill}
+**Потренироваться:** знак ударения и апостроф — [drills.f-y.name/it/ortografia](https://drills.f-y.name/it/ortografia).
+:::
 
 ### Апостроф и усечение
 
@@ -6221,6 +6358,37 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *È buonissimo!* | Очень вкусно! |
 | *Il resto è per lei.* | Сдачу оставьте себе. |
 
+
+### Еда по часам, menù fisso и аперитив
+
+Итальянцы обедают и ужинают позже, чем принято в России; на юге — ещё позже. Часы примерные.
+
+| Еда | Когда | Что это |
+|---|---|---|
+| *la colazione* | 7–9 | сладкий завтрак: *cappuccino e cornetto* — капучино и круассан, часто в баре стоя |
+| *il pranzo* | 12:30–14:30 | обед; в выходные — главная еда дня |
+| *la merenda* | 16–17 | полдник, особенно у детей |
+| *l'aperitivo* | 18–20 | напиток с закусками (*stuzzichini*) перед ужином |
+| *la cena* | 20–21:30 | ужин |
+
+**Меню по порядку.** *L'antipasto* — закуска, *il primo* — первое (паста, ризотто, суп), *il secondo* — второе (мясо или рыба), *il contorno* — гарнир, его заказывают отдельно, *il dolce* — десерт. Заказывать всё не обязательно: *Per me solo un primo.* — Мне только первое.
+
+**Комплексный обед.** *Il menù fisso* или *il menù del giorno* — обед по фиксированной цене, чаще в будни: *primo, secondo, contorno*, иногда вода и кофе.
+
+- *Avete un menù del giorno?* — У вас есть комплексный обед?
+- *Che cosa c'è di primo?* — Что есть на первое?
+- *Il caffè è compreso?* — Кофе входит в стоимость?
+
+**Бар.** Кофе у стойки (*al banco*) дешевле, чем за столиком (*al tavolo*). Во многих барах сначала платят на кассе и с чеком (*lo scontrino*) идут к стойке. *Un caffè* — это эспрессо; капучино после обеда заказывают редко.
+
+**Счёт.** *Il coperto* — плата за хлеб и сервировку с человека, её указывают в меню; иногда в счёт входит и *il servizio*, обслуживание.
+
+- *Possiamo pagare separatamente?* — Можно заплатить раздельно?
+- *Facciamo alla romana.* — Платим каждый поровну.
+- *Offro io.* — Я угощаю. *Questo giro lo offro io.* — Этот круг напитков за мной.
+
+Чаевые (*la mancia*) не обязательны: обычно округляют сумму или оставляют мелочь.
+
 ### Магазин
 
 | Фраза | Перевод |
@@ -6231,6 +6399,21 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Lo prendo.* | Беру. |
 | *Do un'occhiata.* | Просто смотрю. |
 | *Faccio un po' di spesa.* | Покупаю продукты. |
+
+
+### Одежда: размер, примерка, возврат
+
+Размер одежды — *la taglia*, размер обуви — *il numero*. Итальянские размеры не совпадают ни с российскими, ни с размерами других стран Европы, поэтому надёжнее смотреть таблицу размеров (*la tabella delle taglie*).
+
+- *Che taglia porta?* — Какой у вас размер? *Che numero porta?* — Какой у вас размер обуви?
+- *Ce l'ha in una taglia più grande / più piccola?* — Есть на размер больше / меньше? *E in un altro colore?* — А другого цвета?
+- *Dove sono i camerini?* — Где примерочные?
+- *Mi sta grande / piccolo / stretto / bene.* — Мне велико / мало / тесно / хорошо сидит. Глагол согласуется с вещью, как *piacere*: *I pantaloni mi stanno lunghi.* — Брюки мне длинны.
+- *Me lo può incartare? È un regalo.* — Упакуете? Это подарок.
+- *Tenga lo scontrino per il cambio.* — Сохраните чек для обмена.
+- *Entro quando si può cambiare?* — До какого срока можно обменять?
+- *Mi restituite i soldi o mi date un buono?* — Мне вернут деньги или дадут ваучер? *Il buono* — купон на эту сумму в том же магазине. Многие магазины только меняют вещь, деньги не возвращают.
+- *I saldi* — распродажа: зимняя с начала января, летняя с начала июля.
 
 ### Транспорт и дорога
 
@@ -6265,6 +6448,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Un attimo, glielo passo.* | Минутку, передаю. |
 | *Richiamo più tardi.* | Перезвоню позже. |
 | *Non ti sento.* | Не слышу тебя. |
+| *Me lo può dire lettera per lettera?* | Продиктуете по буквам? Названия букв и формулы вроде *A come Ancona* — в [разделе 39](#по-буквам). |
 
 ### Работа
 
