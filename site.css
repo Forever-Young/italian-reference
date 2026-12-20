@@ -133,3 +133,6 @@ figcaption { font-size: .85em; text-align: center; opacity: .75; margin-top: .4e
 svg.diagram { display: block; width: 100%; height: auto; background: #fff; border-radius: 8px; }
 .diagram-wide { overflow-x: auto; }
 .diagram-wide svg.diagram { min-width: 820px; }
+
+.drill { border-left: 4px solid var(--line); padding: .1rem 1rem; margin: 1rem 0; font-size: .95rem; }
+.drill p { margin: .45rem 0; }

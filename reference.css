@@ -87,3 +87,6 @@ figcaption { font-size: 7.5pt; color: #687786; text-align: center; margin-top: 1
 svg.diagram { display: block; width: 100%; height: auto; max-height: 200mm; }
 @page landscape { size: A4 landscape; }
 .diagram-wide { page: landscape; }
+
+.drill { border-left: 2.5pt solid #cbd4de; padding: 1pt 5pt; margin: 2mm 0 3mm; font-size: 9pt; break-inside: avoid; }
+.drill p { margin: 0; }

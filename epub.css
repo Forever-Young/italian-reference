@@ -22,3 +22,5 @@ h1.part { font-size: 1.3em; text-align: center; margin: 1.5em 0 0.5em; }
 figure { margin: 1em 0; }
 figcaption { font-size: 0.85em; text-align: center; }
 svg.diagram { display: block; width: 100%; height: auto; }
+
+.drill { border-left: 4px solid #cbd4de; padding: 0 0.6em; margin: 0.8em 0; }
