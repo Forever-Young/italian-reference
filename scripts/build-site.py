@@ -90,7 +90,9 @@ THEME = read("site-theme.html")
 
 def meta_description(fragment: str, limit: int = 155) -> str:
     """First paragraph of a section as plain text, cut at a word boundary."""
-    m = re.search(r"<p[ >].*?</p>", fragment, re.S)
+    # Skip side blocks (drill links and the like): they are not the section's text.
+    body = re.sub(r'<div class="(?:drill|ai-note)">.*?</div>', "", fragment, flags=re.S)
+    m = re.search(r"<p[ >].*?</p>", body, re.S)
     text = html.unescape(re.sub(r"<[^>]+>", "", m.group(0))) if m else ""
     text = re.sub(r"\s+", " ", text).strip()
     if len(text) <= limit:
@@ -246,7 +248,8 @@ def main() -> None:
 
     for idx, ((_, n, _, _), frag) in enumerate(zip(sections, fragments)):
         frag = retarget(frag, page_name(n))
-        frag = frag.replace("<h2 ", '<h2 data-pagefind-meta="title" ', 1)
+        # The section title is the page's main heading on its own page.
+        frag = re.sub(r"<h2 ([^>]*)>(.*?)</h2>", r'<h1 class="section-title" data-pagefind-meta="title" \1>\2</h1>', frag, count=1, flags=re.S)
         (OUT / page_name(n)).write_text(section_page(sections, idx, frag), encoding="utf-8")
 
     # Index italicized and bold examples in the target language
