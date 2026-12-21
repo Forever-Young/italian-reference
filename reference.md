@@ -2778,7 +2778,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Артикль с притяжательными
 
-С притяжательными артикль **обязателен**, кроме единственного числа родственников: *il mio libro*, *la mia casa*, *i miei amici*, **но** *mia madre*, *mio fratello*, *tuo padre*. Исключения: *il mio papà, la mia mamma* (разговорные формы), *i miei genitori, le mie sorelle* (мн. число), *il mio fratellino* (уменьшительное), *la nostra zia*.
+С притяжательными артикль **обязателен**, кроме единственного числа родственников: *il mio libro*, *la mia casa*, *i miei amici*, **но** *mia madre*, *mio fratello*, *tuo padre*, *nostra zia* (наша тётя). Исключения: *il mio papà, la mia mamma* (разговорные формы), *i miei genitori, le mie sorelle* (мн. число), *il mio fratellino* (уменьшительное).
 
 ### Артикль с именами и фамилиями
 
