@@ -90,3 +90,4 @@ svg.diagram { display: block; width: 100%; height: auto; max-height: 200mm; }
 
 .drill { border-left: 2.5pt solid #cbd4de; padding: 1pt 5pt; margin: 2mm 0 3mm; font-size: 9pt; break-inside: avoid; }
 .drill p { margin: 0; }
+h3[data-level]::after { content: attr(data-level); margin-left: 2mm; padding: 0.2mm 1.2mm; border: 0.5pt solid #9cc3dd; border-radius: 1mm; color: #287eb5; font-size: 7pt; font-weight: 600; }

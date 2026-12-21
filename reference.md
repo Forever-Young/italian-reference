@@ -3,6 +3,8 @@
 ::: {.ai-note}
 Справочник подготовлен с помощью искусственного интеллекта и может содержать ошибки: носитель языка текст не проверял. Об ошибках можно сообщить на сайте справочника [italian.f-y.name](https://italian.f-y.name/) или [письмом](mailto:support+italian@f-y.name).
 
+Метка у подраздела — примерный уровень, с которого он пригодится: A1 и A2 — начальный, B1 и B2 — средний, C1 — высокий. Это ориентир, а не граница.
+
 Упражнения к справочнику с проверкой ответа: [drills.f-y.name/it](https://drills.f-y.name/it/).
 :::
 
@@ -33,7 +35,7 @@
 
 **Где смотреть дальше:** условное наклонение — [раздел 2](#кондиционале); сослагательное — [раздел 3](#конгиунтиво); выбор между временами прошедшего — [раздел 6](#выбор-времён); вспомогательный глагол — [раздел 7](#avere-essere).
 
-### Presente
+### Presente {level=A1}
 
 Используется для настоящего, привычек, общих истин — и **очень часто для ближайшего будущего** (*Domani parto.* — Завтра уезжаю). Окончания:
 
@@ -75,7 +77,7 @@
 
 **Presente с da:** *Studio italiano da due anni.* — Я изучаю итальянский (уже) два года. Русский тоже использует настоящее, а вот английский требует *have been studying*, испанский — *llevo dos años estudiando* или *estudio… desde hace*. Подробнее о *da* — [раздел 33](#время-и-срок).
 
-### Passato prossimo
+### Passato prossimo {level=A2}
 
 Образуется из **presente вспомогательного глагола** (*avere* или *essere*) и **participio passato**: *ho parlato, sono andato*. Какой вспомогательный выбрать — [раздел 7](#avere-essere).
 
@@ -100,7 +102,7 @@
 
 Русским: итальянское *passato prossimo* соответствует и «сделал», и «делал», когда глагол единичного действия. Привычку и фон передаёт *imperfetto*.
 
-### Passato remoto
+### Passato remoto {level=B2}
 
 Форма литературного рассказа и разговорной речи юга Италии. Для иностранца важно **узнавать** его (книги, газеты, история, сказки) и **образовывать** редко: в разговоре безопасно использовать *passato prossimo*.
 
@@ -121,7 +123,7 @@
 
 Отличие от русского: русский «сказал» не различает двух форм. В итальянском выбор между *ha detto* и *disse* — вопрос стиля и места: книжная нейтральная речь или рассказ о закрытом прошлом, не связанном с настоящим. См. [раздел 6](#выбор-времён).
 
-### Imperfetto
+### Imperfetto {level=A2}
 
 Описывает фон, процесс, привычку, состояние в прошлом; точное начало и конец не важны.
 
@@ -147,7 +149,7 @@
 - гипотетическое условие в живой речи: *Se lo sapevo, non venivo.* — Знай я, не пришёл бы (подробнее — [раздел 11](#условные-предложения));
 - «воображаемая реальность» в детской игре: *Io ero il dottore e tu eri il malato.* — Я был бы доктором, а ты больным.
 
-### Trapassato prossimo
+### Trapassato prossimo {level=B1}
 
 *Avere / essere* в imperfetto + participio passato: *avevo mangiato, ero andato.* Событие, предшествующее другому прошедшему моменту.
 
@@ -157,7 +159,7 @@
 
 **Trapassato remoto** (*ebbi mangiato, fui andato*) встречается только в литературном стиле после *dopo che, appena, quando* в сочетании с *passato remoto*: *Appena ebbe finito, uscì.* — Едва закончив, он вышел. В разговоре заменяйте *trapassato prossimo*.
 
-### Futuro semplice
+### Futuro semplice {level=A2}
 
 | Лицо | parlare | vendere | dormire |
 |---|---|---|---|
@@ -181,7 +183,7 @@
 
 В разговоре будущее часто заменяется presente: *Domani vado al mare.* — Завтра еду на море. Futuro остаётся для прогнозов, обещаний и предположений.
 
-### Futuro anteriore
+### Futuro anteriore {level=B2}
 
 *Avere / essere* в futuro semplice + participio: *avrò mangiato, sarò andato.*
 
@@ -197,7 +199,7 @@
 **Потренироваться:** формы futuro и condizionale, неправильные основы и вежливые просьбы — [drills.f-y.name/it/futuro](https://drills.f-y.name/it/futuro).
 :::
 
-### Condizionale semplice
+### Condizionale semplice {level=B1}
 
 Основа та же, что и у *futuro semplice*, но окончания другие:
 
@@ -212,11 +214,11 @@
 
 Неправильные основы те же, что в futuro: *andrei, potrei, dovrei, vorrei, saprei, verrei, farei, berrei*.
 
-### Condizionale composto
+### Condizionale composto {level=B1}
 
 *Avere / essere* в condizionale semplice + participio passato: *avrei mangiato, sarei andato.*
 
-### Значения
+### Значения {level=B2}
 
 | Значение | Пример | Перевод |
 |---|---|---|
@@ -233,7 +235,7 @@
 
 **Ловушка 3.** После **se** в условных предложениях condizionale не ставится: *Se potessi, verrei* (не *se potrei*). См. [раздел 11](#условные-предложения).
 
-### Futuro nel passato: *sarebbe venuto*
+### Futuro nel passato: *sarebbe venuto* {level=B2}
 
 В пересказе прошлого итальянский использует **condizionale composto** для события, которое было будущим относительно прошлого момента:
 
@@ -245,7 +247,7 @@
 
 В живой речи часто используют *imperfetto*: *Ha detto che veniva domani.* Это неформально, но естественно.
 
-### Condizionale: больше примеров и ловушек
+### Condizionale: больше примеров и ловушек {level=B2}
 
 | Функция | Пример | Перевод | Замечание |
 |---|---|---|---|
@@ -258,7 +260,7 @@
 | Необходимость в прошлом | *Avresti dovuto dirmelo.* | Тебе надо было мне сказать. | |
 | Будущее в прошедшем | *Disse che sarebbe tornato.* | Он сказал, что вернётся. | |
 
-### Condizionale с dovere, potere, volere
+### Condizionale с dovere, potere, volere {level=B1}
 
 | Форма | Значение | Пример |
 |---|---|---|
@@ -269,11 +271,11 @@
 | *vorrei* | я бы хотел | *Vorrei partire.* |
 | *avrei voluto* | я бы хотел (но не вышло) | *Avrei voluto venire.* |
 
-### Condizionale composto и essere / avere
+### Condizionale composto и essere / avere {level=B2}
 
 Вспомогательный выбирается так же, как в passato prossimo: *sarei andato, avrei mangiato, mi sarei lavato.* С *dovere / potere / volere* — по инфинитиву: *Sarei dovuto andare.*
 
-### Ловушки
+### Ловушки {level=B1}
 
 1. **Не ставьте condizionale после *se*:** *Se potrei, verrei* → *Se potessi, verrei.*
 2. **Путаница futuro / condizionale:** *Verrò* (обещаю), *verrei* (с условием).
@@ -286,13 +288,13 @@
 **Потренироваться:** формы congiuntivo presente, passato и imperfetto — [drills.f-y.name/it/congiuntivo](https://drills.f-y.name/it/congiuntivo).
 :::
 
-### Что такое congiuntivo
+### Что такое congiuntivo {level=B1}
 
 Congiuntivo выражает не факт, а **мнение, сомнение, желание, эмоцию, предположение**. Оно почти всегда стоит в придаточном после *che* (или другого союза) и зависит от главной части. В русском языке для этого есть «чтобы / бы» и обычные формы без особого наклонения; поэтому русскоязычному важно связать наклонение со смыслом главной части (см. [раздел 9](#выбор-наклонения)).
 
 В итальянском четыре времени congiuntivo: *presente*, *passato*, *imperfetto*, *trapassato*.
 
-### Congiuntivo presente
+### Congiuntivo presente {level=B1}
 
 | Лицо | parlare | vendere | dormire | finire |
 |---|---|---|---|---|
@@ -314,11 +316,11 @@ Congiuntivo выражает не факт, а **мнение, сомнение,
 | voi | siate | abbiate | andiate | veniate | facciate | diciate | possiate | vogliate | dobbiate | sappiate |
 | loro | siano | abbiano | vadano | vengano | facciano | dicano | possano | vogliano | debbano | sappiano |
 
-### Congiuntivo passato
+### Congiuntivo passato {level=B1}
 
 *Essere / avere* в congiuntivo presente + participio passato: *che io abbia parlato, che lui sia andato.*
 
-### Congiuntivo imperfetto
+### Congiuntivo imperfetto {level=B1}
 
 | Лицо | parlare | vendere | dormire | essere | fare | dire |
 |---|---|---|---|---|---|---|
@@ -331,11 +333,11 @@ Congiuntivo выражает не факт, а **мнение, сомнение,
 
 Основа неправильных глаголов — как в imperfetto indicativo: *bere — bevessi*, *dare — dessi*, *stare — stessi*, *porre — ponessi*.
 
-### Congiuntivo trapassato
+### Congiuntivo trapassato {level=B2}
 
 *Avere / essere* в congiuntivo imperfetto + participio passato: *avessi parlato, fossi andato.*
 
-### Основная схема употребления
+### Основная схема употребления {level=B1}
 
 | Главный глагол (сказуемое) | Congiuntivo в придаточном | Пример |
 |---|---|---|
@@ -352,7 +354,7 @@ Congiuntivo выражает не факт, а **мнение, сомнение,
 - **Испанский:** subjuntivo в основном совпадает с congiuntivo (*espero que vengas / spero che tu venga*), но итальянский использует congiuntivo в ряде случаев, где испанский идёт с indicativo (*pensare che* — *pienso que* + indicativo; *credo che sia / creo que es*), и в итальянском разговорном congiuntivo нередко заменяется indicativo.
 - **Английский:** сослагательное практически исчезло (*if I were*), поэтому англоязычные учащиеся страдают от обязательности congiuntivo ещё сильнее.
 
-### Congiuntivo в самостоятельных предложениях
+### Congiuntivo в самостоятельных предложениях {level=C1}
 
 Не только в придаточных. В простом предложении congiuntivo выражает пожелание, приказ третьему лицу, сомнение и вежливое «Вы».
 
@@ -367,7 +369,7 @@ Congiuntivo выражает не факт, а **мнение, сомнение,
 | Вежливое «Вы» (императив) | *Si accomodi. Mi dica.* | Присаживайтесь. Слушаю Вас. |
 | Формула | *Sia chiaro che…* | Пусть будет ясно, что… |
 
-### Группы глаголов и выражений, после которых нужно congiuntivo
+### Группы глаголов и выражений, после которых нужно congiuntivo {level=B1}
 
 | Группа | Слова | Пример |
 |---|---|---|
@@ -379,7 +381,7 @@ Congiuntivo выражает не факт, а **мнение, сомнение,
 | **Возможность** | *è possibile, è probabile, può darsi, forse* (по желанию) | *Può darsi che sia vero.* — Возможно, это правда. |
 | **Отрицание уверенности** | *non credo, non penso, non mi sembra, non è vero che, non è detto che* | *Non è vero che sia difficile.* — Неправда, что это трудно. |
 
-### Сравните: «знать» и «думать»
+### Сравните: «знать» и «думать» {level=B1}
 
 | Indicativo (факт) | Congiuntivo (мнение) |
 |---|---|
@@ -392,7 +394,7 @@ Congiuntivo выражает не факт, а **мнение, сомнение,
 
 **Практическое правило:** если вы *знаете* (видел, слышал сам, это факт) — indicativo; если *считаете, предполагаете, хотите, боитесь, не уверены* — congiuntivo.
 
-### Относительные слова и обобщение
+### Относительные слова и обобщение {level=B2}
 
 Congiuntivo нужно после слов с оттенком «любой, какой бы ни»:
 
@@ -405,11 +407,11 @@ Congiuntivo нужно после слов с оттенком «любой, к�
 | **per quanto** | как бы ни, хоть и | *Per quanto sia difficile, ce la faremo.* — Как бы ни было трудно, справимся. |
 | **per quanto riguarda** | что касается (indicativo) | *Per quanto mi riguarda, va bene.* |
 
-### Congiuntivo после превосходной степени и слов «единственный, первый, последний»
+### Congiuntivo после превосходной степени и слов «единственный, первый, последний» {level=B2}
 
 *È il film più bello che io abbia mai visto.* — Это лучший фильм из тех, что я видел. *Sei l'unica persona che mi capisca.* — Ты единственный человек, который меня понимает. *È la prima volta che io veda una cosa simile.* В живой речи после превосходной степени всё чаще слышен indicativo (*che ho visto*).
 
-### Ловушки: слова, после которых congiuntivo НЕ нужен
+### Ловушки: слова, после которых congiuntivo НЕ нужен {level=B1}
 
 | Слово | Наклонение | Пример |
 |---|---|---|
@@ -422,7 +424,7 @@ Congiuntivo нужно после слов с оттенком «любой, к�
 | **siccome, poiché, dato che** | indicativo | *Siccome piove, resto a casa.* |
 | **sapere, vedere, dire, sentire, ricordare che** | indicativo | *Ricordo che era tardi.* |
 
-### Типичные ошибки русскоязычных
+### Типичные ошибки русскоязычных {level=B1}
 
 1. **Indicativo там, где нужно congiuntivo:** *Credo che è tardi* → *Credo che sia tardi.* В русском «думаю, что поздно» стоит в обычной форме; привычка переносится в итальянский.
 2. **Congiuntivo при совпадающем подлежащем:** *Spero che io vinca* → *Spero di vincere.*
@@ -432,13 +434,13 @@ Congiuntivo нужно после слов с оттенком «любой, к�
 6. **Забыть об *-isc-*:** *che io finisca*, не *che io fini*.
 7. **Использовать congiuntivo в просьбах вместо imperativo:** вежливое «Вы» — congiuntivo, «ты» — imperativo: *Parla! / Parli!*
 
-### Как проверить себя за три шага
+### Как проверить себя за три шага {level=B1}
 
 1. Найдите **главную часть**: что она выражает — знание или оценку, желание, сомнение?
 2. Проверьте, **одно ли подлежащее** в обеих частях: если да — *di + infinito*.
 3. Определите время главной части и **выберите время congiuntivo** по таблице согласования (см. [раздел 10](#согласование-времён)).
 
-### Примеры по четырём временам
+### Примеры по четырём временам {level=B1}
 
 | Время | Пример | Перевод |
 |---|---|---|
@@ -455,7 +457,7 @@ Congiuntivo нужно после слов с оттенком «любой, к�
 **Потренироваться:** imperativo для tu, Lei и voi, местоимения при нём — [drills.f-y.name/it/imperativo](https://drills.f-y.name/it/imperativo).
 :::
 
-### Imperativo
+### Imperativo {level=A2}
 
 | Лицо | parlare | vendere | dormire | finire |
 |---|---|---|---|---|
@@ -469,7 +471,7 @@ Congiuntivo нужно после слов с оттенком «любой, к�
 - **Отрицательный императив tu** — **non + infinito**: *Non parlare!* Для остальных лиц — обычная форма с *non*: *Non parli!* (Lei), *Non parliamo*, *Non parlate*.
 - Неправильные формы tu: *essere — sii; avere — abbi; andare — va' (vai); dare — da' (dai); dire — di'; fare — fa' (fai); stare — sta' (stai); sapere — sappi; venire — vieni; uscire — esci*.
 
-### Императив с местоимениями
+### Императив с местоимениями {level=A2}
 
 Местоимения присоединяются **к концу** утвердительного императива: *Dimmi!* (di' + mi, согласный удваивается), *Dammelo!*, *Fallo!*, *Vattene!*, *Parlategli!* Исключение — форма **Lei**: местоимение стоит **перед** глаголом: *Mi dica!* — Скажите мне. *Lo faccia!* — Сделайте это.
 
@@ -477,13 +479,13 @@ Congiuntivo нужно после слов с оттенком «любой, к�
 
 С односложными *da', di', fa', sta', va'* начальный согласный местоимения удваивается (кроме *gli*): *dammi, dimmi, fammi, stammi, vattene*, но *digli*.
 
-### Infinito
+### Infinito {level=A2}
 
 Инфинитив — словарная форма. Имеет прошедшую форму: *avere / essere + participio* (*aver mangiato, essere andato*). Может быть существительным с артиклем: *il mangiare, il bere*. Стоит после предлога: *prima di partire, dopo aver mangiato, senza parlare, per capire, invece di dormire*.
 
 **Dopo + avere/essere + participio:** *Dopo aver mangiato, sono uscito.* — Пообедав, я вышел. Русский деепричастие часто совпадает с этой формой.
 
-### Gerundio
+### Gerundio {level=A2}
 
 | | Простое | Сложное |
 |---|---|---|
@@ -504,11 +506,11 @@ Gerundio соответствует и русскому деепричастию
 
 **Andare + gerundio** — действие развивается постепенно: *La situazione va peggiorando.* — Ситуация ухудшается.
 
-### Participio presente
+### Participio presente {level=C1}
 
 *-ante, -ente*: *cantante, studente, dipendente, brillante*. Как правило, существительное или прилагательное (*gli studenti, un uomo brillante*), глагольную роль почти утратило. В книжной речи заменяет придаточное: *le persone abitanti nella zona* — люди, проживающие в районе. В разговоре — *che abitano*.
 
-### Participio passato
+### Participio passato {level=A2}
 
 Образование — [раздел 1](#индикатив), неправильные — [раздел 5](#неправильные-глаголы). Роли:
 
@@ -518,7 +520,7 @@ Gerundio соответствует и русскому деепричастию
 
 Причастие в абсолютном обороте согласуется с существительным или местоимением: *Fatto il lavoro, andò via.* — Закончив работу, он ушёл; *Fatte le valigie, partimmo.* — Собрав чемоданы, мы поехали.
 
-### Imperativo: полная таблица неправильных форм
+### Imperativo: полная таблица неправильных форм {level=A2}
 
 | Инфинитив | tu | Lei | noi | voi |
 |---|---|---|---|---|
@@ -534,7 +536,7 @@ Gerundio соответствует и русскому деепричастию
 | uscire | **esci** | esca | usciamo | uscite |
 | bere | **bevi** | beva | beviamo | bevete |
 
-### Императив: ошибки и нюансы
+### Императив: ошибки и нюансы {level=B1}
 
 - Утвердительный *tu* для *-are* оканчивается на **-a**, для *-ere / -ire* на **-i**: *parla, scrivi, dormi.* Для *-isc-*: *finisci, capisci.*
 - Отрицание *tu*: **non + инфинитив**: *Non parlare! Non scrivere!*
@@ -542,7 +544,7 @@ Gerundio соответствует и русскому деепричастию
 - Вежливые формы — congiuntivo: *Mi scusi. Si sieda. Venga qui.*
 - В объявлениях — инфинитив: *Non fumare. Spingere. Tirare.* («Не курить», «От себя», «На себя»)
 
-### Придаточные с infinito и gerundio
+### Придаточные с infinito и gerundio {level=B2}
 
 | Конструкция | Пример | Перевод |
 |---|---|---|
@@ -554,7 +556,7 @@ Gerundio соответствует и русскому деепричастию
 | **gerundio (способ)** | *Ho imparato lavorando.* | Я научился, работая. |
 | **gerundio (время)** | *Uscendo, ho visto Maria.* | Выходя, я увидел Марию. |
 
-### Infinito как подлежащее и дополнение
+### Infinito как подлежащее и дополнение {level=B1}
 
 - *Mangiare è bello.* — Есть приятно.
 - *Voglio mangiare.* — Хочу есть.
@@ -562,7 +564,7 @@ Gerundio соответствует и русскому деепричастию
 - *È facile dire. Non è facile fare.* — Говорить легко, делать трудно.
 - *Fumare fa male.* — Курить вредно.
 
-### Stare + gerundio: тонкости
+### Stare + gerundio: тонкости {level=B1}
 
 | Конструкция | Пример | Особенность |
 |---|---|---|
@@ -575,7 +577,7 @@ Gerundio соответствует и русскому деепричастию
 
 **С глаголами состояния** (*sapere, avere, essere*) *stare + gerundio* не употребляют: *Sto sapendo* — неверно.
 
-### Participio presente
+### Participio presente {level=C1}
 
 | Форма | Существительное / прилагательное | Пример |
 |---|---|---|
@@ -591,7 +593,7 @@ Gerundio соответствует и русскому деепричастию
 **Потренироваться:** неправильные формы presente и participio passato — [drills.f-y.name/it/indicativo](https://drills.f-y.name/it/indicativo).
 :::
 
-### Сильные participi passati
+### Сильные participi passati {level=A2}
 
 «Сильные» причастия не образуются по схеме *-ato / -uto / -ito*. Их нужно знать наизусть; они встречаются в каждом сложном времени.
 
@@ -613,7 +615,7 @@ Gerundio соответствует и русскому деепричастию
 
 Для *essere* и *stare* причастие одинаковое — *stato*: *Sono stato a Roma* (от *essere* или *stare*). Смысл ясен из контекста.
 
-### Passato remoto: неправильные формы
+### Passato remoto: неправильные формы {level=B2}
 
 В passato remoto неправильные глаголы меняют основу только в 1-м и 3-м лице ед. числа и 3-м мн. Формы *tu, noi, voi* — правильные от инфинитива.
 
@@ -636,7 +638,7 @@ Gerundio соответствует и русскому деепричастию
 
 **Закономерность.** Большинство таких глаголов образуют форму по схеме: основа + *-si* (*presi, misi, scrissi, risposi*), причём *participio passato* часто родственен (*preso, messo, scritto*). Знание сильных причастий помогает угадать passato remoto.
 
-### Чередование основы в presente и congiuntivo
+### Чередование основы в presente и congiuntivo {level=B1}
 
 | Тип | Примеры |
 |---|---|
@@ -647,7 +649,7 @@ Gerundio соответствует и русскому деепричастию
 | Чередование *c/g + i* | *cercare — cerchi; dimenticare — dimentichi; mangiare — mangi* |
 | Особая основа | *andare — vado, vai, va, andiamo*; *uscire — esco, esci, esce, usciamo* |
 
-### Пары, которые легко перепутать
+### Пары, которые легко перепутать {level=B2}
 
 | Пара | В чём разница | Примеры |
 |---|---|---|
@@ -669,7 +671,7 @@ Gerundio соответствует и русскому деепричастию
 | **ancora / àncora** | ударение | *ancora* — «ещё»; *àncora* — «якорь» |
 | **principi / prìncipi** | ударение | *principi* — «принципы»; *prìncipi* — «принцы» |
 
-### Глаголы типа -ere с двумя формами
+### Глаголы типа -ere с двумя формами {level=B2}
 
 Некоторые глаголы допускают две формы в passato remoto (*vendei / vendetti*, *credei / credetti*), в participio passato (*perso / perduto*, *visto / veduto*) и в congiuntivo (*debba / deva*). Обе формы правильны; в разговоре чаще выбирают короткие.
 
@@ -680,7 +682,7 @@ Gerundio соответствует и русскому деепричастию
 3. passato remoto *fu, ebbe, fece, disse, vide, venne, volle*;
 4. *futuro* и *condizionale* с нестандартной основой (*andrò, vorrei, vedrò, verrò*).
 
-### Больше неправильных глаголов в настоящем времени
+### Больше неправильных глаголов в настоящем времени {level=A2}
 
 | Инфинитив | io | tu | lui/lei | noi | voi | loro |
 |---|---|---|---|---|---|---|
@@ -695,7 +697,7 @@ Gerundio соответствует и русскому деепричастию
 | **udire** | odo | odi | ode | udiamo | udite | odono |
 | **valere** | valgo | vali | vale | valiamo | valete | valgono |
 
-### Неправильные participi passati: ещё
+### Неправильные participi passati: ещё {level=B1}
 
 | Инфинитив | Participio | Инфинитив | Participio |
 |---|---|---|---|
@@ -715,7 +717,7 @@ Gerundio соответствует и русскому деепричастию
 | piangere | pianto | togliere | tolto |
 | rimanere | rimasto | trarre | tratto |
 
-### Правила-ориентиры для угадывания
+### Правила-ориентиры для угадывания {level=B2}
 
 | Окончание инфинитива | Типичное причастие | Примеры |
 |---|---|---|
@@ -725,7 +727,7 @@ Gerundio соответствует и русскому деепричастию
 | *-rre* | *-tto* | *porre → posto, trarre → tratto, tradurre → tradotto* |
 | *-cere* | *-tto* | *cuocere → cotto, vincere → vinto* |
 
-### Глаголы-близнецы по форме
+### Глаголы-близнецы по форме {level=B2}
 
 | Пара | Различие |
 |---|---|
@@ -737,7 +739,7 @@ Gerundio соответствует и русскому деепричастию
 
 Приставочные глаголы спрягаются как основные: *prendere → riprendere (ripreso), mettere → permettere (permesso), dire → predire (predetto).*
 
-### Ударение и орфография в формах
+### Ударение и орфография в формах {level=B2}
 
 - *Noi parliamo, noi parlavamo* — ударение на предпоследнем слоге у большинства форм.
 - Формы 3 л. мн. презенса: ударение на третьем от конца: *parlano, vendono, dormono* — **pàrlano**.
@@ -754,7 +756,7 @@ Gerundio соответствует и русскому деепричастию
 
 ::: {.comparison}
 
-### Passato prossimo или passato remoto?
+### Passato prossimo или passato remoto? {level=B2}
 
 В большей части Северной и Центральной Италии в разговоре **passato prossimo** используется почти всегда: и для вчерашнего, и для событий десятилетней давности. На юге **passato remoto** сохраняется и в речи. В письменной литературе, истории и рассказах passato remoto — норма. Для иностранца безопасная стратегия: **в речи — passato prossimo; passato remoto уметь читать и узнавать**.
 
@@ -779,7 +781,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ::: {.comparison}
 
-### Passato prossimo или imperfetto?
+### Passato prossimo или imperfetto? {level=B1}
 
 **Passato prossimo** показывает завершённое событие целиком и двигает повествование вперёд. **Imperfetto** описывает фон, процесс, повторяющееся действие, состояние.
 
@@ -796,7 +798,11 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ::: {.comparison}
 
-### Глаголы, у которых смысл зависит от времени
+### Глаголы, у которых смысл зависит от времени {level=B1}
+
+::: {.drill}
+**Потренироваться:** *era* или *è stato*, *sapevo* или *ho saputo* — что меняется в смысле — [drills.f-y.name/it/era-e-stato](https://drills.f-y.name/it/era-e-stato).
+:::
 
 У ряда глаголов состояния (*sapere, conoscere, volere, potere, dovere, avere*) imperfetto передаёт состояние, а passato prossimo — **единичное событие или результат**.
 
@@ -814,7 +820,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ::: {.comparison}
 
-### Passato prossimo или trapassato prossimo?
+### Passato prossimo или trapassato prossimo? {level=B1}
 
 **Trapassato prossimo** нужен, чтобы показать, что одно прошедшее событие случилось **раньше другого** прошедшего.
 
@@ -828,7 +834,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ::: {.comparison}
 
-### Presente или futuro?
+### Presente или futuro? {level=A2}
 
 Для запланированного будущего итальянец чаще использует presente: *Domani vado a Roma.* Futuro — для прогнозов, обещаний, предположений (*Domani pioverà. Sarà vero.*), а также в придаточных времени, если говорится о будущем действии: *Quando arriverò, ti telefonerò.*
 
@@ -838,7 +844,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ::: {.comparison}
 
-### Imperfetto или condizionale и congiuntivo в живой речи
+### Imperfetto или condizionale и congiuntivo в живой речи {level=B2}
 
 В живой речи imperfetto заменяет:
 
@@ -850,14 +856,18 @@ Passato remoto уместен, когда событие **отрезано** о
 
 :::
 
-### Алгоритм выбора прошедшего (в разговоре)
+### Алгоритм выбора прошедшего (в разговоре) {level=B1}
 
 1. Нужен **фон, привычка, процесс, описание** → *imperfetto*.
 2. Нужно **завершённое событие**, о котором рассказываешь → *passato prossimo*.
 3. Событие было **до другого прошедшего момента** → *trapassato prossimo*.
 4. Читаешь книгу или историю → понимай *passato remoto* как *passato prossimo*.
 
-### Рассказ целиком: как времена работают вместе
+### Рассказ целиком: как времена работают вместе {level=B1}
+
+::: {.drill}
+**Потренироваться:** переделать фразу — другое время, местоимения, запрет, вежливая просьба — [drills.f-y.name/it/trasformare](https://drills.f-y.name/it/trasformare).
+:::
 
 Разберём короткий текст. В нём видно, как *passato prossimo*, *imperfetto* и *trapassato prossimo* делят работу.
 
@@ -871,7 +881,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | *ha suonato, sono andato, ha detto, abbiamo preso, abbiamo parlato* | события по порядку | «что произошло дальше?» |
 | *era arrivato* | событие раньше рассказа | «а что было до этого?» |
 
-### Ограниченный срок: *per due ore* и imperfetto
+### Ограниченный срок: *per due ore* и imperfetto {level=B1}
 
 Если указана **граница срока** (*per due ore, tre anni, tutto il giorno*), то глагол обычно в passato prossimo, потому что отрезок закрыт:
 
@@ -880,7 +890,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 Но imperfetto допустимо, если нужно показать фон, а срок не главный: *In quegli anni lavoravo in banca.* — В те годы я работал в банке.
 
-### Одно и то же событие, два взгляда
+### Одно и то же событие, два взгляда {level=B1}
 
 | Passato prossimo | Imperfetto |
 |---|---|
@@ -893,7 +903,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 **Ловушка с «был»:** русское «был» — это и *ero / era* (состояние), и *sono stato* (результат, факт). *Sono stato a Roma* — «я был в Риме (и вернулся)»; *Ero a Roma* — «я находился в Риме (когда…)».
 
-### Слова-подсказки
+### Слова-подсказки {level=A2}
 
 | Для passato prossimo | Для imperfetto |
 |---|---|
@@ -906,7 +916,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 Подсказки не заменяют анализа: *Ogni giorno ho studiato per un mese* — passato prossimo, если месяц закрыт и важен как факт.
 
-### Imperfetto для «будущего» и «вежливости»
+### Imperfetto для «будущего» и «вежливости» {level=B1}
 
 | Использование | Пример | Перевод |
 |---|---|---|
@@ -915,7 +925,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | Эффект «плана» | *Domani avevo una riunione.* | У меня завтра было совещание (но, возможно, отменили). |
 | Ироническое «если б» | *Io intanto andavo.* | А я пока пошёл бы. |
 
-### Passato prossimo или passato remoto: региональная и стилевая картина
+### Passato prossimo или passato remoto: региональная и стилевая картина {level=C1}
 
 Выбор зависит не только от значения, но и от стиля; на практике:
 
@@ -929,7 +939,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 Совет для изучающих: **в говорении** пользуйтесь passato prossimo; **в чтении** узнавайте passato remoto.
 
-### Типичные ошибки русскоязычных
+### Типичные ошибки русскоязычных {level=B1}
 
 1. **Использовать только passato prossimo в описаниях:** *Era una bella giornata* (не *È stata*). Для фона нужен imperfetto.
 2. **Imperfetto для события:** *Ieri andavo al cinema* — звучит как «ходил», а не «сходил». Нужно *Ieri sono andato al cinema.*
@@ -938,7 +948,7 @@ Passato remoto уместен, когда событие **отрезано** о
 5. **Пропускать *già / ancora* с passato prossimo:** *Ho già mangiato; non ho ancora mangiato.* — это не ошибка, но естественнее, чем presente.
 6. **Ошибка в «был»:** *Sono stato a Roma*, а не *Sono stato in Roma*.
 
-### Таблица-сводка
+### Таблица-сводка {level=B1}
 
 | Ситуация | Время | Пример |
 |---|---|---|
@@ -959,14 +969,14 @@ Passato remoto уместен, когда событие **отрезано** о
 
 Для всех сложных времён (*passato prossimo, trapassato, futuro anteriore, condizionale composto, congiuntivo passato и trapassato*) нужно выбрать *avere* или *essere*. Ошибка здесь сразу выдаёт иностранца.
 
-### Основное правило
+### Основное правило {level=A2}
 
 | Вспомогательный | Когда | Примеры |
 |---|---|---|
 | **avere** | все **переходные** глаголы (есть прямое дополнение); большинство непереходных | *ho mangiato una mela; ho dormito; ho riso; ho lavorato* |
 | **essere** | **возвратные** глаголы; **глаголы движения и изменения состояния**; безличные; пассив | *mi sono lavato; sono andato; è nato; è morto; si è detto* |
 
-### Глаголы, которые берут essere
+### Глаголы, которые берут essere {level=A2}
 
 Хорошо запоминаются как пары противоположностей или близких понятий:
 
@@ -982,11 +992,11 @@ Passato remoto уместен, когда событие **отрезано** о
 - *Questo libro mi è piaciuto.* — Эта книга мне понравилась.
 - *Cosa è successo?* — Что случилось?
 
-### Возвратные глаголы: всегда essere
+### Возвратные глаголы: всегда essere {level=A2}
 
 *Mi sono svegliato alle sette. Ci siamo incontrati ieri. Si è lavata le mani.* Даже когда в русском нет «себя»: *Mi sono mangiato la torta* — «я съел торт» (см. [раздел 14](#возвратные)).
 
-### Глаголы с двумя вспомогательными
+### Глаголы с двумя вспомогательными {level=B1}
 
 Многие глаголы, особенно движения, могут быть и переходными, и непереходными. Меняется смысл:
 
@@ -999,11 +1009,11 @@ Passato remoto уместен, когда событие **отрезано** о
 | **cambiare** | *Sei cambiato!* — Ты изменился! | *Ho cambiato casa.* — Я сменил жильё. |
 | **aumentare / diminuire** | *I prezzi sono aumentati.* | *Il governo ha aumentato le tasse.* |
 
-### Погодные глаголы
+### Погодные глаголы {level=B1}
 
 *Piovere, nevicare, grandinare* допускают оба: *È piovuto / Ha piovuto.* В современном языке чаще *ha piovuto*, но *è piovuto* всё ещё нормально. Для *essere* + *fare*: *Ha fatto freddo.*
 
-### Модальные глаголы
+### Модальные глаголы {level=B1}
 
 *Potere, volere, dovere* берут вспомогательный того глагола, который за ними стоит:
 
@@ -1014,12 +1024,12 @@ Passato remoto уместен, когда событие **отрезано** о
 
 В разговоре иногда используют *avere* и с глаголами движения (*ho dovuto andare*), но *sono dovuto andare* считается правильным.
 
-### Пассив и безличные
+### Пассив и безличные {level=B2}
 
 - Пассив: *essere* + participio: *La casa è stata venduta.*
 - Безличные формы *si* всегда с *essere*: *Si è detto che… Si è stanchi dopo il lavoro.*
 
-### Согласование причастия
+### Согласование причастия {level=B1}
 
 | Вспомогательный | Согласуется причастие? | Пример |
 |---|---|---|
@@ -1027,14 +1037,14 @@ Passato remoto уместен, когда событие **отрезано** о
 | **avere** | Нет, **но** с прямым дополнением *lo, la, li, le, ne* | *Ho comprato le mele. Le ho comprate.* |
 | **avere** + *ne* количества | Да | *Quante mele hai mangiato? Ne ho mangiate tre.* |
 
-### Памятка для русскоязычных
+### Памятка для русскоязычных {level=A2}
 
 - Русский «я был в Риме» — **essere**: *sono stato a Roma* (от *essere* или *stare*).
 - Возвратные глаголы — всегда **essere**, даже если в русском нет «ся».
 - Всё, что идёт вместе с прямым дополнением, — **avere**: *ho cominciato il lavoro*.
 - Спросите себя: «Глагол показывает **изменение положения или состояния** подлежащего?» — *essere*; «Глагол показывает **действие** подлежащего?» — *avere*.
 
-### Больше глаголов: какой вспомогательный?
+### Больше глаголов: какой вспомогательный? {level=A2}
 
 | Глагол | Вспомогательный | Примечание |
 |---|---|---|
@@ -1057,14 +1067,14 @@ Passato remoto уместен, когда событие **отрезано** о
 | *incontrare, vedere, conoscere* | **avere** | *Ho incontrato Paolo.* |
 | *esserci* | essere | *C'è stato un incidente.* |
 
-### Опорный приём: «движение или изменение?»
+### Опорный приём: «движение или изменение?» {level=A2}
 
 1. Подлежащее **перемещается** или **меняет состояние**: *andare, venire, partire, arrivare, nascere, morire, diventare, crescere, cadere* → **essere**.
 2. Подлежащее **действует** над чем-то: *mangiare, comprare, leggere, scrivere, vedere* → **avere**.
 3. Подлежащее **просто занимается деятельностью**: *dormire, ridere, parlare, camminare, lavorare, giocare* → **avere**.
 4. **Si** (возвратное, взаимное, безличное) → **essere**.
 
-### Модальные глаголы в деталях
+### Модальные глаголы в деталях {level=B1}
 
 Если за модальным глаголом стоит инфинитив глагола с *essere*, допускается как *essere*, так и *avere* (последнее в разговоре):
 
@@ -1077,7 +1087,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 Правило для возвратных: если *si* стоит перед модальным — *essere* (*Mi sono dovuto alzare*); если присоединено к инфинитиву (*alzarmi*) — *avere* (*Ho dovuto alzarmi*).
 
-### Согласование причастия: полная схема
+### Согласование причастия: полная схема {level=B1}
 
 | Ситуация | Вспомогательный | Согласуется причастие? | Пример |
 |---|---|---|---|
@@ -1102,7 +1112,7 @@ Passato remoto уместен, когда событие **отрезано** о
 **Потренироваться:** potere, volere, dovere и sapere — [drills.f-y.name/it/modali](https://drills.f-y.name/it/modali).
 :::
 
-### Potere и sapere: «мочь»
+### Potere и sapere: «мочь» {level=A2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -1112,7 +1122,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 **Ловушка:** *Posso nuotare* — «мне разрешено / ничто не мешает» (бассейн открыт, врач не запрещает); *So nuotare* — «умею».
 
-### Volere: желание и вежливость
+### Volere: желание и вежливость {level=A2}
 
 | Форма | Тон | Пример |
 |---|---|---|
@@ -1123,7 +1133,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 *Volerci* («требоваться»): *Ci vogliono due ore.* — Нужно два часа. См. [раздел 23](#ci-и-ne).
 
-### Dovere: долг, необходимость, предположение
+### Dovere: долг, необходимость, предположение {level=A2}
 
 - **Долг:** *Devo andare.* — Мне нужно идти.
 - **Вероятность:** *Deve essere stanco.* — Он, должно быть, устал.
@@ -1132,15 +1142,15 @@ Passato remoto уместен, когда событие **отрезано** о
 
 **Dovere** в смысле «быть должным (деньги)»: *Quanto ti devo?* — Сколько я тебе должен?
 
-### Время в сочетании с инфинитивом
+### Время в сочетании с инфинитивом {level=B1}
 
 Модальный глагол ставится в нужное время, а смысловой остаётся в инфинитиве: *Voglio andare / Volevo andare / Ho voluto andare / Vorrei andare.*
 
-### Место местоимений
+### Место местоимений {level=A2}
 
 Местоимения могут стоять **перед модальным** или **присоединяться к инфинитиву**: *Lo voglio fare = Voglio farlo.* — Я хочу это сделать. *Ti posso aiutare = Posso aiutarti.* В вопросе и отрицании то же: *Non lo posso dire = Non posso dirlo.*
 
-### Другие глаголы с инфинитивом
+### Другие глаголы с инфинитивом {level=B1}
 
 Модальный характер имеют и *sapere, preferire, desiderare, osare, solere*: *Preferisco restare.* — Я предпочитаю остаться.
 
@@ -1153,7 +1163,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | *devo* | должен, надо | debo, tengo que |
 | *vorrei* | хотел бы | quisiera, querría |
 
-### Potere: значения и время
+### Potere: значения и время {level=B1}
 
 | Значение | Пример | Перевод |
 |---|---|---|
@@ -1165,7 +1175,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | Не получилось | *Non ho potuto venire.* | Я не смог прийти (и не пришёл). |
 | Возможность осталась | *Potevo venire.* | Я мог прийти (неясно, пришёл ли). |
 
-### Sapere: значения и время
+### Sapere: значения и время {level=B1}
 
 | Значение | Пример |
 |---|---|
@@ -1175,7 +1185,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | пахнуть, иметь вкус | *Sa di limone.* — Имеет вкус лимона. |
 | Знать, где, как | *So dove abiti.* |
 
-### Dovere: различия
+### Dovere: различия {level=B1}
 
 | Значение | Пример | Перевод |
 |---|---|---|
@@ -1185,7 +1195,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | Долг (деньги) | *Ti devo dieci euro.* | Я должен тебе десять евро. |
 | Планируемое событие | *Deve arrivare alle tre.* | Он должен приехать в три. |
 
-### Volere: тон и значения
+### Volere: тон и значения {level=B1}
 
 | Форма | Пример | Тон |
 |---|---|---|
@@ -1198,11 +1208,11 @@ Passato remoto уместен, когда событие **отрезано** о
 | *voler bene* | *Ti voglio bene.* | «люблю» (не романтично) |
 | *volere + che + cong.* | *Voglio che tu venga.* | «хочу, чтобы» |
 
-### Modali и местоимения: порядок
+### Modali и местоимения: порядок {level=B1}
 
 *Lo voglio comprare = Voglio comprarlo.* Для возвратных: *Mi voglio alzare = Voglio alzarmi.* С *ci / ne*: *Ci posso andare = Posso andarci.* *Ne voglio due = Voglio prenderne due.*
 
-### Perifrasi с modali в прошедших временах
+### Perifrasi с modali в прошедших временах {level=B2}
 
 | Время | Пример | Нюанс |
 |---|---|---|
@@ -1212,7 +1222,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | condizionale | *Dovrei lavorare.* | следует |
 | condizionale composto | *Avrei dovuto lavorare.* | надо было |
 
-### Ловушки
+### Ловушки {level=B1}
 
 1. **Неправильное *potere* вместо *sapere*:** *Posso parlare italiano* → *So parlare italiano.*
 2. **Использование *voglio* в вежливой просьбе:** лучше *vorrei*.
@@ -1227,7 +1237,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 Главное правило: **congiuntivo** употребляется в придаточных после *che*, когда главная часть выражает **мнение, сомнение, желание, эмоцию, необходимость** или условие. **Indicativo** — после слов, которые подчёркивают **факт, уверенность, знание**. **Infinito** — если подлежащее обеих частей **одно и то же**.
 
-### Congiuntivo vs indicativo
+### Congiuntivo vs indicativo {level=B1}
 
 | Главная часть | Наклонение | Пример |
 |---|---|---|
@@ -1239,7 +1249,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | *non so se, non sono sicuro che* | congiuntivo | *Non sono sicuro che sia vero.* |
 | *è probabile, può darsi* | congiuntivo | *Può darsi che piova.* — Возможно, пойдёт дождь. |
 
-### Союзы, требующие congiuntivo
+### Союзы, требующие congiuntivo {level=B2}
 
 *Benché, sebbene, nonostante, quantunque* («хотя»); *affinché, perché* (в значении «чтобы»); *purché, a patto che, a condizione che* («при условии»); *prima che* («до того как»); *senza che* («без того чтобы»); *a meno che non* («если только не»); *qualora* («в случае если»); *nel caso che*.
 
@@ -1248,7 +1258,7 @@ Passato remoto уместен, когда событие **отрезано** о
 - *Esco prima che piova.* — Выйду до того, как пойдёт дождь.
 - *Verrò, purché tu venga.* — Приду, если ты придёшь.
 
-### Infinito: подлежащее одно и то же
+### Infinito: подлежащее одно и то же {level=B1}
 
 Если подлежащее обеих частей совпадает, используется **di + infinito** (или infinito без предлога), а не *che* + congiuntivo.
 
@@ -1260,7 +1270,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | *Prima che tu parta, ci vediamo.* | *Prima di partire, ci vediamo.* — Перед отъездом увидимся. |
 | *Senza che tu lo sappia…* | *Senza saperlo…* |
 
-### Congiuntivo после относительных конструкций
+### Congiuntivo после относительных конструкций {level=B2}
 
 Congiuntivo нужно в придаточном определительном, когда речь идёт о **нереальном, желаемом или отрицаемом** предмете:
 
@@ -1269,7 +1279,21 @@ Congiuntivo нужно в придаточном определительном,
 - *È il più bel film che io abbia visto.* — Это лучший фильм, который я видел (после превосходной степени).
 - *Non c'è nessuno che mi capisca.* — Нет никого, кто бы меня понимал.
 
-### Что говорят в живой речи
+### Кто бы ни, что бы ни, как бы ни {#кто-бы-ни level=B2}
+
+Эти слова требуют congiuntivo: говорящему неважно, кто, что или где именно.
+
+| Слово | Значение | Пример и перевод |
+|---|---|---|
+| **chiunque** | кто бы ни; любой, кто | *Chiunque telefoni, di' che non ci sono.* — Кто бы ни позвонил, скажи, что меня нет. |
+| **qualunque cosa / qualsiasi cosa** | что бы ни | *Qualunque cosa succeda, chiamami.* — Что бы ни случилось, звони мне. |
+| **dovunque / ovunque** | где бы ни, куда бы ни | *Ovunque vada, porta un libro.* — Куда бы он ни шёл, он берёт с собой книгу. |
+| **comunque** | как бы ни | *Comunque vada, abbiamo fatto il possibile.* — Как бы ни вышло, мы сделали что могли. |
+| **per quanto** | как бы ни, сколько бы ни | *Per quanto ci provi, non riesco a dormire.* — Сколько ни стараюсь, не могу уснуть. |
+
+Без придаточного *chiunque* и *qualunque* значат «любой»: *Lo sa fare chiunque.* — Это любой умеет.
+
+### Что говорят в живой речи {level=B2}
 
 В повседневной речи congiuntivo часто заменяют indicativo:
 
@@ -1291,7 +1315,7 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 
 Поэтому испаноязычные ошибаются в обратную сторону: употребляют indicativo там, где итальянский требует congiuntivo.
 
-### Чек-лист выбора
+### Чек-лист выбора {level=B2}
 
 | Вопрос | Если «да» | Если «нет» |
 |---|---|---|
@@ -1300,7 +1324,7 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 | Главная часть выражает **мнение, желание, сомнение, эмоцию, необходимость**? | congiuntivo | indicativo |
 | Союз из списка (*benché, affinché, prima che, purché, senza che*)? | congiuntivo | indicativo |
 
-### Глаголы с двумя конструкциями
+### Глаголы с двумя конструкциями {level=B2}
 
 | Глагол | Что значит | Пример |
 |---|---|---|
@@ -1316,7 +1340,7 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 | **vedere, sentire** | indicativo; *vedere / sentire* + inf. | *Vedo che arrivi. Ti sento cantare.* |
 | **negare** | congiuntivo | *Nega che sia vero.* |
 
-### Пары «факт / предположение»
+### Пары «факт / предположение» {level=B2}
 
 | Факт (indicativo) | Предположение (congiuntivo) |
 |---|---|
@@ -1326,11 +1350,11 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 | *Sembra che sia malato.* | *Si vede che è malato.* |
 | *Il fatto che sia vero è chiaro.* | *Il fatto è che è vero.* |
 
-### Две конструкции с «il fatto che»
+### Две конструкции с «il fatto che» {level=C1}
 
 *Il fatto che* + congiuntivo — когда говорим о факте как о теме разговора: *Il fatto che sia partito mi dispiace.* — То, что он уехал, мне жаль. *Il fatto è che* + indicativo — когда объясняем: *Il fatto è che non ho tempo.* — Дело в том, что у меня нет времени.
 
-### Infinito после предлога: конструкции
+### Infinito после предлога: конструкции {level=B2}
 
 | Конструкция | Пример |
 |---|---|
@@ -1343,11 +1367,11 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 | **da + inf.** | *Non c'è niente da mangiare.* |
 | **di + inf.** | *Penso di partire.* |
 
-### Совпадение подлежащих и разговорное «che»
+### Совпадение подлежащих и разговорное «che» {level=B2}
 
 Строго: *Spero di venire.* В речи иногда слышно: *Spero che vengo.* — но это разговорная ошибка, которую можно услышать, но лучше не воспроизводить.
 
-### Упражнение-проверка
+### Упражнение-проверка {level=B2}
 
 Выберите форму:
 
@@ -1372,7 +1396,11 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 
 ## 10. Согласование времён и косвенная речь (Consecutio temporum) {#согласование-времён}
 
-### Схема для congiuntivo
+::: {.drill}
+**Потренироваться:** передать чужие слова, вопрос и просьбу — [drills.f-y.name/it/discorso-indiretto](https://drills.f-y.name/it/discorso-indiretto).
+:::
+
+### Схема для congiuntivo {level=B2}
 
 | Главная часть | Событие одновременно или после | Событие раньше |
 |---|---|---|
@@ -1388,7 +1416,7 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 
 **Исключение.** Если главный глагол стоит в passato prossimo, но связан с настоящим, допустимо presente: *Ho sempre pensato che sia un bravo ragazzo.* — Я всегда думал, что он хороший парень.
 
-### Косвенная речь: indicativo
+### Косвенная речь: indicativo {level=B1}
 
 | Прямая речь | Косвенная речь (главная часть в прошедшем) | Перевод |
 |---|---|---|
@@ -1399,7 +1427,7 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 
 Если главная часть в **presente**, времена сохраняются: *Dice che parte domani.* — Говорит, что уезжает завтра.
 
-### Замена слов времени и места
+### Замена слов времени и места {level=B2}
 
 | Прямая речь | Косвенная речь (в прошлом) |
 |---|---|
@@ -1412,7 +1440,7 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 | *fra due giorni* | *due giorni dopo* |
 | *due giorni fa* | *due giorni prima* |
 
-### Вопросы и приказы в косвенной речи
+### Вопросы и приказы в косвенной речи {level=B2}
 
 - Общий вопрос: **se** + indicativo (или congiuntivo в книжной речи): *Mi ha chiesto se venivo. — Он спросил, приду ли я.*
 - Вопрос с вопросительным словом: *Mi ha chiesto dove abitavo.*
@@ -1425,7 +1453,7 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 - Английский и испанский меняют времена (*said he would come / dijo que vendría*), как итальянский.
 - Итальянское *sarebbe venuto* — самое трудное для русскоязычных; см. [раздел 2](#кондиционале).
 
-### Полная таблица согласования с примерами
+### Полная таблица согласования с примерами {level=B2}
 
 | Главный глагол | Придаточное (congiuntivo) | Пример | Перевод |
 |---|---|---|---|
@@ -1442,14 +1470,14 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 | Condizionale composto | trapassato | *Avrei voluto che tu fossi venuto.* | Хотел бы, чтобы ты пришёл. |
 | Trapassato | imperfetto / trapassato | *Avevo sperato che venissi.* | Я надеялся, что ты придёшь. |
 
-### Когда главная часть в passato prossimo, а смысл связан с настоящим
+### Когда главная часть в passato prossimo, а смысл связан с настоящим {level=C1}
 
 Если событие главного глагола **продолжается сейчас**, допустимо presente congiuntivo:
 
 - *Ho sempre pensato che sia una brava persona.* — Я всегда думал, что она хороший человек (и сейчас так думаю).
 - *Mi hanno detto che Anna è partita.* — Мне сказали, что Анна уехала (сообщается сейчас).
 
-### «Будущее» в придаточном с congiuntivo
+### «Будущее» в придаточном с congiuntivo {level=C1}
 
 Congiuntivo не имеет форм будущего. Будущее выражается presente (после presente) или imperfetto (после passato):
 
@@ -1458,7 +1486,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | presente | congiuntivo presente | *Spero che domani piova.* — Надеюсь, завтра пойдёт дождь. |
 | passato | congiuntivo imperfetto | *Speravo che il giorno dopo piovesse.* — Надеялся, что на следующий день пойдёт дождь. |
 
-### Косвенная речь: полные примеры
+### Косвенная речь: полные примеры {level=B2}
 
 | Прямая речь | Косвенная (главная в passato) |
 |---|---|
@@ -1474,11 +1502,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *«Dove vai?»* | *Mi ha chiesto dove andavo.* |
 | *«Credo che sia tardi.»* | *Ha detto che credeva che fosse tardi.* |
 
-### Главная часть в presente: ничего не меняется
+### Главная часть в presente: ничего не меняется {level=B1}
 
 *Dice che è stanco. Dice che ha mangiato. Dice che partirà domani. Dice di venire.* Времена в косвенной речи **не сдвигаются**, но меняются слова времени и местоимения, если нужно (*Dice che verrà qui*).
 
-### Замена местоимений и притяжательных
+### Замена местоимений и притяжательных {level=B2}
 
 | Прямая речь | Косвенная |
 |---|---|
@@ -1487,7 +1515,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *«Voglio venire con voi.»* | *Ha detto che voleva venire con noi.* |
 | *«Dammi il tuo numero.»* | *Mi ha chiesto di dargli il mio numero.* |
 
-### Приказы, просьбы, советы
+### Приказы, просьбы, советы {level=B2}
 
 | Прямая речь | Косвенная |
 |---|---|
@@ -1497,7 +1525,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *«Ti consiglio di partire.»* | *Mi ha consigliato di partire.* |
 | *«Ti prego, resta.»* | *Mi ha pregato di restare.* |
 
-### Типичные ошибки русскоязычных
+### Типичные ошибки русскоязычных {level=B2}
 
 1. **Оставить настоящее время** после прошедшего: *Ha detto che è stanco* → *era stanco* (если речь о прошлом моменте).
 2. **Не использовать condizionale composto** для будущего в прошлом: *Ha detto che verrà* → *sarebbe venuto.*
@@ -1505,7 +1533,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 4. **Прямой вопрос в косвенной речи:** *Mi ha chiesto: dove vai?* → *Mi ha chiesto dove andavo.*
 5. **Приказ через *che*:** *Ha detto che vengo* → *Mi ha detto di venire.*
 
-### Alla consecutio в письме
+### Alla consecutio в письме {level=C1}
 
 В официальном тексте и на экзамене соблюдайте таблицу строго; в живой речи разрешены упрощения (см. [раздел 46](#неостандарт)).
 
@@ -1515,7 +1543,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** условные предложения трёх типов — [drills.f-y.name/it/se](https://drills.f-y.name/it/se).
 :::
 
-### Три типа
+### Три типа {level=B1}
 
 | Тип | Условие | Следствие | Пример | Перевод |
 |---|---|---|---|---|
@@ -1525,11 +1553,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Смешанный:** *Se avessi studiato, ora parlerei bene.* — Если бы я учился, сейчас хорошо говорил бы.
 
-### Реальный тип
+### Реальный тип {level=B1}
 
 Следствие может быть в presente, futuro или imperativo: *Se piove, resto a casa. Se verrai, ti vedrò. Se hai fame, mangia.* После *se* в реальном условии обычно стоит presente (*Se domani piove, resto a casa*); futuro допустимо, если нужно подчеркнуть будущее действие: *Se verrai, ti vedrò.* Русский («если придёшь») ведёт себя так же.
 
-### se + imperfetto в живой речи
+### se + imperfetto в живой речи {level=B2}
 
 В неформальной речи условие нереального типа выражают imperfetto:
 
@@ -1539,7 +1567,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Это норма разговора, но в письменной работе и на экзамене пишите *se lo avessi saputo, non sarei venuto*.
 
-### Союзы-заменители *se*
+### Союзы-заменители *se* {level=C1}
 
 | Союз | Значение | Наклонение |
 |---|---|---|
@@ -1555,7 +1583,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Итальянская схема (*se* + congiuntivo imperfetto + condizionale) почти совпадает с испанской (*si tuviera, iría*). Главное отличие — разговорный *se* + imperfetto, который в испанском не принят.
 
-### Типы условных предложений: расширенная таблица
+### Типы условных предложений: расширенная таблица {level=B2}
 
 | Тип | Значение | Структура | Пример | Перевод |
 |---|---|---|---|---|
@@ -1566,7 +1594,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Смешанный | прошлое → настоящее | *se* + cong. trapassato → condizionale semplice | *Se avessi studiato, ora sarei medico.* | Если бы я учился, сейчас был бы врачом. |
 | Смешанный | настоящее → прошлое | *se* + cong. imperfetto → condizionale composto | *Se fossi più attento, non avrei sbagliato.* | Если бы я был внимательнее, не ошибся бы. |
 
-### Реальный тип: варианты
+### Реальный тип: варианты {level=B1}
 
 | Следствие | Пример |
 |---|---|
@@ -1575,7 +1603,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | imperativo | *Se hai tempo, vieni.* |
 | passato prossimo | *Se hai finito, puoi uscire.* |
 
-### Присоединительные союзы с congiuntivo
+### Присоединительные союзы с congiuntivo {level=C1}
 
 | Союз | Значение | Пример |
 |---|---|---|
@@ -1590,14 +1618,14 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **come se** | как будто | *Come se non sapesse nulla.* |
 | **magari** | если бы | *Magari venisse!* |
 
-### Se vs. quando: реальный тип
+### Se vs. quando: реальный тип {level=B1}
 
 | | Значение | Пример |
 |---|---|---|
 | **se** | неизвестно, будет ли | *Se verrà, sarò felice.* |
 | **quando** | известно, что будет | *Quando verrà, sarò felice.* |
 
-### Периоды без *se*
+### Периоды без *se* {level=C1}
 
 | Способ | Пример | Перевод |
 |---|---|---|
@@ -1607,7 +1635,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Инверсия | *Avessi saputo, non sarei venuto.* | Знай я (книжн.). |
 | *Nel caso* | *Nel caso non venissi…* | |
 
-### Ловушки
+### Ловушки {level=B2}
 
 1. **Condizionale после *se*:** *Se verrei* → *Se venissi.*
 2. **Смешение двух частей:** *Se avessi tempo, sarei venuto* — допустимо только как смешанный тип.
@@ -1617,9 +1645,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 12. Глагольные перифразы: карта по значению {#перифразы}
 
+::: {.drill}
+**Потренироваться:** начать, продолжить, перестать, вот-вот, только что — [drills.f-y.name/it/perifrasi](https://drills.f-y.name/it/perifrasi).
+:::
+
 Перифраза — сочетание вспомогательного (спрягаемого) глагола с инфинитивом, герундием или причастием, передающее одно значение. Ниже — карта по смыслу.
 
-### Начало, продолжение, конец
+### Начало, продолжение, конец {level=A2}
 
 | Значение | Конструкция | Пример и перевод |
 |---|---|---|
@@ -1632,7 +1664,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Бросить | **smettere di** | *Smetti di fumare.* — Брось курить. |
 | Закончить неудачно | **finire per** + inf. | *Ho finito per pagare io.* — Всё закончилось тем, что заплатил я. |
 
-### Будущее и близость
+### Будущее и близость {level=A2}
 
 | Значение | Конструкция | Пример |
 |---|---|---|
@@ -1641,11 +1673,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Собираюсь | **andare a** + inf. | *Vado a mangiare.* — Иду поесть. |
 | Прийти, чтобы | **venire a** | *Vieni a prendermi.* — Приезжай за мной. |
 
-### Возможность, умение, необходимость
+### Возможность, умение, необходимость {level=B1}
 
 *Potere, riuscire a, sapere, dovere, bisognare* (см. [раздел 8](#модальные)). Дополнительно: **avere da** + inf. (*Ho da fare.* — У меня дела); **stare a** + inf. (*Sta a te decidere.* — Тебе решать).
 
-### Повторение и возвращение
+### Повторение и возвращение {level=B1}
 
 | Конструкция | Пример и перевод |
 |---|---|
@@ -1653,7 +1685,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **ricominciare a** | *Ricomincia a nevicare.* — Снова начинает идти снег. |
 | **solere** (книжн.) | *Soleva alzarsi presto.* — Он обычно рано вставал. |
 
-### Каузативы: fare, lasciare + инфинитив
+### Каузативы: fare, lasciare + инфинитив {level=B1}
 
 - **fare + inf.** — «заставить, велеть, дать сделать»: *Mi ha fatto ridere.* — Он меня рассмешил. *Faccio riparare la macchina.* — Я отдаю чинить машину.
 - **lasciare + inf.** — «позволить»: *Lasciami parlare.* — Дай мне сказать.
@@ -1662,7 +1694,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Местоимения при каузативе присоединяются к *fare*: *Lo faccio venire.* — Я заставляю его прийти. С прямым и косвенным: *Gli faccio fare i compiti.* — Я заставляю его делать уроки. *Glielo faccio fare.* — Я заставляю его это сделать.
 
-### Выбор: stare + gerundio или presente
+### Выбор: stare + gerundio или presente {level=B1}
 
 В настоящем итальянский не требует stare + gerundio: *Che fai?* — Что делаешь? — нормально. *Sto leggendo* подчёркивает процесс в данный момент. В русском такого различия нет.
 
@@ -1675,7 +1707,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *comincio a capire* | empiezo a entender | I begin to understand |
 | *finisco di lavorare* | termino de trabajar | I finish working |
 
-### Больше перифраз
+### Больше перифраз {level=B1}
 
 | Значение | Конструкция | Пример | Перевод |
 |---|---|---|---|
@@ -1701,7 +1733,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Закончить | *finire di* | *Finisco di mangiare.* | Заканчиваю есть |
 | Кончиться тем, что | *finire per* | *Finirà per accettare.* | Кончится тем, что согласится |
 
-### Fare + infinito: подробно
+### Fare + infinito: подробно {level=B1}
 
 | Конструкция | Пример | Перевод |
 |---|---|---|
@@ -1713,7 +1745,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | farsi + inf. (вариант) | *Mi sono fatto fare un vestito.* | Мне сшили платье. |
 | far + inf. (с местоимением) | *Fammi vedere. Fammelo sapere.* | Дай посмотреть. Дай знать. |
 
-### Lasciare + infinito
+### Lasciare + infinito {level=B2}
 
 | Пример | Перевод |
 |---|---|
@@ -1722,7 +1754,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Lasciamo perdere.* | Забудем. |
 | *Mi lascia stare.* | Он оставляет меня в покое. |
 
-### Sentire и vedere + infinito или che
+### Sentire и vedere + infinito или che {level=B2}
 
 | Конструкция | Пример | Значение |
 |---|---|---|
@@ -1732,11 +1764,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *sentire che + ind.* | *Sento che canta.* | чувствую, что |
 | *sentire dire* | *Ho sentito dire che…* | слышал, что |
 
-### Перифразы со временем
+### Перифразы со временем {level=B1}
 
 В passato prossimo глагол-помощник ставится в то же время: *Ho cominciato a studiare. Ho finito di lavorare. Ho smesso di fumare.* Вспомогательный — *avere* для *cominciare, finire, continuare*, если за ними идёт инфинитив с *avere*. Для *andare a, venire a, tornare a, stare per* — *essere*: *Sono andato a mangiare. Sono venuto a vedere.*
 
-### Устойчивые обороты
+### Устойчивые обороты {level=B2}
 
 | Фраза | Значение |
 |---|---|
@@ -1758,7 +1790,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 В русском «я люблю книги» — подлежащее «я». В итальянском *Mi piacciono i libri* — буквально «книги нравятся мне»: подлежащее — книги, а тот, кому нравится, стоит в косвенном дополнении (*mi, ti, gli, le, ci, vi, gli*). Глагол согласуется с тем, **что нравится**.
 
-### Piacere
+### Piacere {level=A2}
 
 | Конструкция | Пример и перевод |
 |---|---|
@@ -1772,7 +1804,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Чтобы сказать «я нравлюсь ему»: *Gli piaccio.* Для «люблю человека»: *Amo Maria / Voglio bene a Maria / Mi piace Maria* (последнее — «симпатична»). О любви к людям лучше *voler bene* и *amare*, чем *piacere*.
 
-### Глаголы той же модели
+### Глаголы той же модели {level=A2}
 
 | Глагол | Конструкция | Пример и перевод |
 |---|---|---|
@@ -1788,7 +1820,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **restare, rimanere** | *mi resta X* | *Mi restano due euro.* — У меня остаётся два евро. |
 | **andare** (с приложением) | *mi va* | *Ti va un caffè?* — Хочешь кофе? |
 
-### Какие местоимения ставить
+### Какие местоимения ставить {level=A2}
 
 Косвенное дополнение: *mi, ti, gli (ему), le (ей), ci, vi, gli (им)*. Ударные формы — *a me, a te, a lui, a lei, a noi, a voi, a loro* — ставятся для контраста или в начале: *A me piace, a te no.*
 
@@ -1797,11 +1829,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Ci piace cantare.* — Нам нравится петь.
 - *A loro non piace.* — Им не нравится.
 
-### Двойные местоимения
+### Двойные местоимения {level=B1}
 
 *Mi piace* + *mi* = ударное и безударное: *A me mi piace* — в разговорной речи встречается как усиление, но в стандарте избыточно.
 
-### Ловушки
+### Ловушки {level=B1}
 
 - Русскоязычные говорят *Io piaccio il caffè* — неправильно. Правильно: *Mi piace il caffè.*
 - *Mi manchi* значит «мне тебя не хватает» (скучаю по тебе), а не «ты мне не хватаешь» в смысле «тебя не хватило».
@@ -1818,7 +1850,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Испанская модель *gustar* совпадает, но **mancare** значит «скучать» и «не хватать», а в испанском это два разных выражения (*echar de menos* и *faltar*).
 
-### Больше глаголов типа piacere
+### Больше глаголов типа piacere {level=B1}
 
 | Глагол | Конструкция | Пример | Перевод |
 |---|---|---|---|
@@ -1841,7 +1873,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **andare** | *mi va* | *Ti va di uscire?* | Хочешь выйти? |
 | **riuscire** | *mi riesce* | *Non mi riesce.* | У меня не получается. |
 
-### Piacere: формы и время
+### Piacere: формы и время {level=A2}
 
 | Время | Пример |
 |---|---|
@@ -1853,7 +1885,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | congiuntivo | *Penso che ti piaccia.* |
 | imperativo | *Piaccia o no.* — Нравится или нет. |
 
-### Piacere с инфинитивом и существительным
+### Piacere с инфинитивом и существительным {level=A2}
 
 | Конструкция | Пример |
 |---|---|
@@ -1863,7 +1895,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *piace che* + congiuntivo | *Mi piace che tu sia qui.* — Мне приятно, что ты здесь. |
 | *piacerebbe* | *Mi piacerebbe viaggiare.* — Мне хотелось бы путешествовать. |
 
-### Как сказать «я люблю» разными способами
+### Как сказать «я люблю» разными способами {level=B1}
 
 | Выражение | Оттенок |
 |---|---|
@@ -1876,7 +1908,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Essere appassionato di* | увлечён |
 | *Non vedere l'ora di* | не терпится |
 
-### Ловушки
+### Ловушки {level=B1}
 
 1. **Ошибка согласования:** *Mi piace i libri* → *Mi piacciono i libri.*
 2. **Использование *io* как подлежащего:** *Io piaccio il caffè* → *Mi piace il caffè.*
@@ -1886,7 +1918,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 14. Возвратные, взаимные и «добавочные» глаголы {#возвратные}
 
-### Возвратные глаголы
+::: {.drill}
+**Потренироваться:** возвратные глаголы и разные значения *si* — [drills.f-y.name/it/si](https://drills.f-y.name/it/si).
+:::
+
+### Возвратные глаголы {level=A2}
 
 Возвратные глаголы имеют местоимение **si** в инфинитиве (*lavarsi, alzarsi, vestirsi*) и спрягаются с местоимениями *mi, ti, si, ci, vi, si*.
 
@@ -1901,7 +1937,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 В сложных временах всегда **essere**: *Mi sono lavato. Si è alzata tardi. Ci siamo visti.* Причастие согласуется с подлежащим.
 
-### Три типа si
+### Три типа si {level=B2}
 
 | Тип | Значение | Пример |
 |---|---|---|
@@ -1911,7 +1947,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Безличный** | si impersonale | *Si mangia bene qui.* — Здесь хорошо едят. |
 
 
-### Три способа рассказать об одном событии
+### Три способа рассказать об одном событии {level=B1}
 
 Пассив (*Il bicchiere è stato rotto*) в разговоре звучит тяжеловато, его чаще встречают в новостях. Об одном и том же событии обычно рассказывают одним из трёх способов. Выбор показывает, называем ли мы того, кто это сделал.
 
@@ -1931,7 +1967,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Глаголы, которые и так непереходные, обходятся без *si*: *Mi è caduta la chiave.* — У меня упал ключ. *Ci è finito il latte.* — У нас закончилось молоко. *Gli è morto il gatto.* — У него умер кот.
 
-### Глаголы, которые часто возвратные
+### Глаголы, которые часто возвратные {level=A2}
 
 | Глагол | Значение |
 |---|---|
@@ -1944,7 +1980,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *ricordarsi, dimenticarsi* | помнить, забывать |
 | *fermarsi, sedersi, avvicinarsi* | остановиться, сесть, приблизиться |
 
-### «Добавочные» возвратные местоимения (си для вкуса)
+### «Добавочные» возвратные местоимения (си для вкуса) {level=B2}
 
 Многие глаголы получают лишнее *si* — «для себя». Оно ничего не меняет в смысле, но придаёт разговорный оттенок, подчёркивая **интерес, удовольствие, полный охват**.
 
@@ -1959,7 +1995,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Такое *si* возможно только с **прямым дополнением**: *Mi sono mangiato la torta* — норма; *Mi sono mangiato* без дополнения — нет. Само *mi* — дательный падеж «для себя». В русском похожее есть в «съел-таки», «себе» (*купил себе*).
 
-### Глаголы с разным значением с si и без
+### Глаголы с разным значением с si и без {level=B1}
 
 | Без si | С si |
 |---|---|
@@ -1972,7 +2008,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *andare* — идти | *andarsene* — уходить |
 | *cavare* | *cavarsela* — справиться |
 
-### Глаголы типа andarsene
+### Глаголы типа andarsene {level=B1}
 
 Сочетания с *ne*: *andarsene* — уйти; *starsene* — оставаться; *infischiarsene* — наплевать; *fregarsene* — наплевать (вульг.); *cavarsela* — выпутаться.
 
@@ -1981,18 +2017,18 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Non ce la faccio.* — Я не справляюсь.
 - *Me la cavo.* — Я справляюсь.
 
-### Порядок слов
+### Порядок слов {level=B1}
 
 Местоимение стоит **перед спрягаемым глаголом** или **присоединяется к инфинитиву, герундию, причастию и императиву**: *Mi lavo. Devo lavarmi = Mi devo lavare. Lavandomi… Lavati!*
 
-### Passato prossimo возвратных глаголов
+### Passato prossimo возвратных глаголов {level=A2}
 
 - *Mi sono lavato le mani.* — Я вымыл руки (причастие согласуется с подлежащим, а не с прямым дополнением: *Maria si è lavata le mani*).
 - *Maria si è lavata.* — Мария умылась.
 - *Maria si è lavata le mani.* — Мария вымыла руки.
 - *Ci siamo visti ieri.* — Мы виделись вчера.
 
-### Спряжение возвратного в сложных временах и других формах
+### Спряжение возвратного в сложных временах и других формах {level=B1}
 
 | Форма | Пример |
 |---|---|
@@ -2005,7 +2041,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | gerundio | *Lavandomi, ho cantato.* |
 | congiuntivo | *Penso che si lavi.* |
 
-### Возвратные глаголы: списки по темам
+### Возвратные глаголы: списки по темам {level=A2}
 
 | Тема | Глаголы |
 |---|---|
@@ -2018,7 +2054,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Дела | *iscriversi, laurearsi, trasferirsi, sposarsi, separarsi, licenziarsi* |
 | Память | *ricordarsi, dimenticarsi, accorgersi, rendersi conto* |
 
-### Взаимные глаголы
+### Взаимные глаголы {level=B1}
 
 | Форма | Пример | Перевод |
 |---|---|---|
@@ -2028,7 +2064,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | с *l'un l'altro* | *Si guardarono l'un l'altro.* | Они посмотрели друг на друга. |
 | с *a vicenda* | *Si aiutano a vicenda.* | Они помогают друг другу. |
 
-### Возвратные глаголы с разным значением
+### Возвратные глаголы с разным значением {level=B1}
 
 | Без возвратного | С возвратным |
 |---|---|
@@ -2051,7 +2087,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *trovare* — найти | *trovarsi* — оказаться, находиться |
 | *vestire* — одеть | *vestirsi* — одеваться |
 
-### «Добавочное» si: правила
+### «Добавочное» si: правила {level=B2}
 
 1. Только с **прямым дополнением**: *Mi sono mangiato una pizza* (✓), *Mi sono mangiato* (✗).
 2. Только в **разговорной речи**, не в деловом письме.
@@ -2067,7 +2103,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Mi sono preso una pausa.* | Я взял паузу. |
 | *Mi sono comprato le scarpe.* | Я купил себе туфли. |
 
-### Ловушки
+### Ловушки {level=B1}
 
 1. **Забыть *si*:** *Alzo alle sette* → *Mi alzo alle sette.*
 2. **Использовать *avere*:** *Ho lavato* (кого-то) vs *Mi sono lavato* (сам).
@@ -2076,6 +2112,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 5. **Местоимение в императиве:** *Alzati! / Si alzi!*
 
 ## 15. «Стать»: diventare, farsi, venire, rimanere, andare {#стать}
+
+::: {.drill}
+**Потренироваться:** *diventare, farsi, rimanere, venire* — [drills.f-y.name/it/diventare](https://drills.f-y.name/it/diventare).
+:::
 
 В русском «стать» — один глагол. В итальянском выбор зависит от того, **что именно** меняется.
 
@@ -2094,7 +2134,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **risultare** | «оказаться» (официально) | *Risulta che…* — Выходит, что… |
 | **tornare** | «снова стать» | *Sono tornato giovane.* — Я снова стал молодым. |
 
-### Часто употребляемые фразы
+### Часто употребляемые фразы {level=B1}
 
 - *Si sta facendo buio.* — Темнеет.
 - *Si è fatto tardi.* — Уже поздно.
@@ -2111,7 +2151,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 16. Пассив, безличные конструкции и порядок слов {#пассив-и-порядок-слов}
 
-### Пассив
+### Пассив {level=B2}
 
 | Конструкция | Когда | Пример и перевод |
 |---|---|---|
@@ -2122,7 +2162,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Агент пассива вводится предлогом **da**: *Il libro è stato scritto da Eco.* — Книга написана Эко.
 
-### Si passivante и безличное
+### Si passivante и безличное {level=B1}
 
 | Конструкция | Согласование | Пример |
 |---|---|---|
@@ -2133,7 +2173,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 В **сложных временах** с si безличным — **essere** и мн. причастие: *Si è mangiato bene.* — Хорошо поели. *Si è arrivati tardi.* — Приехали поздно.
 
-### Безличные глаголы
+### Безличные глаголы {level=A2}
 
 *Bisogna* («нужно»), *occorre, basta, conviene, sembra, pare, succede, capita, piove, nevica*, *è necessario, è meglio, è possibile*.
 
@@ -2141,7 +2181,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Conviene aspettare.* — Лучше подождать.
 - *Piove.* — Идёт дождь.
 
-### Порядок слов
+### Порядок слов {level=B1}
+
+::: {.drill}
+**Потренироваться:** собрать фразу из слов — [drills.f-y.name/it/ordinare](https://drills.f-y.name/it/ordinare).
+:::
 
 Нейтральный порядок — SVO: *Anna mangia la mela.* В разговоре часто переставляют для выделения.
 
@@ -2158,7 +2202,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Прилагательные: перед существительным и после (см. [раздел 27](#сравнения-и-прилагательные)).
 
-### Cos'è / c'è
+### Cos'è / c'è {level=A2}
 
 | Фраза | Значение |
 |---|---|
@@ -2169,7 +2213,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 *C'è un libro sul tavolo.* — На столе лежит книга. *Il libro è sul tavolo.* — Книга на столе.
 
-### Essere или stare
+### Essere или stare {level=A2}
 
 | Глагол | Когда | Пример |
 |---|---|---|
@@ -2178,7 +2222,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 *Stare* не используется как «быть» в общем смысле; для места постоянного чаще *essere*: *Roma è in Italia.* Но *Come sta Anna? — Sta bene.* — Как Анна? — Хорошо.
 
-### Passive: примеры по временам
+### Passive: примеры по временам {level=B2}
 
 | Время | Пример | Перевод |
 |---|---|---|
@@ -2189,7 +2233,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | condizionale | *La casa sarebbe costruita.* | Дом бы построили. |
 | congiuntivo | *Penso che sia venduta.* | Думаю, продан. |
 
-### Venire и andare в пассиве
+### Venire и andare в пассиве {level=B2}
 
 | Конструкция | Значение | Пример |
 |---|---|---|
@@ -2197,7 +2241,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **andare + participio** | необходимость | *La lettera va spedita.* — Письмо нужно отправить. |
 | **andare** + потеря | потерян | *Il libro è andato perduto.* |
 
-### Si passivante и si impersonale: различия
+### Si passivante и si impersonale: различия {level=B2}
 
 | Тип | Структура | Пример | Согласование |
 |---|---|---|---|
@@ -2207,7 +2251,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **si impersonale + сложное время** | si + essere + part. мн. | *Si è mangiato.* | essere + мн. причастие |
 | **si passivante + сложное** | si + è / sono + part. | *Si sono vendute le case.* | согласуется с сущ. |
 
-### Безличные формы с si и местоимениями
+### Безличные формы с si и местоимениями {level=B2}
 
 | Фраза | Перевод |
 |---|---|
@@ -2218,7 +2262,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Ci si vede domani.* | Увидимся завтра. |
 | *Si sta bene qui.* | Здесь хорошо. |
 
-### Дислокация: подробно
+### Дислокация: подробно {level=B2}
 
 | Тип | Структура | Пример | Перевод |
 |---|---|---|---|
@@ -2230,7 +2274,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Дислокация — норма разговорной речи. Русскому порядок слов знаком («Книгу я прочитал»), поэтому такие фразы легко строить по аналогии.
 
-### Cleft: выделение
+### Cleft: выделение {level=C1}
 
 | Конструкция | Пример | Перевод |
 |---|---|---|
@@ -2239,13 +2283,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *È con te che voglio parlare.* | | Именно с тобой я хочу поговорить. |
 | *Quello che* | *Quello che voglio è pace.* | Чего я хочу — это покоя. |
 
-### Порядок слов в вопросе и отрицании
+### Порядок слов в вопросе и отрицании {level=A2}
 
 - Вопрос: порядок прямой, меняется интонация: *Vieni domani?*
 - Отрицание: *non* перед глаголом: *Non vengo.* В сложных временах — *non ho mangiato.* *Non* перед местоимением: *Non lo vedo.*
 - Усиление: *Non ho mai visto.* *Non ho visto nessuno.* *Non… niente.*
 
-### Положение наречий
+### Положение наречий {level=B1}
 
 | Наречие | Положение | Пример |
 |---|---|---|
@@ -2256,7 +2300,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 17. Похожие глаголы (1): движение и встречи {#похожие-глаголы}
 
-### Andare, venire
+::: {.drill}
+**Потренироваться:** *andare* или *venire*, *sapere* или *conoscere* и другие пары — [drills.f-y.name/it/verbi-simili](https://drills.f-y.name/it/verbi-simili).
+:::
+
+### Andare, venire {level=A2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2265,7 +2313,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 В итальянском, как и в русском, «иду к тебе» — *vengo da te* (центр — собеседник). Англичане скажут *I'm coming*, русские — «иду»; итальянец с глаголом движения **к адресату** выбирает *venire*.
 
-### Portare, prendere
+### Portare, prendere {level=A2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2274,7 +2322,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **portare via** | унести | *Hanno portato via la macchina.* |
 | **riportare** | вернуть | *Riporto il libro domani.* |
 
-### Uscire, partire, lasciare
+### Uscire, partire, lasciare {level=A2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2283,7 +2331,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **lasciare** | оставить | *Ho lasciato le chiavi.* — Я оставил ключи. *Lasciami in pace!* — Оставь меня в покое. |
 | **andarsene** | уходить | *Me ne vado.* — Я ухожу. |
 
-### Tornare, ritornare, rientrare, ritornare
+### Tornare, ritornare, rientrare, ritornare {level=A2}
 
 *Tornare* — вернуться (общий). *Ritornare* — вернуться (оттенок более формальный). *Rientrare* — вернуться внутрь или домой. *Restituire / rendere* — возвращать вещь.
 
@@ -2291,7 +2339,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Rientro alle nove.* — Я вернусь в девять.
 - *Ti restituisco il libro.* — Я верну тебе книгу.
 
-### Restare, rimanere, stare
+### Restare, rimanere, stare {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2300,7 +2348,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **abitare, vivere** | жить | *Abito a Roma.* — Живу в Риме. |
 | **soggiornare** | проживать временно | *Soggiornano in albergo.* |
 
-### Incontrare, trovare, conoscere, vedere
+### Incontrare, trovare, conoscere, vedere {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2311,11 +2359,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **trovarsi** | оказаться, находиться | *Mi trovo bene qui.* — Мне здесь хорошо. |
 | **incontrarsi** | встретиться | *Ci incontriamo alle otto.* — Встречаемся в восемь. |
 
-### Entrare, arrivare, raggiungere
+### Entrare, arrivare, raggiungere {level=B1}
 
 *Entrare in / a*, *arrivare a / in*, *raggiungere* (достичь). *Entro in casa. Arrivo a Roma. Raggiungo la meta.*
 
-### Больше пар
+### Больше пар {level=B1}
 
 | Пара | Различие | Пример |
 |---|---|---|
@@ -2333,7 +2381,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **lasciare / lasciarsi** | оставить / расстаться | *Ho lasciato le chiavi. / Si sono lasciati.* |
 | **muoversi / spostarsi** | двигаться / перемещаться | *Mi muovo.* |
 
-### Время и место: *stare, essere, trovarsi*
+### Время и место: *stare, essere, trovarsi* {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2344,7 +2392,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **vivere** | жить | *Vivo a Roma.* |
 | **risiedere** | проживать (официально) | *Risiedo a Roma.* |
 
-### Идти и ехать
+### Идти и ехать {level=A2}
 
 | Способ | Выражение |
 |---|---|
@@ -2359,13 +2407,17 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Глагол *andare* не различает «идти» и «ехать» — способ уточняется предложной группой.
 
-### Заходить, заглядывать
+### Заходить, заглядывать {level=B1}
 
 *Passare da* — зайти к: *Passo da te domani.* *Fare un salto* — заскочить. *Fare un giro* — прогуляться. *Venire a trovare* — навестить: *Vieni a trovarmi.*
 
 ## 18. Похожие глаголы (2): речь, знание, восприятие {#похожие-глаголы-2}
 
-### Движение, учёба, бытовые действия и ощущения
+::: {.drill}
+**Потренироваться:** *andare* или *venire*, *sapere* или *conoscere* и другие пары — [drills.f-y.name/it/verbi-simili](https://drills.f-y.name/it/verbi-simili).
+:::
+
+### Движение, учёба, бытовые действия и ощущения {level=B1}
 
 **Движение.** *spostare il tavolo* — передвинуть стол. *spostarsi* — подвинуться. *trasferirsi in un’altra città* — переехать в другой город.
 
@@ -2379,7 +2431,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Впечатление.** *sembrare stanco* — казаться усталым. *assomigliare al padre* — быть похожим на отца.
 
-### Попытка, ожидание и результат
+### Попытка, ожидание и результат {level=B1}
 
 *Perdere* подходит и для вещи, и для упущенной возможности. *Ho perso le chiavi.* — Я потерял ключи. *Ho perso il treno.* — Я опоздал на поезд.
 
@@ -2397,7 +2449,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Нехватка и избыток.** *Manca una sedia.* — не хватает одного стула. *C’è una sedia di troppo.* — один стул лишний.
 
-### Dire, parlare, raccontare
+### Dire, parlare, raccontare {level=A2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2408,7 +2460,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **rispondere** | ответить | *Rispondo a Maria.* — Отвечаю Марии. |
 | **pregare** | просить, молиться | *Ti prego.* — Прошу тебя. |
 
-### Sapere, conoscere
+### Sapere, conoscere {level=A2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2417,7 +2469,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Правило: **sapere + что / как**; **conoscere + кого / что (объект)**.
 
-### Guardare, vedere, osservare
+### Guardare, vedere, osservare {level=A2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2425,14 +2477,14 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **vedere** | видеть | *Vedo una luce.* — Вижу свет. |
 | **osservare** | наблюдать | *Osserva le stelle.* |
 
-### Ascoltare, sentire
+### Ascoltare, sentire {level=A2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
 | **ascoltare** | слушать (намеренно) | *Ascolto la musica.* — Слушаю музыку. |
 | **sentire** | слышать, чувствовать | *Sento un rumore. Sento freddo.* |
 
-### Pensare, credere
+### Pensare, credere {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2442,7 +2494,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **credere a / in** | верить | *Credo a Maria. Credo in Dio.* |
 | **credere che** | полагать | *Credo che sia tardi.* |
 
-### Mettere, porre, posare
+### Mettere, porre, posare {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2451,15 +2503,15 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **posare** | класть бережно | *Posa il bicchiere.* |
 | **mettersi** | надеть | *Mi metto la giacca.* |
 
-### Lasciare, abbandonare
+### Lasciare, abbandonare {level=B2}
 
 *Lasciare* — оставить (общий); *abbandonare* — бросить (с чувством); *lasciarsi* — расстаться.
 
-### Chiedere, domandare
+### Chiedere, domandare {level=B1}
 
 *Chiedere* и *domandare* синонимы для «спросить»; **chiedere** также значит «просить»: *Chiedo un favore.* *Domandare* только «спросить»: *Domando perché.*
 
-### Больше пар по речи и знанию
+### Больше пар по речи и знанию {level=B1}
 
 | Пара | Различие | Пример |
 |---|---|---|
@@ -2478,7 +2530,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **credere / ritenere** | верить, полагать | *Credo che… Ritengo che…* |
 | **aspettare / attendere** | ждать | *Aspetto il treno.* |
 
-### Восприятие
+### Восприятие {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -2493,7 +2545,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **annusare** | нюхать | *Annusa i fiori.* |
 | **sembrare, parere** | казаться | *Mi sembra bello.* |
 
-### Предметы и действия
+### Предметы и действия {level=B1}
 
 | Пара | Различие |
 |---|---|
@@ -2510,7 +2562,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **fare / creare / produrre** | делать / создавать / производить |
 | **usare / utilizzare / adoperare** | использовать |
 
-### Перевод русских «взять», «класть», «ставить»
+### Перевод русских «взять», «класть», «ставить» {level=B1}
 
 Русские «взять, положить, поставить» не имеют точного соответствия: *prendere* = взять, *mettere* = положить, поставить, надеть, *portare* = принести, *tenere* = держать, оставить, *lasciare* = оставить, *posare* = поставить бережно, *appoggiare* = опереть, прислонить.
 
@@ -2528,13 +2580,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** род существительных и множественное число — [drills.f-y.name/it/genere](https://drills.f-y.name/it/genere).
 :::
 
-### Названия жителей, языков и прилагательные национальности
+### Названия жителей, языков и прилагательные национальности {level=A2}
 
 *la Francia* — Франция. *una francese* — француженка. *il francese* — французский язык. *film francesi* — французские фильмы.
 
 Названия жителей, языков и прилагательные пишутся со строчной буквы. Сравните *un film francese* — французский фильм и *due commedie francesi* — две французские комедии.
 
-### Род
+### Род {level=A1}
 
 В итальянском два рода: мужской и женский. Среднего нет. Род почти всегда виден по окончанию, но в паре с русским род часто не совпадает.
 
@@ -2548,7 +2600,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Нет совпадения с русским:** *il sole* (м.) — «солнце» (ср.); *la luna* (ж.) — «луна» (ж.); *il mare* (м.) — «море» (ср.); *la mano* (ж.) — «рука» (ж.); *il latte* (м.) — «молоко» (ср.); *la sera* (ж.) — «вечер» (м.); *il giorno* (м.) — «день» (м.); *l'albero* (м.) — «дерево» (ср.); *la finestra* (ж.) — «окно» (ср.).
 
-### Женский род профессий
+### Женский род профессий {level=A2}
 
 | М. | Ж. | Перевод |
 |---|---|---|
@@ -2562,7 +2614,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *il medico* | *la dottoressa / il medico* | врач |
 | *il sindaco* | *la sindaca / il sindaco* | мэр |
 
-### Множественное число
+### Множественное число {level=A1}
 
 | Единственное | Множественное | Пример |
 |---|---|---|
@@ -2572,7 +2624,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **-e** | **-i** | *padre → padri; notte → notti; fiore → fiori* |
 | ударная гласная, сокращения, слова на согласную | не меняются | *la città → le città; il caffè → i caffè; il re → i re; il film → i film; l'auto → le auto* |
 
-### Особые случаи
+### Особые случаи {level=B1}
 
 | Правило | Пример |
 |---|---|
@@ -2585,13 +2637,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **-io → -i**, если *i* безударная | *il figlio → i figli; il viaggio → i viaggi* |
 | **-io → -ii**, если *i* ударная | *lo zio → gli zii; il pendio → i pendii* |
 
-### Мужской род с женским мн. числом на -a
+### Мужской род с женским мн. числом на -a {level=B1}
 
 Некоторые слова мужского рода образуют множественное число на **-a** (женский род): *il braccio → le braccia; il dito → le dita; il ginocchio → le ginocchia; il labbro → le labbra; il lenzuolo → le lenzuola; l'uovo → le uova; il paio → le paia; il centinaio → le centinaia; il migliaio → le migliaia; il muro → le mura* (стены города).
 
 Многие из них имеют вторую форму на **-i** с иным значением: *i bracci* (ручки, рычаги), *le dita / i diti* (пальцы / пальцы по отдельности), *i muri* (стены дома).
 
-### Слова с неправильным числом
+### Слова с неправильным числом {level=B1}
 
 | Особенность | Примеры |
 |---|---|
@@ -2600,7 +2652,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Слова иного происхождения без изменения | *lo sport → gli sport; il computer → i computer; il bar → i bar* |
 | Сокращённые | *la foto → le foto; la moto → le moto; l'auto → le auto; il cinema → i cinema* |
 
-### Согласование прилагательных
+### Согласование прилагательных {level=A2}
 
 Прилагательные согласуются с существительным в роде и числе.
 
@@ -2620,7 +2672,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Испанский имеет те же роды, но слова не всегда совпадают (*il fiore* — *la flor*; *il latte* — *la leche*; *il mare* — *el mar* / *la mar*). Если знаете испанский, сверяйтесь со словарём.
 
-### Больше о роде
+### Больше о роде {level=A2}
 
 | Тема | Правило | Пример |
 |---|---|---|
@@ -2635,7 +2687,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Названия месяцев | м.р. | *il maggio* |
 | Аббревиатуры | по основному слову | *la RAI (la radio), il PIL (prodotto)* |
 
-### Слова с разным значением в м.р. и ж.р.
+### Слова с разным значением в м.р. и ж.р. {level=B1}
 
 | М.р. | Ж.р. |
 |---|---|
@@ -2667,7 +2719,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *la notte* (ж.) | ночь (ж.) |
 | *la fine* (ж.) | конец (м.) |
 
-### Множественное число: сложные случаи
+### Множественное число: сложные случаи {level=B1}
 
 | Случай | Правило | Пример |
 |---|---|---|
@@ -2687,7 +2739,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **-i** и **-ie** | не меняются | *la crisi → le crisi, la specie → le specie* |
 | **составные** | меняется второе слово | *il capostazione → i capistazione, la ferrovia → le ferrovie* |
 
-### Неправильные множественные
+### Неправильные множественные {level=B1}
 
 | Единственное | Множественное |
 |---|---|
@@ -2701,7 +2753,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *il paio* | *le paia* |
 | *l'uovo* | *le uova* |
 
-### Прилагательные: детали
+### Прилагательные: детали {level=B1}
 
 | Тип | Пример |
 |---|---|
@@ -2714,7 +2766,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **составные цвета** | *verde chiaro, blu scuro* — не меняются |
 | **-ore / -trice** | *lavoratore / lavoratrice* |
 
-### Ловушки
+### Ловушки {level=B1}
 
 1. **Род по окончанию:** *il problema, il sistema* (м.р. на *-a*).
 2. **Забыть плюрал на -a:** *le braccia, le uova, le dita.*
@@ -2728,7 +2780,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** формы артикля и когда он нужен — [drills.f-y.name/it/articoli](https://drills.f-y.name/it/articoli).
 :::
 
-### Определённый артикль
+### Определённый артикль {level=A1}
 
 | | М. ед. | М. мн. | Ж. ед. | Ж. мн. |
 |---|---|---|---|---|
@@ -2739,7 +2791,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *il ragazzo, i ragazzi, lo zaino, gli zaini, l'uomo, gli uomini*
 - *la ragazza, le ragazze, l'amica, le amiche*
 
-### Неопределённый артикль
+### Неопределённый артикль {level=A1}
 
 | | М. | Ж. |
 |---|---|---|
@@ -2749,7 +2801,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Множественного числа у неопределённого артикля нет; вместо него используют **партитив** (*dei libri*) или не ставят ничего.
 
-### Когда артикль нужен
+### Когда артикль нужен {level=A2}
 
 | Ситуация | Правило | Пример |
 |---|---|---|
@@ -2763,7 +2815,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Названия с титулами | определённый | *il dottor Rossi, la professoressa Bianchi* |
 | Фамилии (разг.) | определённый | *La Bianchi è venuta.* |
 
-### Когда артикля нет
+### Когда артикля нет {level=A2}
 
 | Ситуация | Пример |
 |---|---|
@@ -2776,19 +2828,19 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | После *di* в значении «из»: | *una tazza di tè* |
 | Заголовки, объявления, этикетки | *Vendesi casa.* |
 
-### Артикль с притяжательными
+### Артикль с притяжательными {level=A2}
 
 С притяжательными артикль **обязателен**, кроме единственного числа родственников: *il mio libro*, *la mia casa*, *i miei amici*, **но** *mia madre*, *mio fratello*, *tuo padre*, *nostra zia* (наша тётя). Исключения: *il mio papà, la mia mamma* (разговорные формы), *i miei genitori, le mie sorelle* (мн. число), *il mio fratellino* (уменьшительное).
 
-### Артикль с именами и фамилиями
+### Артикль с именами и фамилиями {level=B1}
 
 Перед женскими фамилиями в разговорной речи встречается артикль (*la Rossi*); перед мужскими — нет (*Rossi*). Перед именами артикль в стандарте не ставится, но в Северной Италии *la Maria* слышно часто.
 
-### Артикль и предлог (слитные формы)
+### Артикль и предлог (слитные формы) {level=A2}
 
 См. [раздел 21](#слитные-предлоги).
 
-### Партитив (del, dello, dei…)
+### Партитив (del, dello, dei…) {level=B1}
 
 Партитив — «немного, несколько»:
 
@@ -2825,7 +2877,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Самая заметная разница: **артикль с притяжательными** — *la mia casa*, а не *mia casa*; и **партитив**.
 
-### Выбор формы определённого артикля: подробно
+### Выбор формы определённого артикля: подробно {level=A2}
 
 | Начало слова | М. ед. | М. мн. | Ж. ед. | Ж. мн. | Пример |
 |---|---|---|---|---|---|
@@ -2838,7 +2890,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Выбор артикля определяется **первым звуком слова, стоящего непосредственно после артикля**, а не существительного: *lo studente*, но *il bravo studente*; *l'amico*, но *il vecchio amico*, *gli amici*, но *i bravi amici*.
 
-### Неопределённый артикль: подробно
+### Неопределённый артикль: подробно {level=A2}
 
 | Начало слова | М. | Ж. |
 |---|---|---|
@@ -2848,7 +2900,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Правило: перед женским существительным на гласную нужен апостроф (*un'amica*), перед мужским — нет (*un amico*). Ошибка *un'amico* — очень частая.
 
-### Определённый или неопределённый: сравнение
+### Определённый или неопределённый: сравнение {level=A2}
 
 | Ситуация | Определённый | Неопределённый |
 |---|---|---|
@@ -2859,7 +2911,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Профессия (после *essere*) | | *Sono un medico.* (с оценкой, уточнением: *Sono un bravo medico.*) |
 | Профессия (без прилагательного) | | *Sono medico.* — **без артикля** |
 
-### Артикль с географическими названиями
+### Артикль с географическими названиями {level=B1}
 
 | Тип | Артикль | Пример |
 |---|---|---|
@@ -2874,7 +2926,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **С предлогом:** *Vado in Italia* (без артикля); *Vado nell'Italia del Nord* (с определением — с артиклем); *Vivo negli Stati Uniti* (мн. число — артикль нужен).
 
-### Артикль с днями и временем
+### Артикль с днями и временем {level=A2}
 
 | Выражение | Значение | Пример |
 |---|---|---|
@@ -2886,7 +2938,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *il* + дата | числа | *Il 5 maggio.* |
 | *alle* + число | в … часов | *Alle otto.* |
 
-### Артикль с притяжательными: полный перечень
+### Артикль с притяжательными: полный перечень {level=A2}
 
 | Случай | Артикль | Пример |
 |---|---|---|
@@ -2899,11 +2951,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *mamma, papà, nonno, nonna* | **да (по обычаю)** | *la mia mamma, il mio papà* (в Тоскане допустимо без артикля) |
 | Устойчивые формулы | **нет** | *a casa mia, a mio parere, in mia presenza, mio malgrado* |
 
-### Артикль с частями тела и одеждой
+### Артикль с частями тела и одеждой {level=A2}
 
 В итальянском (как в русском и в отличие от английского) часть тела обычно с **определённым артиклем**, без притяжательного: *Mi lavo le mani. Ho mal di testa. Alzo la mano. Si è rotto la gamba.* Притяжательное нужно, чтобы избежать неясности: *Ho perso la mia borsa.*
 
-### Артикль в обобщении
+### Артикль в обобщении {level=B1}
 
 | Тип | Пример | Перевод |
 |---|---|---|
@@ -2912,7 +2964,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Вещество | *L'acqua bolle a cento gradi.* | Вода кипит при ста градусах. |
 | Но в негативе или после *di* | *Non ho tempo. Voglio un po' d'acqua.* | |
 
-### Когда артикль опускается
+### Когда артикль опускается {level=B1}
 
 | Позиция | Пример |
 |---|---|
@@ -2925,7 +2977,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | В обращении к званию | *Signor Rossi, dottor Bianchi* |
 | После *come, da, in qualità di* | *Lavoro come insegnante.* |
 
-### Тонкие различия
+### Тонкие различия {level=B1}
 
 | Фраза | Значение |
 |---|---|
@@ -2940,7 +2992,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Il caffè è buono* | (этот) кофе хороший |
 | *Il caffè fa male* | кофе вредно (в целом) |
 
-### Ловушки для русскоязычных
+### Ловушки для русскоязычных {level=A2}
 
 1. **Забывать артикль:** *Ho comprato libro* → *un libro / il libro*.
 2. **Ставить артикль перед профессией:** *Sono un medico* → *Sono medico.*
@@ -2950,7 +3002,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 6. **Не сливать предлог:** *di il libro* → *del libro*; *a il cinema* → *al cinema*.
 7. **Партитив в отрицании:** *Non ho dei libri* → *Non ho libri.*
 
-### Партитив: подробнее
+### Партитив: подробнее {level=B1}
 
 Партитив образуется как слитный предлог *di + артикль*: *del, dello, della, dell', dei, degli, delle*.
 
@@ -2985,7 +3037,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** слитные предлоги и выбор a или in — [drills.f-y.name/it/preposizioni-articolate](https://drills.f-y.name/it/preposizioni-articolate).
 :::
 
-### Таблица слитных форм
+### Таблица слитных форм {level=A2}
 
 Предлоги **a, da, di, in, su** сливаются с определённым артиклем.
 
@@ -2999,7 +3051,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Предлоги *con, per, tra / fra*** обычно не сливаются: *con il, per la, tra i.* Форма *col* (con + il) и *coi* (con + i) допустима, но редка.
 
-### Как выбрать слитную форму
+### Как выбрать слитную форму {level=A2}
 
 Отдельного правила для слитных форм нет: сначала выбирают артикль, потом приклеивают к нему предлог. Если артикль выбран верно, слитная форма получится сама.
 
@@ -3042,7 +3094,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *ai zii* | *agli zii* | *z* → *gli* |
 | *nel zaino* | *nello zaino* | *z* → *lo* |
 
-### Когда сливаются
+### Когда сливаются {level=A2}
 
 - *Vado al cinema.* — Иду в кино.
 - *Il libro è sul tavolo.* — Книга на столе.
@@ -3052,7 +3104,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Не сливаются**, если нет артикля: *in casa, a scuola, da Maria, di sera, per strada.*
 
-### Предлоги с названиями мест
+### Предлоги с названиями мест {level=A2}
 
 | Тип места | Предлог | Пример |
 |---|---|---|
@@ -3065,7 +3117,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Здание, организация | **in, a** | *in banca, in ufficio, a scuola, in chiesa, a teatro, al cinema* |
 | Человек | **da** | *Vado da Maria. Sto dal dottore.* — Иду к Марии. Я у врача. |
 
-### A или in: как выбрать
+### A или in: как выбрать {level=A2}
 
 Главный принцип: **a** — для точки на карте (город, маленький остров), **in** — для территории, внутри которой находишься (страна, регион, большой остров, континент). Предлог один и тот же для «где» и «куда»: *Sono a Roma. Vado a Roma.* — Я в Риме. Еду в Рим. *Sono in Toscana. Vado in Toscana.* — Я в Тоскане. Еду в Тоскану. «Откуда» — всегда *da*: *Torno da Roma, torno dalla Toscana.* — Возвращаюсь из Рима, из Тосканы.
 
@@ -3090,11 +3142,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Со временем: *in estate, in inverno* — летом, зимой; с месяцами годятся оба: *a maggio, in maggio* — в мае (*a* чаще в разговоре); с праздниками — *a*: *a Natale, a Pasqua* — на Рождество, на Пасху.
 
-### Da: «к, у, от, с»
+### Da: «к, у, от, с» {level=B1}
 
 *Da* + человек = «к, у»: *Vado dal medico. Sono dalla nonna.* *Da* + место = «из, от»: *Vengo da Roma. Da qui a lì.* Также *da* = «с (времени)», «в качестве» и «для, чтобы».
 
-### Di: принадлежность и происхождение
+### Di: принадлежность и происхождение {level=A2}
 
 - *Il libro di Maria.* — Книга Марии.
 - *Sono di Roma.* — Я из Рима.
@@ -3102,19 +3154,19 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Parlo di te.* — Говорю о тебе.
 - *Più grande di me.* — Больше меня.
 
-### In: «в, на»
+### In: «в, на» {level=A2}
 
 - *In Italia, in macchina, in treno, in bicicletta* — средства передвижения: *in*, но *a piedi, a cavallo*.
 - *In inverno, in estate* — времена года (*in primavera, in autunno*).
 - *Nel 2020* — в 2020 году.
 
-### Su: «на, о»
+### Su: «на, о» {level=B1}
 
 - *Sul tavolo* — на столе.
 - *Un libro sulla storia* — книга об истории.
 - *Su Facebook* — на Фейсбуке.
 
-### Артикль после *a, di, in, da* в устойчивых сочетаниях
+### Артикль после *a, di, in, da* в устойчивых сочетаниях {level=B1}
 
 | Без артикля | С артиклем |
 |---|---|
@@ -3124,7 +3176,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 *Vado a scuola* — иду в школу (учиться); *Vado alla scuola di Maria* — иду в школу Марии (определённую).
 
-### In или nel: когда нужен артикль
+### In или nel: когда нужен артикль {level=B1}
 
 *Nel, nella, nei…* — это тот же *in*, только с артиклем. Выбирать приходится не предлог, а артикль: нужен он или нет.
 
@@ -3149,7 +3201,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 С городами *nel* не бывает: *a Roma* — в Риме. Артикль появляется, только если у города есть определение (*nella Roma antica* — в Древнем Риме) или артикль входит в название (*all'Aia* — в Гааге).
 
-### Предлоги с артиклем: больше примеров
+### Предлоги с артиклем: больше примеров {level=A2}
 
 | Предлог | Пример | Перевод |
 |---|---|---|
@@ -3169,7 +3221,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **su + il → sul** | *Sul tavolo.* | На столе. |
 | **su + la → sulla** | *Sulla sedia.* | На стуле. |
 
-### Предлоги: типичные сочетания
+### Предлоги: типичные сочетания {level=B1}
 
 | Предлог | Типичные слова |
 |---|---|
@@ -3182,7 +3234,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **con** | *con me, con amici, con piacere, con calma* |
 | **tra / fra** | *tra amici, tra due ore, tra noi, fra le altre cose* |
 
-### Постоянные ошибки
+### Постоянные ошибки {level=B1}
 
 | Ошибка | Правильно |
 |---|---|
@@ -3199,7 +3251,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *In mia camera* | *Nella mia camera / In camera mia* |
 | *Ti amo così molto* | *Ti amo così tanto* |
 
-### A + инфинитив и di + инфинитив
+### A + инфинитив и di + инфинитив {level=B1}
 
 | Глагол | Предлог | Пример |
 |---|---|---|
@@ -3224,7 +3276,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** местоимения lo, gli, le и glielo — [drills.f-y.name/it/pronomi](https://drills.f-y.name/it/pronomi).
 :::
 
-### Таблица
+### Таблица {level=A2}
 
 | Лицо | Подлежащее | Прямое (кого, что) | Косвенное (кому) | Ударное (после предлога) |
 |---|---|---|---|---|
@@ -3240,7 +3292,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Безударные формы ставятся **перед глаголом**: *Lo vedo.* (Вижу его), *Le ho scritto.* (Я ей написал). С инфинитивом, герундием, императивом и причастием они присоединяются к концу: *Vederlo, vedendolo, vedilo*.
 
-### Прямое дополнение
+### Прямое дополнение {level=A2}
 
 - *Hai visto Maria? — Sì, la vedo spesso.* — Ты видел Марию? — Да, часто её вижу.
 - *Compro il libro. → Lo compro.*
@@ -3248,7 +3300,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Elisione:** *lo, la* теряют гласную перед гласной: *l'ho visto, l'ho vista.* Но *li, le* не теряют: *li ho visti.*
 
-### Согласование причастия с lo, la, li, le
+### Согласование причастия с lo, la, li, le {level=B1}
 
 Если в сложном времени прямое дополнение выражено местоимением *lo, la, li, le*, причастие согласуется с ним:
 
@@ -3259,7 +3311,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 С *mi, ti, ci, vi* согласование необязательно: *Maria mi ha visto(a).*
 
-### Косвенное дополнение
+### Косвенное дополнение {level=A2}
 
 - *Scrivo a Maria. → Le scrivo.*
 - *Do il libro a Paolo. → Gli do il libro.*
@@ -3267,7 +3319,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 *Loro* ставится **после** глагола: *Scrivo loro.* В разговоре его заменяют на *gli*.
 
-### Сочетание местоимений
+### Сочетание местоимений {level=B1}
 
 Косвенное предшествует прямому и меняется:
 
@@ -3285,15 +3337,15 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Обратите внимание: *gli, le* + *lo* = *glielo* (оба рода, ед. и мн. дополнение слитно).
 
-### Место с модальными глаголами и инфинитивом
+### Место с модальными глаголами и инфинитивом {level=B1}
 
 *Lo voglio fare = Voglio farlo.* *Te lo posso dare = Posso dartelo.* Оба варианта верны.
 
-### Ударные формы
+### Ударные формы {level=A2}
 
 Используются после предлога, для контраста, в ответе: *Vengo con te. Lo dico a te, non a lui. Chi è? — Io!* Для усиления: *Parlo di me. Piace a me, non a te.*
 
-### Усиление и дублирование
+### Усиление и дублирование {level=B1}
 
 В разговоре безударное местоимение дублирует ударное: *A me mi piace.* (допустимо, избыточно), *A Maria le piace il caffè* — *gli* вместо *le* (*Maria gli piace il caffè* — разг., нестандартно).
 
@@ -3307,7 +3359,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Итальянцам (как и испанцам) приходится решать, **какое** из двух местоимений ставить первым и как оно изменяется; в русском такой проблемы нет, потому что у нас падежные окончания.
 
-### Место местоимений: полная схема
+### Место местоимений: полная схема {level=B1}
 
 | Форма глагола | Место местоимения | Пример |
 |---|---|---|
@@ -3322,7 +3374,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Сложные времена | перед вспомогательным | *L'ho visto. Gli ho parlato.* |
 | *Ecco* | после, слитно | *Eccolo! Eccomi!* |
 
-### Прямое дополнение: подробнее
+### Прямое дополнение: подробнее {level=A2}
 
 **Lo, la, li, le** заменяют определённое дополнение:
 
@@ -3342,7 +3394,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Sei stanca? — Sì, lo sono.* — Ты устала? — Да (устала).
 - *Che bello! Lo credo.* — Как хорошо! Верю.
 
-### Косвенное дополнение: подробнее
+### Косвенное дополнение: подробнее {level=A2}
 
 | Вопрос | Ответ |
 |---|---|
@@ -3352,7 +3404,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Mi dai il libro?* | *Sì, ti do il libro.* |
 | *Ci scrivi?* | *Sì, vi scrivo.* |
 
-### Глаголы, которые берут косвенное дополнение (в итальянском, не в русском)
+### Глаголы, которые берут косвенное дополнение (в итальянском, не в русском) {level=B1}
 
 | Глагол | Конструкция | Пример |
 |---|---|---|
@@ -3367,7 +3419,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Ловушка:** в русском «позвонить, ответить, помочь» требуют дательного падежа. В итальянском *telefonare* и *rispondere* тоже берут косвенное дополнение (*Gli telefono*), а вот *aiutare* — **прямое** (*Lo aiuto*). Такие глаголы нужно учить по одному.
 
-### Согласование причастия: подробнее
+### Согласование причастия: подробнее {level=B1}
 
 | Дополнение | Согласование | Пример |
 |---|---|---|
@@ -3378,7 +3430,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *si* возвратное | с подлежащим | *Si è lavata.* |
 | *ne* неисчисляемое | нет | *Ne ho mangiato.* |
 
-### Комбинации: примеры в разговоре
+### Комбинации: примеры в разговоре {level=B1}
 
 | Фраза | Перевод |
 |---|---|
@@ -3394,7 +3446,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Me ne vado.* | Я ухожу. |
 | *Te ne do due.* | Я дам тебе две штуки. |
 
-### Особые выражения с «la»
+### Особые выражения с «la» {level=B2}
 
 *La* в роли нейтрального «это» в идиомах: *farla finita* (покончить), *cavarsela* (выпутаться), *smetterla* (прекратить), *prendersela* (обижаться), *passarla liscia* (отделаться), *dirla tutta* (говоря честно), *farla franca* (избежать наказания), *vedersela brutta* (оказаться в беде).
 
@@ -3403,7 +3455,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Me la cavo.* — Справляюсь.
 - *Dirla tutta, non mi piace.* — Честно говоря, мне не нравится.
 
-### Усиление: ударные формы
+### Усиление: ударные формы {level=B1}
 
 | Контекст | Пример |
 |---|---|
@@ -3414,7 +3466,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Eccolo, eccomi* | *Eccomi!* |
 | *Egli, essa, essi* (книжн.) | в литературе; в речи — *lui, lei, loro* |
 
-### Типичные ошибки русскоязычных
+### Типичные ошибки русскоязычных {level=B1}
 
 1. **Забывать местоимение:** *Ho visto* (кого?) → *L'ho visto.*
 2. **Неправильное место:** *Voglio lo vedere* → *Voglio vederlo / Lo voglio vedere.*
@@ -3430,7 +3482,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** ci и ne — [drills.f-y.name/it/ci-ne](https://drills.f-y.name/it/ci-ne).
 :::
 
-### Ci
+### Ci {level=B1}
 
 **Ci** — безударное местоимение/наречие. Основные значения:
 
@@ -3443,7 +3495,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Наличие**: *c'è, ci sono* | *C'è un libro.* | Есть книга. |
 | **Безличное усиление** | *Ci vedo bene.* — Я хорошо вижу. *Non ci sento.* — Я не слышу. | |
 
-### Ne
+### Ne {level=B1}
 
 **Ne** заменяет часть целого или предложное дополнение с *di*.
 
@@ -3454,7 +3506,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Оттуда** (откуда) | *Vieni da Roma? — Ne vengo adesso.* | Ты из Рима? — Только что оттуда. |
 | **Об этом (после глаголов мысли)** | *Che ne pensi?* — Что ты об этом думаешь? | |
 
-### Ci и ne в живой речи
+### Ci и ne в живой речи {level=B1}
 
 | Выражение | Значение |
 |---|---|
@@ -3480,7 +3532,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Non ce la faccio a studiare tutto.* — Я не успеваю выучить всё.
 - *Ci hai pensato? — Sì, ci ho pensato.* — Ты об этом подумал? — Да, подумал.
 
-### Различие: ci, ne, lo
+### Различие: ci, ne, lo {level=B1}
 
 | Вопрос | Ответ | Почему |
 |---|---|---|
@@ -3490,11 +3542,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Quanti libri hai?* | *Ne ho dieci.* | количество → ne |
 | *Vai a Roma?* | *Ci vado.* | место → ci |
 
-### Согласование причастия с ne
+### Согласование причастия с ne {level=B2}
 
 С *ne* причастие согласуется в количестве: *Ho mangiato tre mele → Ne ho mangiate tre.* Без количества: *Ne ho mangiato un po'.*
 
-### Сочетания: ce ne, ci si
+### Сочетания: ce ne, ci si {level=B2}
 
 - *Ce ne sono tre.* — Их три (*ci* + *ne* = *ce ne*).
 - *Ci si diverte.* — Здесь веселятся (*ci* + *si*).
@@ -3510,7 +3562,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 В испанском нет прямого аналога; вместо *ci/ne* используются *en ello, de ello, allí*. Русскому «об этом / оттуда / из них» итальянский противопоставляет два маленьких слова, поэтому это одна из труднейших тем.
 
-### Ci: ключевые схемы
+### Ci: ключевые схемы {level=B1}
 
 | Конструкция | Что заменяет | Пример |
 |---|---|---|
@@ -3522,7 +3574,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Дублёр** *ci* | с *avere* | *Ce l'ho.* |
 | **Глагол + *ci*** | значение | *volerci, metterci, entrarci, starci, tenerci, vederci, sentirci* |
 
-### Глаголы с ci: значение
+### Глаголы с ci: значение {level=B2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
@@ -3545,7 +3597,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Metterci и volerci:** *Quanto tempo ci vuole? — Ci vogliono due ore* (объективно). *Quanto ci metti? — Ci metto due ore* (я лично).
 
-### Ne: ключевые схемы
+### Ne: ключевые схемы {level=B1}
 
 | Конструкция | Что заменяет | Пример |
 |---|---|---|
@@ -3555,7 +3607,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Причина** | *per questo* | *Ne soffro.* |
 | **Глагол + *ne*** | | *andarsene, starsene, infischiarsene, fregarsene, pentirsene, accorgersene* |
 
-### Ne с количеством
+### Ne с количеством {level=B1}
 
 | Фраза | Перевод |
 |---|---|
@@ -3567,7 +3619,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Ловушка:** если количество без существительного, *ne* **обязательно**: *Ne ho tre* (а не *Ho tre*, когда имеем в виду «три из чего-то известного»).
 
-### Ne + глагол в живой речи
+### Ne + глагол в живой речи {level=B2}
 
 | Фраза | Перевод |
 |---|---|
@@ -3584,7 +3636,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Non ne ho idea.* | Понятия не имею. |
 | *Ci siamo.* | Мы пришли / всё готово. |
 
-### Ci и ne одновременно
+### Ci и ne одновременно {level=B2}
 
 | Фраза | Значение |
 |---|---|
@@ -3594,7 +3646,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Non ce n'è più.* | Больше нет. |
 | *Ce ne vuole.* | Много нужно (чтоб…). |
 
-### Ci или ne? Мини-тест
+### Ci или ne? Мини-тест {level=B1}
 
 | Фраза | Ответ | Почему |
 |---|---|---|
@@ -3621,7 +3673,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Для испаноговорящих сложнее: аналога *ci / ne* нет, а русскоговорящим нужно помнить, что эти слова заменяют **целые группы** («о нём», «об этом», «оттуда», «из них»).
 
-### Типичные ошибки
+### Типичные ошибки {level=B1}
 
 1. **Пропуск:** *Penso* (о чём?) → *Ci penso.*
 2. **Путаница ci / ne:** *Ne penso* → *Ci penso*; *Ci parlo* → *Ne parlo.*
@@ -3632,7 +3684,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 24. Притяжательные и указательные {#притяжательные-и-указательные}
 
-### Притяжательные
+### Притяжательные {level=A1}
 
 | Лицо | М. ед. | Ж. ед. | М. мн. | Ж. мн. |
 |---|---|---|---|---|
@@ -3647,11 +3699,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Loro** не изменяется: *il loro libro, la loro casa, i loro amici.* Всегда с артиклем, даже у родственников: *il loro fratello*.
 
-### Proprio
+### Proprio {level=B1}
 
 *Proprio* — «собственный»: *Ognuno ha il proprio stile.* — У каждого свой стиль. Подчёркивает, что владелец — подлежащее: *Maria ha perso il proprio libro* (свой) vs *il suo libro* (может быть чужой).
 
-### Указательные
+### Указательные {level=A2}
 
 | | Ближе к говорящему | Ближе к собеседнику | Далеко от обоих |
 |---|---|---|---|
@@ -3660,7 +3712,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Questo** — «этот» (рядом). **Quello** — «тот» (дальше). *Codesto* почти исчезло.
 
-### Quello как артикль
+### Quello как артикль {level=B1}
 
 *Quello* перед существительным меняется по тем же правилам, что и определённый артикль:
 
@@ -3672,18 +3724,18 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 *Bello* ведёт себя так же: *un bel libro, dei bei libri, un bell'amico, dei begli amici, una bella casa.*
 
-### Stesso, medesimo, ciò
+### Stesso, medesimo, ciò {level=B1}
 
 - **stesso** — «тот же самый»: *Abbiamo lo stesso libro.*
 - **medesimo** — книжный синоним.
 - **ciò** — «то, что» (книжно): *Ciò che dici è vero.* В разговоре — *quello che*.
 
-### Questo vs quello в разговоре
+### Questo vs quello в разговоре {level=A2}
 
 - *Questo è il mio libro. Quello è il tuo.* — Это моя книга. То — твоя.
 - *In questo momento* — в данный момент; *a quel tempo* — в то время.
 
-### Притяжательные: употребление
+### Притяжательные: употребление {level=A2}
 
 | Ситуация | Пример | Перевод |
 |---|---|---|
@@ -3696,11 +3748,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Без существительного | *Il mio è rosso, il tuo è blu.* | Мой красный, твой синий. |
 | *Suo / sua* (Lei, вежливое) | *Il Suo nome?* | Ваше имя? |
 
-### Suo: чей?
+### Suo: чей? {level=B1}
 
 *Suo* — «его / её / Ваш», определяется по контексту. Для ясности: *il libro di lui, il libro di lei* или *il suo libro*. Для «своего» (подлежащее): *proprio* или *suo*: *Maria ama il proprio lavoro.*
 
-### Указательные: употребление
+### Указательные: употребление {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -3712,7 +3764,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **ciò** | это (книжн.) | *Ciò che dici.* |
 | **tale, tali** | такой, некий | *Un tale mi ha detto.* |
 
-### Quello и bello: формы
+### Quello и bello: формы {level=B1}
 
 | Артикль | quello / bello | Пример |
 |---|---|---|
@@ -3724,7 +3776,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | gli → | **quegli, begli** | *quegli amici, dei begli amici* |
 | le → | **quelle, belle** | *quelle case, delle belle case* |
 
-### Questo / quello в времени
+### Questo / quello в времени {level=B1}
 
 | Фраза | Значение |
 |---|---|
@@ -3741,14 +3793,14 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** che, cui, il quale и chi — [drills.f-y.name/it/relativi](https://drills.f-y.name/it/relativi).
 :::
 
-### Che
+### Che {level=A2}
 
 **Che** — «который, что», подлежащее или прямое дополнение, **без предлога**, не изменяется:
 
 - *Il libro che leggo è bello.* — Книга, которую я читаю, прекрасна.
 - *La ragazza che parla è mia sorella.* — Девушка, которая говорит, — моя сестра.
 
-### Cui
+### Cui {level=B1}
 
 **Cui** — «которому, о котором», после **предлога** (a, di, con, per, in, su):
 
@@ -3759,29 +3811,29 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Артикль + *cui* = «чей»: *La ragazza il cui fratello…* — Девушка, брат которой… (*il cui, la cui, i cui, le cui* согласуются с существительным после).
 
-### Il quale
+### Il quale {level=B2}
 
 **Il quale, la quale, i quali, le quali** — формальные замены *che* и *cui*; используются для ясности:
 
 - *Ho parlato con il fratello di Maria, il quale è medico.* — Я говорил с братом Марии, который врач.
 - *La ragione per la quale…* — Причина, по которой…
 
-### Chi
+### Chi {level=B1}
 
 **Chi** — «тот, кто» (обобщение):
 
 - *Chi dorme non piglia pesci.* — Кто спит, тот рыбы не поймает.
 - *Chi vuole venire, venga.* — Кто хочет, пусть приходит.
 
-### Quello che, ciò che
+### Quello che, ciò che {level=B1}
 
 **Quello che** (*ciò che*) — «то, что»: *Quello che dici è vero. Ciò che conta è l'amore.*
 
-### Dove
+### Dove {level=B1}
 
 **Dove** — «где, куда»: *La città dove abito. Il posto dove vado.* В разговоре *dove* часто заменяет *in cui*.
 
-### Congiuntivo в относительных
+### Congiuntivo в относительных {level=B2}
 
 См. [раздел 9](#выбор-наклонения). *Cerco una casa che sia grande.*
 
@@ -3789,11 +3841,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Русские «который, какой, чей» разделяются на итальянские *che, cui, il cui, il quale*. Главное правило: после предлога всегда **cui** (не *che*): *la ragazza con cui*, не *con che*.
 
-### Che в разговоре
+### Che в разговоре {level=B1}
 
 В живой речи **che** выполняет множество функций (вместо *in cui, a cui, quando*): *Il giorno che sono arrivato* (вместо *in cui*). *La ragazza che ti ho parlato* (нестандартно, вместо *di cui*). См. [раздел 46](#неостандарт).
 
-### Выбор: che или cui
+### Выбор: che или cui {level=B1}
 
 | Что заменяет | Слово | Пример |
 |---|---|---|
@@ -3805,7 +3857,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | «Когда» | **in cui, che** | *Il giorno in cui sono nato.* |
 | «Почему» | **per cui** | *La ragione per cui sono qui.* |
 
-### Il quale — когда нужен
+### Il quale — когда нужен {level=B2}
 
 *Il quale, la quale, i quali, le quali* изменяются, поэтому устраняют неясность:
 
@@ -3814,7 +3866,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 С предлогами: *il quale / la quale* с артиклем слитно: *al quale, alla quale, ai quali, nel quale, con la quale.*
 
-### Chi, quanto, quello che
+### Chi, quanto, quello che {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -3825,7 +3877,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **chiunque** | кто бы ни | *Chiunque venga.* |
 | **dove** | где | *Dove vado, sono ben accolto.* |
 
-### Относительные в живой речи
+### Относительные в живой речи {level=B1}
 
 | Учебник | Разговор |
 |---|---|
@@ -3846,13 +3898,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 26. Вопросы: che, cosa, quale, quanto {#вопросительные-слова}
 
-### Открытый вопрос и выбор из двух
+### Открытый вопрос и выбор из двух {level=A2}
 
 Сначала решите, известны ли варианты собеседнику. Во второй реплике выбор ограничен двумя книгами.
 
 *Che cosa leggi?* — Что ты читаешь? *Quale dei due libri stai leggendo?* — Какую из двух книг ты читаешь?
 
-### Вопросительные слова
+### Вопросительные слова {level=A1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -3865,11 +3917,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **come** | как | *Come stai?* |
 | **perché** | почему | *Perché ridi?* |
 
-### Che, cosa, che cosa
+### Che, cosa, che cosa {level=A1}
 
 *Che, cosa, che cosa* — одно и то же, разница в регистре: *che cosa* — нейтрально, *cosa* — разговорно, *che* — коротко и часто в восклицаниях: *Che fai? = Cosa fai? = Che cosa fai?*
 
-### Che, quale
+### Che, quale {level=A2}
 
 | Слово | Использование | Пример |
 |---|---|---|
@@ -3878,31 +3930,31 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 *Quale* перед *è* теряет *e*: *Qual è il tuo nome?* — Как тебя зовут? (без апострофа).
 
-### Quanto
+### Quanto {level=A2}
 
 *Quanto* согласуется с существительным: *Quanto tempo? Quanta acqua? Quanti libri? Quante persone?* Как наречие не изменяется: *Quanto costa?*
 
-### Вопросы с предлогами
+### Вопросы с предлогами {level=A2}
 
 Предлог стоит перед вопросительным словом: *Con chi parli? Di che cosa parli? A chi scrivi? Da dove vieni? Per quanto tempo? Fino a quando?*
 
-### Восклицания
+### Восклицания {level=B1}
 
 - *Che bello!* — Как красиво! *Che bella casa!* — Какой красивый дом!
 - *Quanto è bello!* — Как это красиво!
 - *Come sei bravo!* — Как ты молодец!
 
-### Косвенные вопросы
+### Косвенные вопросы {level=B1}
 
 - *Non so dove sia.* — Не знаю, где он (*congiuntivo* допустимо). *Non so dov'è.* (индикатив нормален).
 - *Mi chiedo se venga.* — Интересно, придёт ли он.
 - *Dimmi cosa vuoi.* — Скажи, что ты хочешь.
 
-### Утвердительные вопросы
+### Утвердительные вопросы {level=A2}
 
 Вопрос от утверждения: только интонация. *Vieni? Hai fame? Parli italiano?* Для подтверждения: *vero? no? eh?* — *Vieni, vero?*
 
-### Больше вопросов
+### Больше вопросов {level=A2}
 
 | Вопрос | Ответ | Перевод |
 |---|---|---|
@@ -3917,7 +3969,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Che significa…?* | *Significa…* | Что значит…? |
 | *Di che colore?* | *Rosso.* | Какого цвета? |
 
-### Вопросы с предлогами
+### Вопросы с предлогами {level=A2}
 
 | Вопрос | Значение |
 |---|---|
@@ -3929,7 +3981,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Di che cosa si tratta?* | В чём дело? |
 | *A che serve?* | Для чего это? |
 
-### Восклицания
+### Восклицания {level=B1}
 
 | Конструкция | Пример | Перевод |
 |---|---|---|
@@ -3940,7 +3992,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Come + глагол** | *Come sei bravo!* | Какой ты молодец! |
 | **Cosa + inf.** | *Cosa dici!* | Что ты говоришь! |
 
-### Косвенные вопросы
+### Косвенные вопросы {level=B1}
 
 | Прямой | Косвенный |
 |---|---|
@@ -3952,7 +4004,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 После *chiedersi, non sapere, dubitare* допустим congiuntivo в книжном стиле.
 
-### Вопросительные частицы
+### Вопросительные частицы {level=B1}
 
 *Eh? Vero? No? Giusto? Ti piace, no?* — «верно?» В конце вопроса.
 
@@ -3962,7 +4014,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** сравнения, migliore и meglio — [drills.f-y.name/it/comparativi](https://drills.f-y.name/it/comparativi).
 :::
 
-### Сравнительная степень
+### Сравнительная степень {level=A2}
 
 | Конструкция | Значение | Пример |
 |---|---|---|
@@ -3974,7 +4026,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Di или che:** *Di* — перед существительным, местоимением, числом: *più di te, più di dieci*. *Che* — между двумя прилагательными, существительными (в сравнении количества), глаголами, наречиями: *più libri che penne*, *più bello che utile*, *è meglio parlare che tacere.*
 
-### Превосходная степень
+### Превосходная степень {level=A2}
 
 | Тип | Конструкция | Пример |
 |---|---|---|
@@ -3984,7 +4036,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Образование на *-issimo*: *alto → altissimo, bello → bellissimo, grande → grandissimo, felice → felicissimo.* Прилагательные на *-co, -go*: *ricco → ricchissimo, lungo → lunghissimo.* Для *-io*: *vecchio → vecchissimo, savio → saggissimo.*
 
-### Неправильные степени
+### Неправильные степени {level=A2}
 
 | Положительная | Сравнительная | Превосходная |
 |---|---|---|
@@ -3999,7 +4051,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Migliore / meglio:** *Migliore* — прилагательное (*il libro migliore*), *meglio* — наречие и предикатив (*Sto meglio. È meglio così.*).
 
-### Положение прилагательного
+### Положение прилагательного {level=A2}
 
 Прилагательное обычно **стоит после** существительного, но некоторые ставятся **перед**, особенно для выразительности или когда они очень частые.
 
@@ -4013,7 +4065,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Часто ставятся **перед**: *bello, brutto, buono, cattivo, grande, piccolo, giovane, vecchio, nuovo* (но *nuovo* — после, когда «новенький»), а также порядковые и *altro*: *un bel giorno, una buona idea, il nuovo anno*.
 
-### Усечённые формы
+### Усечённые формы {level=B1}
 
 | Полная | Усечённая | Пример |
 |---|---|---|
@@ -4023,7 +4075,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **santo** | **san** | *San Marco, Sant'Antonio* |
 | **quello** | **quel** | *quel libro* |
 
-### Цвета и «вещество»
+### Цвета и «вещество» {level=B1}
 
 *Una camicia di cotone, una borsa di pelle.* — Рубашка из хлопка, сумка из кожи.
 
@@ -4038,7 +4090,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Основное отличие: итальянское *di* / *che* в сравнении, которое различается по типу.
 
-### Сравнение: больше примеров
+### Сравнение: больше примеров {level=A2}
 
 | Тип | Пример | Перевод |
 |---|---|---|
@@ -4054,7 +4106,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *il più / la più* | *È la più bella.* | Самая красивая. |
 | *tra i più* | *È tra i più bravi.* | Он один из лучших. |
 
-### Di или che: расширенная таблица
+### Di или che: расширенная таблица {level=B1}
 
 | Сравниваем | Слово | Пример |
 |---|---|---|
@@ -4067,7 +4119,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | С числом | **di** | *Più di dieci.* |
 | С придаточным | **di quanto / di quello che** | *Più di quanto pensi.* |
 
-### Абсолютный превосходный
+### Абсолютный превосходный {level=B1}
 
 | Прилагательное | Превосходная степень | Перевод |
 |---|---|---|
@@ -4082,7 +4134,19 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Наречия:** *benissimo, malissimo, tantissimo, pochissimo, prestissimo.* **Усилители:** *molto, assai, estremamente, straordinariamente.* **В разговоре:** *troppo bello, da morire, un sacco bello.*
 
-### Положение прилагательного: правила
+### Чем больше, тем лучше: *più…, più…* {#чем-больше level=B1}
+
+Обе части начинаются с *più* или *meno*, союза между ними нет, глагол стоит в Indicativo.
+
+| Модель | Пример и перевод |
+|---|---|
+| **più…, più…** | *Più leggo, più parole ricordo.* — Чем больше читаю, тем больше слов помню. |
+| **meno…, meno…** | *Meno dormi, meno rendi.* — Чем меньше спишь, тем хуже работаешь. |
+| **più…, meno…** | *Più ci penso, meno mi piace.* — Чем больше об этом думаю, тем меньше мне это нравится. |
+| **più…, meglio / peggio** | *Prima parti, meglio è.* — Чем раньше выедешь, тем лучше. |
+| **sempre più / sempre meno** | *Fa sempre più freddo.* — Становится всё холоднее. |
+
+### Положение прилагательного: правила {level=B1}
 
 | Тип прилагательных | Положение | Пример |
 |---|---|---|
@@ -4092,7 +4156,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Stesso, altro, ultimo, primo* | до | *lo stesso libro, l'ultimo giorno* |
 | Эмоциональное выделение | до | *una magnifica giornata* |
 
-### Прилагательные: разное значение до и после
+### Прилагательные: разное значение до и после {level=B2}
 
 | Прилагательное | До | После |
 |---|---|---|
@@ -4112,7 +4176,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 28. Короткие слова: già / ancora / mai / più и другие пары {#короткие-слова}
 
-### Già / ancora / non… ancora / non… più
+### Già / ancora / non… ancora / non… più {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4124,7 +4188,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Сравнение с испанским todavía/ya:** *ya* = *già*; *todavía no* = *non ancora*; *ya no* = *non più*; *todavía* = *ancora*.
 
-### Mai, sempre, spesso, qualche volta
+### Mai, sempre, spesso, qualche volta {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4134,7 +4198,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **qualche volta, a volte** | иногда | *Qualche volta resto a casa.* |
 | **raramente, di rado** | редко | *Esco raramente.* |
 
-### Двойное отрицание
+### Двойное отрицание {level=B1}
 
 В итальянском (как и в русском) отрицание **удваивается**: *Non vedo nessuno. Non ho mai visto niente. Non vado da nessuna parte.* Если отрицательное слово стоит **перед** глаголом, *non* не нужно: *Nessuno viene. Mai vedo nulla* → *Non vedo mai nulla.*
 
@@ -4147,7 +4211,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **nemmeno, neanche, neppure** | даже не, тоже не |
 | **per niente, affatto** | совсем не |
 
-### Anche, neanche, nemmeno, neppure, pure
+### Anche, neanche, nemmeno, neppure, pure {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4156,7 +4220,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **pure** | тоже (разг.), «пожалуйста» | *Prendi pure.* — Бери, пожалуйста. |
 | **persino, perfino** | даже | *Perfino lui l'ha capito.* |
 
-### Molto, tanto, troppo, poco, abbastanza
+### Molto, tanto, troppo, poco, abbastanza {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4169,7 +4233,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Как прилагательные они согласуются: *molta gente, molti libri, tante cose, troppo tempo, troppa acqua.*
 
-### Appena, proprio, mica, giusto
+### Appena, proprio, mica, giusto {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4179,12 +4243,12 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **giusto** | как раз | *Giusto in tempo.* — В самый раз. |
 | **soltanto, solo, solamente** | только | *Ho solo un euro.* |
 
-### Ormai, intanto, ancora
+### Ormai, intanto, ancora {level=B1}
 
 - *Ormai è tardi.* — Теперь уже поздно.
 - *Intanto aspetta.* — А пока подожди.
 
-### Больше о paired words
+### Больше о paired words {level=B1}
 
 | Пара | Различие | Пример |
 |---|---|---|
@@ -4199,7 +4263,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **ancora / pure / perfino** | ещё / тоже / даже | |
 | **mica / affatto** | вовсе не | *Non sono mica stanco. Non è affatto vero.* |
 
-### Anche, neanche: схема
+### Anche, neanche: схема {level=A2}
 
 | Ситуация | Пример | Перевод |
 |---|---|---|
@@ -4211,7 +4275,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 *Neanche, nemmeno, neppure* — синонимы; при глаголе после них *non* не нужно, если они стоят перед глаголом: *Neanche lui viene.* (= *Non viene neanche lui.*)
 
-### Molto, tanto, troppo, poco: употребление
+### Molto, tanto, troppo, poco: употребление {level=A2}
 
 | | Прилагательное (согласуется) | Наречие (не меняется) |
 |---|---|---|
@@ -4221,7 +4285,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **poco** | *pochi amici, poca acqua* | *poco bello, dorme poco* |
 | **abbastanza** | *abbastanza soldi* | *abbastanza bene* |
 
-### Molti или tanti: в чём разница
+### Molti или tanti: в чём разница {level=B1}
 
 Грамматически *molto* и *tanto* устроены одинаково: перед существительным согласуются (*molti libri, tanti libri*), при глаголе и прилагательном не меняются (*parla molto, parla tanto*). В большинстве фраз они взаимозаменяемы: *Ho molti amici. Ho tanti amici.* — У меня много друзей.
 
@@ -4249,7 +4313,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 В разговоре *tanto* звучит теплее и встречается чаще; в тексте, письме, на работе естественнее *molto*. Если сомневаетесь, *molto* почти всегда подходит, кроме конструкций с *quanto*, *che* и *così*.
 
-### Mica, proprio, affatto, per niente
+### Mica, proprio, affatto, per niente {level=B2}
 
 | Слово | Пример | Значение |
 |---|---|---|
@@ -4276,7 +4340,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 29. Ma / però / bensì и perché / per che {#ma-però}
 
-### Ma, però, bensì, invece, anzi
+### Ma, però, bensì, invece, anzi {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4290,7 +4354,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Sino / ma:** *Non X ma Y*: *Non è stanco, ma triste.* Если стоят два утверждения, противопоставленные по смыслу, предпочтителен *bensì* или *ma*.
 
-### Perché, poiché, siccome, dato che, visto che
+### Perché, poiché, siccome, dato che, visto che {level=B1}
 
 | Слово | Значение | Позиция | Пример |
 |---|---|---|---|
@@ -4302,7 +4366,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 *Perché* — «почему» (вопрос) и «потому что» (ответ). В письме нет разделения, как в испанском (*por qué / porque*).
 
-### Se, sé, sì
+### Se, sé, sì {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4311,11 +4375,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **sì** | да | *Sì, vengo.* |
 | **si** | себя, безличное | *Si lava. Si dice che…* |
 
-### Che как союз
+### Che как союз {level=B1}
 
 *Che* — «что» (союз), «чем» (сравнение), «чтобы» (с congiuntivo): *Dico che vengo. È più alto che bello. Voglio che tu venga.*
 
-### Quindi, dunque, perciò, allora
+### Quindi, dunque, perciò, allora {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4324,7 +4388,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **perciò** | поэтому | *Era tardi, perciò sono uscito.* |
 | **allora** | тогда, итак | *Allora, che facciamo?* |
 
-### Ma, però, anzi: оттенки
+### Ma, però, anzi: оттенки {level=B2}
 
 | Слово | Оттенок | Пример |
 |---|---|---|
@@ -4341,7 +4405,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **al contrario** | наоборот | *Al contrario, è molto gentile.* |
 | **d'altra parte** | с другой стороны | *D'altra parte, è vero.* |
 
-### Perché: «почему» и «потому что»
+### Perché: «почему» и «потому что» {level=B1}
 
 | Значение | Конструкция | Пример |
 |---|---|---|
@@ -4351,7 +4415,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Причина (формально) | *Poiché, siccome, dato che* | *Poiché piove…* |
 | Результат | *Per cui, cosicché* | *Era tardi, per cui sono uscito.* |
 
-### Se / sé / sì
+### Se / sé / sì {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4367,7 +4431,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **tè / te** | чай / тебя | *Il tè è per te.* |
 | **dà / da** | даёт / от | *Dà da bere.* |
 
-### Che: многофункциональное слово
+### Che: многофункциональное слово {level=B2}
 
 | Функция | Пример |
 |---|---|
@@ -4386,7 +4450,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** предлоги per, da, a, in, di и tra — [drills.f-y.name/it/preposizioni](https://drills.f-y.name/it/preposizioni).
 :::
 
-### Per
+### Per {level=A2}
 
 | Значение | Пример |
 |---|---|
@@ -4398,7 +4462,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Направление, в** | *Parto per Roma.* — Еду в Рим. |
 | **Per + инфинитив** | *Studio per imparare.* — Учусь, чтобы научиться. |
 
-### Da
+### Da {level=A2}
 
 | Значение | Пример |
 |---|---|
@@ -4410,7 +4474,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Как, в качестве** | *Da bambino.* — Ребёнком. |
 | **Следствие** | *Tanto da…* |
 
-### Per или da (о времени)
+### Per или da (о времени) {level=B1}
 
 | | Значение | Пример |
 |---|---|---|
@@ -4419,7 +4483,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **fa** | назад | *Due anni fa.* — Два года назад. |
 | **tra / fra** | через | *Tra due ore.* — Через два часа. |
 
-### A, in
+### A, in {level=A2}
 
 | Значение | A | In |
 |---|---|---|
@@ -4431,7 +4495,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Здание | *a scuola, a teatro* | *in chiesa, in banca* |
 | Цель | *Vado a mangiare* | — |
 
-### Di
+### Di {level=A2}
 
 | Значение | Пример |
 |---|---|
@@ -4443,7 +4507,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Время** | *Di sera, di mattina.* |
 | **Количество** | *Un chilo di pane.* |
 
-### Su
+### Su {level=A2}
 
 | Значение | Пример |
 |---|---|
@@ -4451,7 +4515,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **О (о теме)** | *Un libro sulla storia.* |
 | **Около (о числе)** | *Su cento persone.* |
 
-### Con
+### Con {level=A2}
 
 | Значение | Пример |
 |---|---|
@@ -4459,7 +4523,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **С (инструментом)** | *Scrivo con la penna.* |
 | **С (манера)** | *Parla con calma.* |
 
-### Tra, fra
+### Tra, fra {level=A2}
 
 *Tra* и *fra* — одно и то же: «между, среди, через». *Tra amici. Fra me e te. Tra due ore.* Выбирают по благозвучию (избегая повторения *tra… tra*).
 
@@ -4476,7 +4540,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Итальянское *per* объединяет значения испанских *por* и *para*, поэтому различия не нужно учить, но нужно знать *da* и *a / in* — они устроены иначе.
 
-### Per: больше примеров
+### Per: больше примеров {level=B1}
 
 | Значение | Пример | Перевод |
 |---|---|---|
@@ -4493,7 +4557,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Уступка | *Per quanto sia difficile.* | Как бы ни было трудно. |
 | *Stare per* | *Sto per uscire.* | Вот-вот выйду. |
 
-### Da: больше примеров
+### Da: больше примеров {level=B1}
 
 | Значение | Пример |
 |---|---|
@@ -4508,7 +4572,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Отличие | *Diverso da me.* |
 | Вид | *Un uomo dai capelli neri.* |
 
-### In или a: детали
+### In или a: детали {level=B1}
 
 | | A | IN |
 |---|---|---|
@@ -4523,7 +4587,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Транспорт | *a piedi, a cavallo* | *in treno, in macchina, in aereo* |
 | Материал, способ | *a mano, a macchina* | *in legno, in oro* |
 
-### Di: детали
+### Di: детали {level=B1}
 
 | Значение | Пример |
 |---|---|
@@ -4538,7 +4602,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Размер | *una strada di dieci metri* |
 | Партитив | *del pane* |
 
-### Con, su, tra: детали
+### Con, su, tra: детали {level=B1}
 
 | Предлог | Значение | Пример |
 |---|---|---|
@@ -4573,7 +4637,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Предлог после глагола определяется конструкцией. Учите **глагол вместе с предлогом**.
 
-### С предлогом a
+### С предлогом a {level=B1}
 
 | Глагол | Перевод | Пример |
 |---|---|---|
@@ -4591,7 +4655,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *abituarsi a* | привыкать | *Mi abituo al freddo.* |
 | *rinunciare a* | отказываться | *Rinuncio al viaggio.* |
 
-### С предлогом di
+### С предлогом di {level=B1}
 
 | Глагол | Перевод | Пример |
 |---|---|---|
@@ -4611,7 +4675,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *vergognarsi di* | стыдиться | *Mi vergogno di me.* |
 | *aver paura di* | бояться | *Ho paura del buio.* |
 
-### С предлогом su, in, con, per
+### С предлогом su, in, con, per {level=B1}
 
 | Глагол | Перевод | Пример |
 |---|---|---|
@@ -4625,7 +4689,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *litigare con* | ссориться с | *Ho litigato con lui.* |
 | *arrabbiarsi con / per* | злиться | *Mi arrabbio con te per questo.* |
 
-### Без предлога
+### Без предлога {level=A2}
 
 | Глагол | Перевод | Пример |
 |---|---|---|
@@ -4638,7 +4702,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *prendere* | брать | *Prendo il treno.* |
 | *volere, potere, dovere, sapere* + inf. | хотеть, мочь… | *Voglio mangiare.* |
 
-### Различающиеся значения
+### Различающиеся значения {level=B2}
 
 | Конструкция | Значение |
 |---|---|
@@ -4649,11 +4713,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *servire a* | служить для |
 | *servire per* | требоваться для |
 
-### Русский vs итальянский
+### Русский vs итальянский {level=B1}
 
 Русскоязычные часто используют неверные предлоги: *aspettare per* вместо *aspettare* (без); *ascoltare a* вместо *ascoltare* (без); *entrare a* вместо *entrare in*. В русском «ждать кого-то» — прямое дополнение, в итальянском тоже. Сверяйтесь со списками.
 
-### Больше глаголов с предлогами
+### Больше глаголов с предлогами {level=B1}
 
 | Глагол + предлог | Перевод | Пример |
 |---|---|---|
@@ -4683,7 +4747,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *giocare a* | играть (в игру) | *Gioco a calcio.* |
 | *suonare* | играть (на инструменте) | *Suono il pianoforte.* |
 
-### Предлог после существительных и прилагательных
+### Предлог после существительных и прилагательных {level=B2}
 
 | Выражение | Перевод |
 |---|---|
@@ -4726,7 +4790,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 32. Положение в пространстве: sopra, sotto, su, giù, dentro, fuori… {#положение}
 
-### Основные пары
+### Основные пары {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4748,28 +4812,28 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **qui, qua** | здесь | *Vieni qui.* |
 | **lì, là** | там | *Va' là.* |
 
-### Su и sopra
+### Su и sopra {level=A2}
 
 *Su* — «на» (контакт) и предлог места: *sul tavolo*. *Sopra* — «над» (без контакта) и наречие: *Il quadro è sopra il divano.* *Su* может быть наречием: *Vieni su!* *Di sopra* — «наверху» (в доме): *Abita di sopra.*
 
-### Giù и sotto
+### Giù и sotto {level=A2}
 
 *Giù* — «вниз» (наречие); *sotto* — «под». *Scendi giù. Il gatto è sotto.*
 
-### Di sopra, di sotto
+### Di sopra, di sotto {level=B1}
 
 *Di sopra* — «наверху, на верхнем этаже»; *di sotto* — «внизу, на нижнем этаже». *Vado di sopra. Abita di sotto.* — Иду наверх. Живёт этажом ниже.
 
-### In alto, in basso
+### In alto, in basso {level=A2}
 
 - *In alto* — вверху. *Guarda in alto.*
 - *In basso* — внизу. *Guarda in basso.*
 
-### Fuori / dentro с предлогом
+### Fuori / dentro с предлогом {level=A2}
 
 *Fuori di casa, fuori da, dentro a, dentro di*: *Sono fuori casa. Esco fuori dalla porta.*
 
-### Direzione
+### Direzione {level=B1}
 
 | Вопрос | Ответ |
 |---|---|
@@ -4783,7 +4847,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 33. Время: когда и как долго {#время-и-срок}
 
-### Время суток и дни
+::: {.drill}
+**Потренироваться:** *da, fa, per, tra* — сколько времени и когда — [drills.f-y.name/it/da-fa-per](https://drills.f-y.name/it/da-fa-per).
+:::
+
+### Время суток и дни {level=A1}
 
 | Выражение | Значение |
 |---|---|
@@ -4797,7 +4865,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **lunedì / il lunedì** | в понедельник / по понедельникам |
 | **in primavera, in estate** | весной, летом |
 
-### Когда
+### Когда {level=A2}
 
 | Конструкция | Значение | Пример |
 |---|---|---|
@@ -4811,7 +4879,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **verso** | около, к | *Verso le otto.* — Около восьми. |
 | **dopo / prima** | после / до | *Dopo cena. Prima di partire.* |
 
-### Как долго
+### Как долго {level=B1}
 
 | Конструкция | Значение | Пример |
 |---|---|---|
@@ -4824,7 +4892,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **ci vuole, ci vogliono** | требуется | *Ci vogliono due ore.* |
 | **ci metto** | я трачу | *Ci metto un'ora.* |
 
-### Порядок: prima, dopo, poi, allora, adesso
+### Порядок: prima, dopo, poi, allora, adesso {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4841,12 +4909,12 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **ormai** | уже (теперь) | *Ormai è tardi.* |
 | **appena** | как только | *Appena arrivo, ti chiamo.* |
 
-### Время суток по часам
+### Время суток по часам {level=A1}
 
 - *Che ore sono? / Che ora è?* — Который час? *Sono le tre. È l'una. È mezzogiorno. È mezzanotte.*
 - *Alle tre e un quarto* — в 3:15; *alle tre e mezza* — в 3:30; *alle quattro meno un quarto* — в 3:45.
 
-### Время и глагол
+### Время и глагол {level=A2}
 
 - Привычка: imperfetto (*Ogni sera guardavo la TV*).
 - Один раз: passato prossimo (*Ieri ho guardato la TV*).
@@ -4861,7 +4929,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *fa* | hace | ago |
 | *tra due ore* | dentro de dos horas | in two hours |
 
-### Время: больше выражений
+### Время: больше выражений {level=B1}
 
 | Выражение | Значение | Пример |
 |---|---|---|
@@ -4885,7 +4953,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **in ritardo / in anticipo** | с опозданием / раньше срока | *Sono in ritardo.* |
 | **in orario / puntuale** | вовремя | *Il treno è in orario.* |
 
-### Периоды
+### Периоды {level=B1}
 
 | Период | Выражение |
 |---|---|
@@ -4898,11 +4966,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Год | *un anno, un biennio (2 года), un triennio (3 года), un decennio, un secolo* |
 | Поколение | *una generazione* |
 
-### Дни недели и месяцы
+### Дни недели и месяцы {level=A2}
 
 *lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica; gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre.* Времена года: *la primavera, l'estate, l'autunno, l'inverno.* Предлоги: *in estate, d'estate, in primavera, a gennaio / in gennaio.*
 
-### Время суток: расширенное
+### Время суток: расширенное {level=A2}
 
 | Время | Выражение |
 |---|---|
@@ -4915,7 +4983,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | ночь | *la notte, di notte, stanotte* |
 | полночь | *mezzanotte* |
 
-### Пары: сравнение
+### Пары: сравнение {level=B1}
 
 | Пара | Различие | Пример |
 |---|---|---|
@@ -4928,7 +4996,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 34. Связующие слова (Connettori) {#коннекторы}
 
-### Добавление
+### Добавление {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -4937,7 +5005,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **anche, pure** | тоже | *Vengo anche io.* |
 | **oltre a** | кроме | *Oltre a lui, c'era Maria.* |
 
-### Противопоставление
+### Противопоставление {level=B1}
 
 | Слово | Значение |
 |---|---|
@@ -4949,7 +5017,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **nonostante, benché** | несмотря на, хотя |
 | **anzi** | напротив, даже |
 
-### Причина и следствие
+### Причина и следствие {level=B1}
 
 | Слово | Значение |
 |---|---|
@@ -4962,7 +5030,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **a causa di** | из-за (плохого) |
 | **per colpa di** | по вине |
 
-### Условие и уступка
+### Условие и уступка {level=B2}
 
 | Слово | Значение |
 |---|---|
@@ -4972,7 +5040,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **sebbene, benché, anche se** | хотя, пусть и |
 | **nonostante** | несмотря на |
 
-### Последовательность
+### Последовательность {level=A2}
 
 | Слово | Значение |
 |---|---|
@@ -4983,7 +5051,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **a proposito** | кстати |
 | **comunque** | в любом случае |
 
-### Объяснение и уточнение
+### Объяснение и уточнение {level=B1}
 
 | Слово | Значение |
 |---|---|
@@ -4995,7 +5063,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **del resto** | впрочем |
 | **tra l'altro** | между прочим |
 
-### Вывод
+### Вывод {level=B1}
 
 | Слово | Значение |
 |---|---|
@@ -5003,7 +5071,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **in definitiva** | в итоге |
 | **allora** | итак, значит |
 
-### Разговорные маркеры
+### Разговорные маркеры {level=B1}
 
 | Слово | Значение |
 |---|---|
@@ -5017,7 +5085,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **praticamente** | практически |
 | **insomma** | в общем |
 
-### Больше коннекторов с примерами
+### Больше коннекторов с примерами {level=B2}
 
 | Функция | Слово | Пример |
 |---|---|---|
@@ -5036,7 +5104,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Эмфаза | *proprio, davvero, assolutamente* | *È proprio bello.* |
 | Оговорка | *almeno, comunque, in ogni caso* | *Almeno ci proviamo.* |
 
-### Разговорные «филлеры»
+### Разговорные «филлеры» {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -5054,7 +5122,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **vabbè** | ну ладно | *Vabbè, andiamo.* |
 | **dai** | давай, ну | *Dai, forza!* |
 
-### Начало и конец речи
+### Начало и конец речи {level=B2}
 
 | Функция | Выражения |
 |---|---|
@@ -5099,7 +5167,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | «Ты что!» | *ma che dici!* | |
 | «Я за» | *io ci sto* | |
 
-### Привычные русские конструкции
+### Привычные русские конструкции {level=B2}
 
 | Русский | Итальянский | Пояснение |
 |---|---|---|
@@ -5117,7 +5185,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | «Я голоден» | *ho fame* | |
 | «Какая погода?» | *che tempo fa?* | |
 
-### Больше соответствий русских выражений
+### Больше соответствий русских выражений {level=B2}
 
 | Русское | Итальянское | Замечание |
 |---|---|---|
@@ -5146,7 +5214,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | «Классно!» | *che bello! forte!* | |
 | «Супер!» | *fantastico!* | |
 
-### Русские конструкции и итальянские способы выражения
+### Русские конструкции и итальянские способы выражения {level=B2}
 
 | Русское | Итальянский подход |
 |---|---|
@@ -5167,7 +5235,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 36. Суффиксы и словообразование {#суффиксы}
 
-### Уменьшительные
+### Уменьшительные {level=B1}
 
 | Суффикс | Значение | Пример |
 |---|---|---|
@@ -5181,7 +5249,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Una casa → una casetta.* — Домик.
 - *Un po' → un pochino.* — Чуточку.
 
-### Увеличительные
+### Увеличительные {level=B2}
 
 | Суффикс | Значение | Пример |
 |---|---|---|
@@ -5194,11 +5262,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Un libro → un librone.* — Толстенная книга.
 - *Un ragazzo → un ragazzone.* — Верзила.
 
-### Лексикализованные
+### Лексикализованные {level=B2}
 
 Некоторые слова с суффиксами имеют **отдельное значение**: *il telefonino* — мобильный телефон; *il fornello* — плита; *la cartina* — карта; *il pannello*; *il bottone* — пуговица; *il cartone* — картон; *il portone* — ворота; *la finestrella*; *il mattone* — кирпич.
 
-### Образование существительных
+### Образование существительных {level=B1}
 
 | Суффикс | Значение | Пример |
 |---|---|---|
@@ -5211,7 +5279,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **-eria** | место | *pasticceria, libreria* |
 | **-aio** | продавец, место | *panettiere, giornalaio, fornaio* |
 
-### Образование прилагательных и наречий
+### Образование прилагательных и наречий {level=B1}
 
 | Суффикс | Значение | Пример |
 |---|---|---|
@@ -5222,7 +5290,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Наречия: прилагательное на *-o* → *-amente* (*lento → lentamente*); на *-e* → *-mente* (*facile → facilmente*), если на *-le*/*-re* — теряет *e* (*gentile → gentilmente, particolare → particolarmente*).
 
-### Приставки
+### Приставки {level=B1}
 
 | Приставка | Значение | Пример |
 |---|---|---|
@@ -5232,7 +5300,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **ex-** | бывший | *ex-marito* |
 | **extra-, super-, ultra-** | сверх | *superveloce* |
 
-### Больше суффиксов
+### Больше суффиксов {level=B1}
 
 | Суффикс | Значение | Пример |
 |---|---|---|
@@ -5260,7 +5328,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **-tà / -ità** | качество | *felicità, bontà, novità* |
 | **-ezza** | качество | *bellezza, tristezza* |
 
-### Наречия: образование
+### Наречия: образование {level=B1}
 
 | Прилагательное | Наречие | Перевод |
 |---|---|---|
@@ -5273,7 +5341,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *buono* | *bene* | хорошо |
 | *cattivo* | *male* | плохо |
 
-### Приставки
+### Приставки {level=B1}
 
 | Приставка | Значение | Пример |
 |---|---|---|
@@ -5291,7 +5359,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **mega-, super-, iper-** | очень | *supermercato, ipermercato* |
 | **ex-** | бывший | *ex-marito* |
 
-### Лексикализованные суффиксы
+### Лексикализованные суффиксы {level=B2}
 
 | Слово | Значение | Не путать с |
 |---|---|---|
@@ -5312,7 +5380,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** ложные друзья — [drills.f-y.name/it/falsi-amici](https://drills.f-y.name/it/falsi-amici).
 :::
 
-### Одно русское слово, несколько переводов
+### Одно русское слово, несколько переводов {level=B1}
 
 *Una camera* — комната, часто спальня или гостиничный номер. Для комнаты вообще подойдёт *una stanza*. Уточнение после *biglietto* (билет) показывает, куда по нему можно попасть.
 
@@ -5340,7 +5408,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Деньги.** *contanti* — наличные. *spiccioli* — мелочь. *il mio resto* — моя сдача.
 
-### Русский → итальянский
+### Русский → итальянский {level=B1}
 
 | Итальянское слово | Похоже на | Значит на самом деле |
 |---|---|---|
@@ -5362,7 +5430,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **argomento** | аргумент | тема |
 | **ordinare** | — | заказать, приказать |
 
-### Английский → итальянский
+### Английский → итальянский {level=B1}
 
 | Итальянское слово | По-английски выглядит как | Значит на самом деле |
 |---|---|---|
@@ -5386,7 +5454,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **confezione** | confection | упаковка |
 | **rumore** | rumor | шум |
 
-### Испанский → итальянский
+### Испанский → итальянский {level=B1}
 
 | Итальянское | Похоже на испанское | Значит |
 |---|---|---|
@@ -5404,7 +5472,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Если слово кажется знакомым — **проверьте**. Совпадают чаще слова из науки и техники (*telefono, computer, università*), расходятся — слова из быта.
 
-### Больше ложных друзей
+### Больше ложных друзей {level=B1}
 
 | Итальянское | Похоже на | На самом деле |
 |---|---|---|
@@ -5415,7 +5483,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **rata** | rat | рассрочка |
 | **vacanza** | vacancy | отпуск, каникулы |
 
-### «Ложные друзья» и русский
+### «Ложные друзья» и русский {level=B1}
 
 | Итальянское | Не путать с русским |
 |---|---|
@@ -5441,7 +5509,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 38. Вежливость и обращения {#вежливость}
 
-### Tu, Lei, voi
+::: {.drill}
+**Потренироваться:** *tu* или *Lei*, вежливые просьбы и формулы письма — [drills.f-y.name/it/tu-lei](https://drills.f-y.name/it/tu-lei).
+:::
+
+### Tu, Lei, voi {level=A2}
 
 | Обращение | Когда | Пример |
 |---|---|---|
@@ -5451,7 +5523,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Lei** (с заглавной в письме) — **единственное число**, глагол в 3 л. ед.: *Lei parla italiano.* — Вы говорите по-итальянски. Именно поэтому местоимения *La, Le* (дополнения) пишутся с заглавной: *La ringrazio.*
 
-### Формулы вежливости
+### Формулы вежливости {level=A2}
 
 | Ситуация | Фраза |
 |---|---|
@@ -5468,7 +5540,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Можно? | *Permesso?* (при входе) |
 | Прошу вас | *Prego.* |
 
-### Обращения и титулы
+### Обращения и титулы {level=A2}
 
 | Титул | Использование |
 |---|---|
@@ -5481,7 +5553,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 *Buongiorno, dottor Rossi.* — Здравствуйте, доктор Росси. Перед фамилией *signor* усекается, а *dottore* → *dottor*.
 
-### Вежливая просьба
+### Вежливая просьба {level=A2}
 
 | Форма | Тон | Пример |
 |---|---|---|
@@ -5491,7 +5563,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Mi scusi, + вопрос** | очень вежливо | *Mi scusi, sa dov'è la stazione?* |
 | **Le dispiace se…** | очень вежливо | *Le dispiace se apro la finestra?* |
 
-### Формулы переписки
+### Формулы переписки {level=B1}
 
 | Начало | Конец |
 |---|---|
@@ -5511,7 +5583,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Вежливое *Lei* — единственное число и **глагол в 3 л. ед.**; в русском «Вы» требует глагол во 2 л. мн. Привыкнуть нужно к тому, что вежливое «Вы» по форме — «она».
 
-### Больше фраз вежливости
+### Больше фраз вежливости {level=A2}
 
 | Ситуация | Фраза | Перевод |
 |---|---|---|
@@ -5531,7 +5603,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Соболезнование | *Condoglianze.* | Соболезную. |
 | Тост | *Salute! Cin cin!* | Ваше здоровье! |
 
-### Tu или Lei: когда
+### Tu или Lei: когда {level=A2}
 
 | Ситуация | Форма |
 |---|---|
@@ -5547,7 +5619,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Предложение перейти на «ты»: *Possiamo darci del tu?* — «Можно на ты?» Ответ: *Certo, volentieri!*
 
-### Вежливые формы просьбы
+### Вежливые формы просьбы {level=A2}
 
 | Градация | Фраза | Тон |
 |---|---|---|
@@ -5557,11 +5629,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | 4 | *Mi può portare un caffè, per favore?* | очень вежливо |
 | 5 | *Sarebbe così gentile da portarmi un caffè?* | церемонно |
 
-### Заглавные в письме
+### Заглавные в письме {level=B1}
 
 В официальной переписке местоимения *Lei, Le, La, Suo, Sua, Voi, Vi, Vostro* пишутся с заглавной: *La ringrazio per la Sua lettera.* В SMS и сообщениях — обычно со строчной.
 
-### Титулы
+### Титулы {level=B1}
 
 | Титул | Использование | Пример |
 |---|---|---|
@@ -5579,7 +5651,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 39. Чтение и произношение {#чтение-и-произношение}
 
-### Алфавит
+### Алфавит {level=A1}
 
 В итальянском 21 буква; *j, k, w, x, y* встречаются только в заимствованиях.
 
@@ -5598,7 +5670,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | M | emme | | |
 
 
-### Как продиктовать слово по буквам {#по-буквам}
+### Как продиктовать слово по буквам {#по-буквам level=A1}
+
+::: {.drill}
+**Потренироваться:** записать фразу на слух — [drills.f-y.name/it/dettato](https://drills.f-y.name/it/dettato).
+:::
 
 Фамилию, адрес или e-mail часто просят продиктовать: *Me lo può dire lettera per lettera?* — Продиктуете по буквам? *Come si scrive?* — Как это пишется? Названия букв женского рода: *la erre, una zeta*. Буквы из заимствований называют так: *j* — *i lunga*, *k* — *cappa*, *w* — *doppia vu*, *x* — *ics*, *y* — *ipsilon* или *i greca*.
 
@@ -5625,7 +5701,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Примеры: *Rossetti: erre, o, esse, esse, e, ti, ti, i — con due esse e due ti.* — Россетти: *r*, *o*, две *s*, *e*, две *t*, *i*. *Volkova: vu come Venezia, o, elle, cappa, o, vu, a.* — Волкова: *v*, *o*, *l*, *k*, *o*, *v*, *a*. Адрес *anna_ferri@posta.it* диктуют так: *anna, trattino basso, ferri, chiocciola, posta, punto, it*.
 
-### Гласные
+### Гласные {level=A1}
 
 Гласные читаются **чётко**, без редукции: *a, e, i, o, u* всегда произносятся полностью, даже в безударных слогах. *E* и *o* бывают открытыми (è, ò) и закрытыми (é, ó); различие передаётся ударением на письме только в конце слова (*perché, caffè*), в остальных случаях правила произношения нужно запоминать.
 
@@ -5636,7 +5712,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Различие смысловое только в немногих парах: *pèsca* (персик) — *pésca* (рыбалка), *còrso* (корсиканец) — *córso* (курс).
 
-### Согласные
+### Согласные {level=A1}
 
 | Буква / сочетание | Звук | Примеры |
 |---|---|---|
@@ -5658,22 +5734,22 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Двойные согласные** произносятся **долго**: *pala / palla; caro / carro; pena / penna; nono / nonno.* Это один из самых трудных моментов для русскоязычных: смысл меняется.
 
-### Ударение
+### Ударение {level=A2}
 
 - В большинстве слов ударение на **предпоследнем** слоге: *amìco, italiàno, parlàre.*
 - Слова с ударением на **последнем** слоге пишутся со знаком: *città, caffè, perché, però, più.*
 - Ударение на **третьем от конца** слоге (проклитики, формы глаголов): *telèfono, màcchina, abitano, parlano.*
 - На письме ударение отмечается **только** в конце слова (и в немногих различающих парах): *è / e, dà / da, sì / si, là / la.*
 
-### Слоги
+### Слоги {level=A1}
 
 В итальянском слог открытый (на гласную), за исключением случаев с удвоенными согласными: *ca-sa, ma-dre, pa-ro-la, tut-to, bel-lo.* Сочетания *s* + согласная делятся: *pa-sta, ca-stel-lo.*
 
-### Дифтонги
+### Дифтонги {level=A2}
 
 *Ai, ei, oi, au, eu* — дифтонги: *mai, lei, voi, auto, Europa.* *Ia, ie, io, iu, ua, ue, uo* — слоги с *i/u* как полугласными: *piano, tuo, cuore, uomo.*
 
-### Распространённые ошибки русскоязычных
+### Распространённые ошибки русскоязычных {level=A2}
 
 | Ошибка | Правильно |
 |---|---|
@@ -5683,7 +5759,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Читать *z* всегда как [ц] | *zero* [дз], *pizza* [тц] |
 | Чтение *h* | не читается |
 
-### Ударение: больше правил
+### Ударение: больше правил {level=A2}
 
 | Тип | Правило | Пример |
 |---|---|---|
@@ -5694,7 +5770,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Формы глаголов:** *parlano* (**pàrlano**), *telefonano*, *abitano* — ударение на третьем от конца.
 
-### Фонетические трудности для русскоязычных
+### Фонетические трудности для русскоязычных {level=A2}
 
 | Звук | Проблема | Совет |
 |---|---|---|
@@ -5710,7 +5786,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **h** | *ho, hai* | не читается |
 | **qu** | *questo* | [кв] |
 
-### Пары на двойные согласные
+### Пары на двойные согласные {level=A2}
+
+::: {.drill}
+**Потренироваться:** различить на слух *pala* и *palla*, *parlo* и *parlò* — [drills.f-y.name/it/coppie](https://drills.f-y.name/it/coppie).
+:::
 
 | Одинарная | Двойная |
 |---|---|
@@ -5726,7 +5806,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *speso* (потрачено) | *spesso* (часто) |
 | *pala* (лопата) | *palla* (мяч) |
 
-### Открытые и закрытые *e*, *o*
+### Открытые и закрытые *e*, *o* {level=B1}
 
 | Слово | Звук | Значение |
 |---|---|---|
@@ -5739,7 +5819,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 В повседневной речи различие часто не слышно (особенно на юге) и редко мешает пониманию.
 
-### Интонация
+### Интонация {level=B1}
 
 Повествование: падение. Вопрос: повышение к концу. Восклицание: резкое падение. *Vieni?* (↗) — *Vieni.* (↘).
 
@@ -5749,7 +5829,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** знак ударения и апостроф — [drills.f-y.name/it/ortografia](https://drills.f-y.name/it/ortografia).
 :::
 
-### Апостроф и усечение
+### Апостроф и усечение {level=A2}
 
 | Правило | Пример |
 |---|---|
@@ -5761,15 +5841,15 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Усечение:** *un po'* = *un poco*; *va'* = *vai* (императив); *fa'* = *fai*; *di'* = *dici*; *da'* = *dai*; *sta'*; *be'* = *bene*.
 
-### Знак ударения
+### Знак ударения {level=A2}
 
 Только на последнем слоге: *città, perché, caffè, più, così, già, può.* Различающие: *è / e, dà / da, sì / si, là / la, né / ne, tè / te.* Односложные слова, как правило, не имеют знака (*me, te, tre, blu*), кроме различающих и *più, già, può, giù, ciò.*
 
-### D эвфоническое
+### D эвфоническое {level=B1}
 
 Перед гласной *e, a, o* иногда добавляется *d*: *ad, ed, od*: *ad Anna, ed Elena, od oggi.* В современном языке это встречается только при **одинаковой гласной**: *ed è, ad andare, ad Anna.*
 
-### Заглавные буквы
+### Заглавные буквы {level=A2}
 
 | Пишутся с заглавной | Пишутся со строчной |
 |---|---|
@@ -5779,7 +5859,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | названия учреждений | языки: *l'italiano* |
 | | времена года |
 
-### Слитное и раздельное написание
+### Слитное и раздельное написание {level=A2}
 
 | Слитно | Раздельно |
 |---|---|
@@ -5794,7 +5874,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Нельзя ставить пробел внутри *anzitutto, insomma, finora, d'accordo* (с апострофом).
 
-### Знаки препинания
+### Знаки препинания {level=B1}
 
 - Запятая перед придаточным с *che*: не нужна: *Penso che sia tardi.*
 - Кавычки: «…» или “…”.
@@ -5802,15 +5882,15 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - Точка с запятой и двоеточие — как в русском.
 - Многоточие: …
 
-### Слоги и перенос
+### Слоги и перенос {level=A2}
 
 Перенос по слогам: *ca-sa, pa-ro-la, ta-vo-lo, bel-lo, sco-la.* Двойные согласные делятся: *tut-to.* *S* + согласная переходит на следующий: *pa-sta.* Не переносите *gn, gl, sc*: *fa-mi-glia, ba-gno.*
 
-### Числа и даты на письме
+### Числа и даты на письме {level=A2}
 
 Даты: *il 5 maggio 2025* (без нуля). Время: *alle 8:30* или *alle 8.30*. Числа: *1.000* (разделитель — точка), *1,5* (запятая — десятичная).
 
-### Апостроф и усечение: больше примеров
+### Апостроф и усечение: больше примеров {level=A2}
 
 | Тип | Правило | Пример |
 |---|---|---|
@@ -5823,7 +5903,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Императив** | *va', fa', di', da', sta'* | *Va' via!* |
 | **Усечение *qual*** | перед гласной нельзя ставить апостроф | *Qual è? Qual era?* (не *quale è*) |
 
-### Заглавные и строчные
+### Заглавные и строчные {level=A2}
 
 | Заглавная | Строчная |
 |---|---|
@@ -5834,7 +5914,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | названия праздников (*Natale, Pasqua*) | времена года |
 | *Dio* (Бог) | *dio* (бог языческий) |
 
-### Знаки препинания
+### Знаки препинания {level=B1}
 
 | Знак | Использование |
 |---|---|
@@ -5846,7 +5926,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Скобки** | уточнения |
 | **Кавычки** | «…» или “…” |
 
-### Типичные орфографические ошибки
+### Типичные орфографические ошибки {level=A2}
 
 | Ошибка | Правильно |
 |---|---|
@@ -5864,7 +5944,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *fà* | *fa* |
 | *stà* | *sta* |
 
-### Слитное и раздельное написание
+### Слитное и раздельное написание {level=B1}
 
 | Слитно | Раздельно |
 |---|---|
@@ -5881,7 +5961,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 41. Числа и количества {#числа-и-количества}
 
-### Количественные числительные
+::: {.drill}
+**Потренироваться:** числа, даты и время — [drills.f-y.name/it/numeri](https://drills.f-y.name/it/numeri).
+:::
+
+### Количественные числительные {level=A1}
 
 | 0–10 | 11–19 | Десятки | Сотни |
 |---|---|---|---|
@@ -5897,7 +5981,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | 9 nove | | | |
 | 10 dieci | | | |
 
-### Составные числа
+### Составные числа {level=A1}
 
 - **21–29, 31–39…** — десяток + единица; перед *uno* и *otto* гласная десятка опускается: *ventuno, ventotto, trentuno, trentotto.* *Ventidue, ventitré, trentatré* (*tré* пишется с ударением в составных).
 - *101 centouno, 125 centoventicinque, 1000 mille, 2000 duemila, 1.000.000 un milione, 2.000.000 due milioni.*
@@ -5905,18 +5989,18 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Milione, miliardo* — существительные, требуют *di*: *un milione di euro, due miliardi di persone.*
 - *Cento* перед *anni* пишется с апострофом: *cent'anni*; в составных числах — слитно: *centotto, centottanta*.
 
-### Uno, un, una
+### Uno, un, una {level=A1}
 
 *Uno* — числительное и местоимение; *un* — артикль и числительное перед существительным м.р.; *una* — ж.р.: *un libro, una casa, uno studente.* Числительное *uno* в составных числах: *ventun giorni* (с существительным), *ventuno* (отдельно).
 
-### Количество и согласование
+### Количество и согласование {level=A1}
 
 - *Mille* не согласуется с существительным: *mille euro* (не *mille euros*).
 - *Un milione di* + существительное: *un milione di persone.*
 - *Due, tre…* — без согласования: *due libri, tre case.*
 - Только *uno / una* согласуются: *una casa, ventuna case.*
 
-### Неопределённые количества
+### Неопределённые количества {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -5932,20 +6016,20 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **diversi, parecchi** | довольно много | *parecchi amici* |
 | **un paio di** | пара | *un paio di giorni* |
 
-### Примерное количество
+### Примерное количество {level=A2}
 
 *Una decina* (около десяти), *una ventina, una trentina, un centinaio, un migliaio, centinaia, migliaia.* *Una cinquantina di persone.* — Человек пятьдесят.
 
-### Возраст и цена
+### Возраст и цена {level=A1}
 
 - *Quanti anni hai? — Ho venti anni.* — Сколько тебе лет? — Двадцать.
 - *Quanto costa? — Costa dieci euro.* — Сколько стоит? — Десять евро.
 
-### Арифметика
+### Арифметика {level=A2}
 
 *Due più due fa quattro.* — Два плюс два равно четыре. *Meno, per, diviso.* *Dieci meno tre fa sette.*
 
-### Больше о числах
+### Больше о числах {level=A2}
 
 | Выражение | Пример | Замечание |
 |---|---|---|
@@ -5960,7 +6044,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Умножение** | *tre per quattro fa dodici* | |
 | **Деление** | *dieci diviso due fa cinque* | |
 
-### Числа: прочтение
+### Числа: прочтение {level=A2}
 
 | Число | Прочтение |
 |---|---|
@@ -5974,7 +6058,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | 15% | *quindici per cento* |
 | 100% | *cento per cento* |
 
-### Количества и согласование
+### Количества и согласование {level=A2}
 
 | Слово | Согласование | Пример |
 |---|---|---|
@@ -5987,11 +6071,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **una dozzina di** | с *di* | *una dozzina di uova* |
 | **un paio di** | с *di* | *un paio di scarpe* |
 
-### Номера и обозначения
+### Номера и обозначения {level=A2}
 
 *Il numero uno, il numero due.* Слова: *un numero, una cifra* (цифра), *un numerale*. Нумерация: *n. 5, n° 5.* Телефоны: *tre-tre-tre-uno-due-tre-quattro-cinque-sei-sette* или группами.
 
-### Деньги и цены
+### Деньги и цены {level=A2}
 
 | Фраза | Перевод |
 |---|---|
@@ -6006,7 +6090,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 42. Порядковые числительные {#порядковые-числительные}
 
-### Образование
+### Образование {level=A2}
 
 | Число | Порядковое | Число | Порядковое |
 |---|---|---|---|
@@ -6023,11 +6107,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 После десятого — основа числительного + **-esimo**: *undici → undicesimo, venti → ventesimo.* Если оканчивается на *-tré*, остаётся *-treesimo*: *ventitreesimo*; на *-sei* — *-seiesimo*: *ventiseiesimo*.
 
-### Согласование
+### Согласование {level=A2}
 
 Порядковые согласуются как прилагательные: *il primo libro, la prima volta, i primi giorni, le prime case.*
 
-### Употребление
+### Употребление {level=A2}
 
 | Ситуация | Пример |
 |---|---|
@@ -6038,7 +6122,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Классы** | *la prima elementare* — первый класс. |
 | **Музыка, спорт** | *il primo violino, il secondo tempo.* |
 
-### Века: таблица
+### Века: таблица {level=B1}
 
 | Век | Итальянское название |
 |---|---|
@@ -6052,7 +6136,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | XX | il Novecento |
 | XXI | il Duemila |
 
-### Сокращённая запись
+### Сокращённая запись {level=B1}
 
 *1º, 2ª, 3º.* Для римских цифр после имён — без знака: *Giovanni XXIII.* Читается: *Giovanni ventitreesimo.*
 
@@ -6066,7 +6150,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 43. Дробные и кратные числительные {#дроби-и-кратные}
 
-### Дроби
+### Дроби {level=B1}
 
 | Дробь | Итальянский | Пример |
 |---|---|---|
@@ -6082,20 +6166,20 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Образование: **числитель (количественное) + знаменатель (порядковое во мн. числе)**: *due quinti, tre decimi.*
 
-### Mezzo и metà
+### Mezzo и metà {level=A2}
 
 - **mezzo** — прилагательное, «половина (чего-то)»: *mezzo litro, mezza giornata, mezz'ora.* Согласуется.
 - **metà** — существительное «половина»: *la metà di dieci è cinque.*
 
-### Десятичные дроби
+### Десятичные дроби {level=B1}
 
 *1,5* читается **uno virgola cinque**; *0,25 — zero virgola venticinque.* В отличие от английского, десятичный разделитель — запятая.
 
-### Проценты
+### Проценты {level=A2}
 
 *Il 10 per cento (10%)*; *Il venti per cento.* Согласование: *Il 50% degli studenti è / sono…* (допустимы оба).
 
-### Кратные числительные
+### Кратные числительные {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
@@ -6111,7 +6195,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Для круглых групп: *una coppia* (пара), *una dozzina* (дюжина), *una decina* (десяток), *una ventina, una trentina.*
 
-### Распределение
+### Распределение {level=B1}
 
 - *A testa* — на человека: *dieci euro a testa.*
 - *Ciascuno, ognuno* — каждому.
@@ -6129,7 +6213,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ## 44. Время, даты и числа в жизни {#время-даты-числа}
 
-### Время
+### Время {level=A1}
 
 | Вопрос | Ответ |
 |---|---|
@@ -6139,7 +6223,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | 24-часовой формат | *Sono le quindici e trenta.* (разг. не используется, в расписаниях — да) |
 | Утро / вечер | *di mattina, di pomeriggio, di sera.* |
 
-### Даты
+### Даты {level=A1}
 
 | Элемент | Пример |
 |---|---|
@@ -6149,29 +6233,29 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Год | *Nel duemilaventicinque.* (2025) |
 | Какое сегодня число? | *Quanti ne abbiamo oggi? — Ne abbiamo cinque.* |
 
-### Телефоны, адреса
+### Телефоны, адреса {level=A2}
 
 - *Il mio numero è 333 123 45 67.* — по цифрам или группам: *tre-tre-tre, uno-due-tre…*
 - Адрес: *Via Roma 5, 00100 Roma.* *Via* — улица, *Piazza* — площадь, *Corso* — проспект, *Viale* — бульвар.
 
-### Цены
+### Цены {level=A2}
 
 - *Costa 10 euro.* *Costa dieci euro e cinquanta (centesimi).* *10,50 €* — *dieci euro e cinquanta.*
 - *Quanto costa? Quanto fa? Il conto, per favore.*
 
-### Погода и температура
+### Погода и температура {level=A2}
 
 - *Ci sono venti gradi.* — Двадцать градусов. *Fa freddo. Fa caldo.*
 
-### Возраст
+### Возраст {level=A2}
 
 - *Ho trent'anni.* — Мне тридцать лет. *Ha circa quarant'anni.* — Ему около сорока.
 
-### Измерения
+### Измерения {level=A2}
 
 *Un metro, un chilo, un litro.* *Quanto pesi? — Peso settanta chili.* *Quanto sei alto? — Sono alto un metro e settanta.*
 
-### Больше о времени и датах
+### Больше о времени и датах {level=A2}
 
 | Выражение | Пример |
 |---|---|
@@ -6185,7 +6269,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Времена года** | *d'estate, in estate* |
 | **Каникулы** | *le vacanze di Natale / di Pasqua / estive* |
 
-### Праздники
+### Праздники {level=A2}
 
 | Праздник | Дата |
 |---|---|
@@ -6200,7 +6284,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Natale* | 25 декабря |
 | *Santo Stefano* | 26 декабря |
 
-### Размеры, вес, расстояния
+### Размеры, вес, расстояния {level=A2}
 
 | Что | Фраза |
 |---|---|
@@ -6217,7 +6301,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Стандартный итальянский один, но произносят и строят фразы на нём по-разному. Почти каждый итальянец говорит на «региональном итальянском» (*italiano regionale*): это литературный язык с местным акцентом, словами и привычками. Диалекты (*dialetti*) — отдельные идиомы, иногда непонятные жителю соседней области. Здесь — то, что изучающий слышит в обычной речи и что полезно узнавать, но не обязательно повторять.
 
-### Север и юг: главные различия
+### Север и юг: главные различия {level=B2}
 
 | Явление | Север | Центр и юг | Пример и перевод |
 |---|---|---|---|
@@ -6228,7 +6312,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Открытые и закрытые *e / o* | часто не как в норме | в Тоскане и Риме ближе к норме, на юге свои системы гласных | *perché*: по норме закрытое [e], на севере часто открытое [ɛ] |
 | Удвоение согласных | ослаблено: *mamma* близко к «мама» | сильное, иногда лишнее: *la ccasa* (Рим, юг) | |
 
-### Лексика: одно понятие — разные слова
+### Лексика: одно понятие — разные слова {level=B2}
 
 | Значение | Север | Центр (Рим, Тоскана) | Юг |
 |---|---|---|---|
@@ -6240,7 +6324,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Общенациональное слово всегда понятно: *anguria* и *cocomero* знают все, просто в магазине на юге вы увидите своё.
 
-### Частые региональные слова-маркеры
+### Частые региональные слова-маркеры {level=B2}
 
 - *Figo!* [разг.] — Классно! Слово пришло с севера, теперь его говорят везде. Женский род *figa* в значении «красивая» звучит грубо: это и вульгарное название женского органа.
 - *Daje!* [разг., Рим] — Давай! Вперёд! *Mortacci tua!* [вульг., Рим] — ругательство.
@@ -6251,7 +6335,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Boh* — Не знаю (по всей Италии).
 - *Bella!* [разг., Рим, молодёжь] — Привет! / Здорово!
 
-### Акцент: как узнать регион
+### Акцент: как узнать регион {level=B2}
 
 - **Тоскана:** *gorgia toscana* — *c* между гласными звучит как [h]: *la hasa* вместо *la casa* — дом.
 - **Рим:** *l* перед согласной переходит в *r*: *er gatto* вместо *il gatto* — кот; удвоение начальных согласных.
@@ -6259,7 +6343,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - **Милан и север:** открытые *e*, мягкое *s* между гласными: *casa* как «каза».
 - **Сицилия:** *dd* вместо *ll*: *beddu* вместо *bello* — красивый (в диалекте).
 
-### Швейцарский итальянский
+### Швейцарский итальянский {level=B2}
 
 Итальянский — официальный язык кантона Тичино и части Граубюндена. Норма та же, но много слов из немецкого и французского:
 
@@ -6298,31 +6382,31 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *A me piace.* | *A me mi piace.* | Мне нравится. |
 | *Che cosa fai?* | *Che fai? / Che stai facendo?* | Что делаешь? |
 
-### Ci attualizzante
+### Ci attualizzante {level=B2}
 
 *Ci* присоединяется к *avere*: *Ce l'ho. Ci ho fame.* Это стандартная разговорная речь, но в письме — *Ho fame.*
 
-### Gli вместо le и loro
+### Gli вместо le и loro {level=B2}
 
 *Gli* заменяет *le* («ей») и *loro* («им»): *Gli ho scritto* (ему / ей / им). В письме нужно различать.
 
-### Lui, lei, loro как подлежащее
+### Lui, lei, loro как подлежащее {level=B2}
 
 *Lui è partito* вместо *egli è partito*; *Lei sa* вместо *essa sa.* Это нормально.
 
-### Che многофункциональное
+### Che многофункциональное {level=B2}
 
 В разговоре *che* заменяет *in cui, a cui, di cui, quando, perché*: *Il giorno che ti ho visto, La ragione che sono qui, Corri che è tardi* (потому что).
 
-### Dislocazione и тема
+### Dislocazione и тема {level=B2}
 
 *Il libro, l'ho letto. A Maria gliel'ho detto.* — см. [раздел 16](#пассив-и-порядок-слов).
 
-### Imperfetto вместо других форм
+### Imperfetto вместо других форм {level=B2}
 
 Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sapevo*), *future in the past* (*diceva che veniva*). Это основная особенность современной речи.
 
-### Что допустимо
+### Что допустимо {level=B2}
 
 В разговоре с друзьями, в сообщениях: любое из вышеперечисленного. В деловом письме, на экзамене, при переписке с начальством — стандартная норма.
 
@@ -6332,7 +6416,11 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 ## 47. Живая речь по ситуациям {#живая-речь}
 
-### Знакомство
+::: {.drill}
+**Потренироваться:** короткие диалоги — выбрать уместный ответ — [drills.f-y.name/it/dialoghi](https://drills.f-y.name/it/dialoghi).
+:::
+
+### Знакомство {level=A1}
 
 | Фраза | Перевод |
 |---|---|
@@ -6345,7 +6433,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Che lavoro fai?* | Чем занимаешься? |
 | *Abito a Milano da due anni.* | Живу в Милане два года. |
 
-### Кафе и ресторан
+### Кафе и ресторан {level=A1}
 
 | Фраза | Перевод |
 |---|---|
@@ -6359,7 +6447,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Il resto è per lei.* | Сдачу оставьте себе. |
 
 
-### Еда по часам, menù fisso и аперитив
+### Еда по часам, menù fisso и аперитив {level=A2}
 
 Итальянцы обедают и ужинают позже, чем принято в России; на юге — ещё позже. Часы примерные.
 
@@ -6389,7 +6477,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 Чаевые (*la mancia*) не обязательны: обычно округляют сумму или оставляют мелочь.
 
-### Магазин
+### Магазин {level=A2}
 
 | Фраза | Перевод |
 |---|---|
@@ -6401,7 +6489,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Faccio un po' di spesa.* | Покупаю продукты. |
 
 
-### Одежда: размер, примерка, возврат
+### Одежда: размер, примерка, возврат {level=A2}
 
 Размер одежды — *la taglia*, размер обуви — *il numero*. Итальянские размеры не совпадают ни с российскими, ни с размерами других стран Европы, поэтому надёжнее смотреть таблицу размеров (*la tabella delle taglie*).
 
@@ -6415,7 +6503,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 - *Mi restituite i soldi o mi date un buono?* — Мне вернут деньги или дадут ваучер? *Il buono* — купон на эту сумму в том же магазине. Многие магазины только меняют вещь, деньги не возвращают.
 - *I saldi* — распродажа: зимняя с начала января, летняя с начала июля.
 
-### Транспорт и дорога
+### Транспорт и дорога {level=A2}
 
 | Фраза | Перевод |
 |---|---|
@@ -6427,7 +6515,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Mi sono perso.* | Я заблудился. |
 | *Vada sempre dritto.* | Идите прямо. |
 
-### Врач и здоровье
+### Врач и здоровье {level=A2}
 
 | Фраза | Перевод |
 |---|---|
@@ -6437,7 +6525,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Ho bisogno di un dottore.* | Мне нужен врач. |
 | *Sono allergico a…* | У меня аллергия на… |
 
-### Телефон
+### Телефон {level=A2}
 
 | Фраза | Перевод |
 |---|---|
@@ -6450,7 +6538,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Non ti sento.* | Не слышу тебя. |
 | *Me lo può dire lettera per lettera?* | Продиктуете по буквам? Названия букв и формулы вроде *A come Ancona* — в [разделе 39](#по-буквам). |
 
-### Работа
+### Работа {level=B1}
 
 | Фраза | Перевод |
 |---|---|
@@ -6459,7 +6547,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Sono in ritardo.* | Я опаздываю. |
 | *Ci vediamo domani.* | Увидимся завтра. |
 
-### Жильё и аренда
+### Жильё и аренда {level=B1}
 
 | Фраза | Перевод |
 |---|---|
@@ -6474,7 +6562,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 **Слова:** *il contratto d'affitto* — договор аренды; *il monolocale / bilocale* — однокомнатная квартира (студия) / двухкомнатная; *il condominio* — многоквартирный дом, товарищество жильцов; *il citofono* — домофон.
 
-### Учреждения и документы
+### Учреждения и документы {level=B1}
 
 | Фраза | Перевод |
 |---|---|
@@ -6501,7 +6589,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 **Подтверждение факта.** *Va bene come prova del pagamento?* — Подойдёт ли это как подтверждение оплаты?
 
-### Экстренные случаи
+### Экстренные случаи {level=A2}
 
 | Фраза | Перевод |
 |---|---|
@@ -6516,7 +6604,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 **Номера:** 112 — единый номер экстренных служб; 118 — скорая помощь; *il pronto soccorso* — приёмный покой, травмпункт; *i carabinieri* и *la polizia* — две разные полицейские службы, обращаться можно в любую.
 
-### Больше ситуаций
+### Больше ситуаций {level=B1}
 
 **В отеле**
 
@@ -6578,13 +6666,13 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 ## 48. Реакции, согласие и мнение {#реакции-и-мнение}
 
-### Как привлечь внимание и выразить эмоцию
+### Как привлечь внимание и выразить эмоцию {level=B1}
 
 Первой репликой начинают разговор. В двух следующих по интонации и продолжению фразы слышно, радуется говорящий или досадует.
 
 *Senti, ho un’idea.* — Слушай, у меня идея. *Ma dai, che bello!* — Ух ты, как здорово! *Ma dai, piove di nuovo!* — Ну вот, опять дождь!
 
-### Согласие
+### Согласие {level=A2}
 
 | Фраза | Значение |
 |---|---|
@@ -6597,7 +6685,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Magari!* | если бы! хорошо бы! |
 | *Naturalmente.* | естественно |
 
-### Несогласие
+### Несогласие {level=A2}
 
 | Фраза | Значение |
 |---|---|
@@ -6609,7 +6697,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Ma che dici?* | что ты говоришь? |
 | *Non credo.* | не думаю |
 
-### Удивление
+### Удивление {level=A2}
 
 | Фраза | Значение |
 |---|---|
@@ -6620,7 +6708,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Mamma mia!* | ничего себе! |
 | *Accidenti!* | чёрт возьми! |
 
-### Частицы
+### Частицы {level=B1}
 
 | Частица | Значение | Пример |
 |---|---|---|
@@ -6638,7 +6726,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **beh, be'** | ну | *Beh, vedremo.* |
 | **cioè** | то есть | *Cioè, non so.* |
 
-### Мнение
+### Мнение {level=B1}
 
 - *Secondo me…* — По-моему…
 - *A mio parere…* — На мой взгляд…
@@ -6646,11 +6734,11 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 - *Mi sembra che…* — Мне кажется, что…
 - *Per quanto mi riguarda…* — Что касается меня…
 
-### Эмоции
+### Эмоции {level=B1}
 
 *Che bello! Che schifo! Che noia! Che fatica! Che ridere!*
 
-### Больше разговорных формул
+### Больше разговорных формул {level=B1}
 
 | Ситуация | Формула | Перевод |
 |---|---|---|
@@ -6671,7 +6759,40 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | Согласие продолжить | *Ci sto. Ci stai?* | Я за. А ты? |
 | Вопрос подтверждения | *Giusto? Vero? No?* | Верно? |
 
-### «Per me» и «secondo me»
+### Извиниться и пожалеть о сделанном {#извинения-и-сожаление level=B1}
+
+::: {.drill}
+**Потренироваться:** извинения и сожаление о прошлом — [drills.f-y.name/it/scuse](https://drills.f-y.name/it/scuse).
+:::
+
+| Фраза | Когда говорят | Пример и перевод |
+|---|---|---|
+| **Scusa.** / **Scusi.** / **Scusate.** | мелкая неловкость или обращение: «ты», «вы» (Lei), несколько человек | *Scusi, è libero questo posto?* — Извините, это место свободно? |
+| **Mi dispiace.** | искренне жаль: своя вина, отказ, чужая беда | *Mi dispiace, i biglietti sono finiti.* — Мне жаль, билеты кончились. |
+| **Chiedo scusa.** | серьёзнее, чем *scusa* | *Ti chiedo scusa per ieri.* — Прошу прощения за вчерашнее. |
+| **Perdonami.** / **Mi perdoni.** | сильная вина или подчёркнутая вежливость | *Perdonami, ho esagerato.* — Прости меня, я перегнул палку. |
+| **Permesso.** | проходите между людьми или входите | *Permesso, devo scendere.* — Разрешите, я выхожу. |
+
+**Назвать причину:**
+
+| Модель | Пример и перевод |
+|---|---|
+| **scusa / scusi per + существительное** | *Scusate per il ritardo.* — Извините за опоздание. |
+| **scusa se + Indicativo** | *Scusa se ti disturbo.* — Извини, что беспокою. |
+| **mi dispiace di + infinito** | *Mi dispiace di non averti avvisato.* — Жаль, что я тебя не предупредил. |
+| **mi dispiace che + congiuntivo** | *Mi dispiace che tu non possa venire.* — Жаль, что ты не сможешь прийти. |
+
+**Пожалеть о прошлом:**
+
+- *Mi sono pentito di averlo venduto.* — Я пожалел, что продал его. (*pentirsi di* — раскаиваться, жалеть о своём поступке)
+- *Avrei dovuto ascoltarti.* — Надо было тебя послушать.
+- *Non avrei dovuto dirglielo.* — Зря я ему это сказал.
+- *Se solo l'avessi saputo!* — Если бы я только знал!
+- *Magari fossi rimasto a casa!* — Лучше бы я остался дома!
+
+**Ответить на извинение:** *Non fa niente.* — Ничего страшного. *Figurati.* — Да брось. *Si figuri.* — Ну что вы. *Non ti preoccupare.* — Не переживай.
+
+### «Per me» и «secondo me» {level=A2}
 
 | Фраза | Значение |
 |---|---|
@@ -6683,7 +6804,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Direi di sì.* | я бы сказал, да |
 | *Non so, a me sembra…* | не знаю, мне кажется |
 
-### Магическое «ma» и «dai»
+### Магическое «ma» и «dai» {level=B2}
 
 | Фраза | Значение |
 |---|---|
@@ -6697,9 +6818,341 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Dai, su!* | давай же |
 | *Dai che ce la fai!* | давай, ты справишься |
 
-## 49. Погода, место, время: разговорные формулы {#место-время-погода}
+::: {.colloquial-section}
 
-### Погода
+## 49. Просьбы, советы, обещания и упрёки {#просьбы-и-советы}
+
+::: {.drill}
+**Потренироваться:** попросить, посоветовать, пообещать, упрекнуть — [drills.f-y.name/it/richieste](https://drills.f-y.name/it/richieste).
+:::
+
+### Попросить {#попросить level=A2}
+
+| Тон | Фраза | Перевод |
+|---|---|---|
+| другу | *Mi passi il sale?* | Передашь соль? |
+| другу, мягче | *Mi daresti una mano?* | Не поможешь? |
+| вежливо | *Potrebbe ripetere, per favore?* | Не могли бы вы повторить? |
+| вежливо | *Le dispiace abbassare la musica?* | Вас не затруднит сделать музыку потише? |
+| осторожно | *Volevo chiederti un favore.* | Я хотел попросить тебя об одолжении. |
+| официально | *Le sarei grato se mi inviasse il modulo.* | Буду благодарен, если вы пришлёте мне бланк. |
+
+Настоящее время с вопросом (*Mi passi…?*) — обычная просьба к своим, не грубость. Голый императив незнакомому человеку лучше смягчить: *Mi dica, per favore.* — Скажите, пожалуйста.
+
+### Спросить разрешения, разрешить, запретить {#разрешение level=A2}
+
+- *Posso entrare?* — Можно войти?
+- *Le dispiace se apro la finestra?* — Вы не против, если я открою окно?
+- *Fai pure!* — Пожалуйста, давай! / *Faccia pure.* — Пожалуйста (на «вы»).
+- *Prego, si accomodi.* — Проходите, садитесь.
+- *Meglio di no.* — Лучше не надо.
+- *Non si può fumare qui.* — Здесь нельзя курить.
+- *Non ti azzardare a toccarlo!* — Даже не вздумай это трогать!
+
+### Посоветовать {#посоветовать level=B1}
+
+| Модель | Пример и перевод |
+|---|---|
+| **ti consiglio di + infinito** | *Ti consiglio di prenotare.* — Советую забронировать. |
+| **dovresti + infinito** | *Dovresti riposarti un po'.* — Тебе бы немного отдохнуть. |
+| **se fossi in te + condizionale** | *Se fossi in te, non firmerei.* — На твоём месте я бы не подписывал. |
+| **al posto tuo** | *Al posto tuo gli parlerei.* — На твоём месте я бы с ним поговорил. |
+| **perché non…?** | *Perché non provi a chiamarla?* — Почему бы тебе ей не позвонить? |
+| **e se…?** | *E se prendessimo il treno?* — А что, если поехать поездом? |
+| **ti conviene + infinito** | *Ti conviene andare in metro.* — Тебе лучше поехать на метро. |
+
+### Предупредить и пригрозить {#предупредить level=B2}
+
+- *Attento a non scivolare!* — Осторожно, не поскользнись!
+- *Guarda che è tardi.* — Имей в виду, уже поздно.
+- *Ti avverto: non è facile.* — Предупреждаю: это нелегко.
+- *Se lo rifai, me ne vado.* — Ещё раз так сделаешь — я уйду.
+- *Non farmelo ripetere.* — Не заставляй меня повторять.
+- *Te la faccio pagare!* [разг.] — Ты у меня за это получишь!
+
+### Пообещать и предложить помощь {#обещания level=B1}
+
+- *Te lo prometto.* — Обещаю.
+- *Ti prometto che non succederà più.* — Обещаю, это больше не повторится.
+- *Ti prometto di chiamarti.* — Обещаю тебе позвонить.
+- *Ci penso io.* — Я этим займусь.
+- *Conta su di me.* — Рассчитывай на меня.
+- *Vuoi che ti accompagni?* — Хочешь, я тебя провожу?
+- *Ti serve una mano?* — Помощь нужна?
+
+### Упрекнуть {#упрёки level=B2}
+
+- *Potevi avvisarmi!* — Мог бы и предупредить!
+- *Avresti potuto telefonare.* — Ты мог бы позвонить.
+- *Te l'avevo detto.* — Я же тебе говорил.
+- *Come hai potuto?* — Как ты мог?
+- *Fai sempre così.* — Вечно ты так.
+- *Bella figura che mi hai fatto fare!* — Ну и в хорошеньком же виде ты меня выставил!
+
+### Утешить {#утешить level=B1}
+
+- *Dai, non è niente.* — Ну что ты, пустяки.
+- *Capita a tutti.* — Со всеми бывает.
+- *Su, coraggio!* — Ну же, держись!
+- *Vedrai che andrà tutto bene.* — Вот увидишь, всё будет хорошо.
+- *Mi dispiace tanto. Ti sono vicino.* — Мне очень жаль. Я с тобой.
+- *Condoglianze.* — Примите соболезнования.
+
+:::
+
+::: {.colloquial-section}
+
+## 50. Эмоции и настроение {#эмоции-и-настроение}
+
+::: {.drill}
+**Потренироваться:** сказать, что чувствуешь, и отреагировать — [drills.f-y.name/it/emozioni](https://drills.f-y.name/it/emozioni).
+:::
+
+### Радость и удовольствие {#радость level=B1}
+
+- *Che bello vederti!* — Как здорово тебя видеть!
+- *Sono contento che tu sia qui.* — Рад, что ты здесь.
+- *Sono al settimo cielo.* — Я на седьмом небе.
+- *Non vedo l'ora di partire.* — Не могу дождаться отъезда.
+- *Mi fa piacere che ti sia piaciuto.* — Приятно, что тебе понравилось.
+
+Чувство о другом человеке требует congiuntivo: *sono contento che, mi dispiace che, ho paura che*. Если чувствует и действует один человек, нужен инфинитив: *Sono contento di essere qui.* — Рад, что я здесь.
+
+### Злость и раздражение {#злость level=B1}
+
+- *Mi dà fastidio il rumore.* — Меня раздражает шум.
+- *Mi fa arrabbiare quando non rispondi.* — Меня злит, когда ты не отвечаешь.
+- *Sono arrabbiato con te.* — Я на тебя сержусь.
+- *Mi dà sui nervi.* [разг.] — Он действует мне на нервы.
+- *Che rabbia!* — Вот досада!
+- *Sono fuori di me.* — Я вне себя.
+
+### Надоело {#надоело level=B1}
+
+- *Sono stufo di aspettare.* — Мне надоело ждать.
+- *Non ne posso più.* — Я больше не могу.
+- *Basta, smettila!* — Хватит, прекрати!
+- *Che barba!* [разг.] / *Che noia!* — Скукотища!
+- *Mi sono annoiato a morte.* — Я чуть не умер со скуки.
+- *Che palle!* [груб.] — Как достало!
+
+### Грусть и разочарование {#грусть level=B1}
+
+- *Sono giù.* [разг.] — Я не в духе, мне грустно.
+- *Mi manchi.* — Я по тебе скучаю.
+- *Ci sono rimasto male.* — Меня это задело, расстроило.
+- *Che delusione!* — Какое разочарование!
+- *Mi viene da piangere.* — Мне хочется плакать.
+
+### Страх, волнение, стыд {#страх level=B1}
+
+- *Ho paura dei cani.* — Я боюсь собак.
+- *Ho paura che sia tardi.* — Боюсь, что уже поздно.
+- *Mi hai fatto prendere uno spavento!* — Ну ты меня и напугал!
+- *Sono nervoso per l'esame.* — Я волнуюсь из-за экзамена.
+- *Mi vergogno di chiederlo.* — Мне стыдно об этом просить.
+- *Che figuraccia!* — Какой позор!
+
+### Облегчение, гордость, удивление {#облегчение level=B1}
+
+- *Meno male!* — Слава богу!
+- *Che sollievo!* — Какое облегчение!
+- *Sono fiero di te.* — Я тобой горжусь.
+- *Sono rimasto a bocca aperta.* — Я так и замер с открытым ртом.
+- *Chi l'avrebbe mai detto!* — Кто бы мог подумать!
+
+### Спросить о настроении {#о-настроении level=A2}
+
+- *Che hai? Cosa c'è che non va?* — Что с тобой? Что не так?
+- *Tutto bene?* — Всё в порядке?
+- *Ti vedo giù.* [разг.] — Ты какой-то грустный.
+- *Ne vuoi parlare?* — Хочешь об этом поговорить?
+
+:::
+
+::: {.colloquial-section}
+
+## 51. Как вести разговор {#вести-разговор}
+
+::: {.drill}
+**Потренироваться:** начать разговор, перебить, сменить тему, попрощаться — [drills.f-y.name/it/conversazione](https://drills.f-y.name/it/conversazione).
+:::
+
+### Начать разговор и привлечь внимание {#начать-разговор level=A2}
+
+- *Senti, hai un minuto?* — Слушай, есть минутка?
+- *Senta, scusi…* — Послушайте, извините…
+- *Posso farti una domanda?* — Можно вопрос?
+- *Hai saputo di Paolo?* — Слышал про Паоло?
+- *Indovina chi ho visto!* — Угадай, кого я видел!
+
+### Показать, что слушаешь {#слушать level=B1}
+
+- *Ah sì? E poi?* — Да? И что потом?
+- *Ma dai! Davvero?* — Да ну! Правда?
+- *Capisco.* — Понимаю.
+- *Ho capito.* — Ясно.
+- *E quindi?* — И что в итоге?
+
+*Sì, sì, sì* с быстрым повтором может звучать нетерпеливо; спокойнее *certo* или *già*.
+
+### Вступить и перебить {#перебить level=B2}
+
+- *Scusa se ti interrompo, ma…* — Извини, что перебиваю, но…
+- *Posso dire una cosa?* — Можно мне сказать?
+- *Aspetta, fammi finire.* — Подожди, дай договорить.
+
+### Выиграть время и поправить себя {#выиграть-время level=B2}
+
+- *Allora, vediamo…* — Так, посмотрим…
+- *Come dire…* — Как бы это сказать…
+- *Fammi pensare.* — Дай подумать.
+- *Ce l'ho sulla punta della lingua.* — Вертится на языке.
+- *Cioè, volevo dire martedì.* — То есть я хотел сказать «во вторник».
+- *Anzi, facciamo domani.* — А вообще, давай лучше завтра.
+
+### Сменить тему и вернуться к ней {#сменить-тему level=B2}
+
+- *A proposito, come sta tua madre?* — Кстати, как твоя мама?
+- *Prima che mi dimentichi…* — Пока не забыл…
+- *Cambiando discorso…* — Сменим тему…
+- *Dicevamo?* — На чём мы остановились?
+- *Tornando a quello che dicevi…* — Возвращаясь к тому, что ты говорил…
+
+### Проверить понимание {#понимание level=B1}
+
+- *Mi spiego?* — Я понятно объясняю?
+- *Hai presente la piazza vicino alla stazione?* — Знаешь площадь у вокзала?
+- *Cosa intendi?* — Что ты имеешь в виду?
+- *In che senso?* — В каком смысле?
+- *Come, scusa?* — Как, прости?
+
+### Закончить разговор {#закончить-разговор level=B1}
+
+- *Va be', adesso devo andare.* — Ладно, мне пора.
+- *Ti lascio, che è tardi.* — Ну всё, пойду, уже поздно.
+- *Allora ci sentiamo.* — Ну, созвонимся.
+- *Mi ha fatto piacere parlare con Lei.* — Приятно было с вами поговорить.
+- *Salutami i tuoi!* — Привет твоим!
+
+### Один разговор целиком {#разговор-целиком level=B1}
+
+- *Senti, Marta, hai un minuto?* — Слушай, Марта, есть минутка?
+- *Sì, dimmi.* — Да, говори.
+- *Sai il corso di cui ti parlavo? Mi hanno preso!* — Помнишь курс, про который я говорил? Меня взяли!
+- *Ma dai! Che bello! E quando inizi?* — Да ну! Здорово! И когда начинаешь?
+- *A marzo. Cioè, il primo aprile, se non sbaglio.* — В марте. То есть первого апреля, если не ошибаюсь.
+- *Bravo! A proposito, sabato ceni con noi?* — Молодец! Кстати, поужинаешь с нами в субботу?
+- *Volentieri! Adesso scappo, ci sentiamo.* — С удовольствием! Ну, я побежал, созвонимся.
+
+:::
+
+::: {.colloquial-section}
+
+## 52. Три регистра и образцы писем {#регистры-и-письма}
+
+### Одна мысль, три регистра {#три-регистра level=B2}
+
+| Мысль | Разговорно | Нейтрально | Официально |
+|---|---|---|---|
+| Я не понимаю | *Non ci capisco niente.* | *Non capisco.* | *Non mi è chiaro questo punto.* |
+| Подожди(те) | *Aspetta un attimo.* | *Un momento, per favore.* | *La prego di attendere un momento.* |
+| Мне нужна помощь | *Dammi una mano.* | *Mi puoi aiutare?* | *Le sarei grato per il Suo aiuto.* |
+| Я не приду | *Non mi va di venire.* | *Non posso venire.* | *Sono spiacente di non poter partecipare.* |
+| Это дорого | *Costa un occhio della testa.* | *È molto caro.* | *L'importo mi sembra eccessivo.* |
+| Я согласен | *Ci sto!* | *Sono d'accordo.* | *Accetto la proposta.* |
+| Позвони(те) мне | *Fammi uno squillo.* [разг.] | *Chiamami quando puoi.* | *Può contattarmi a questo numero.* |
+| Не работает | *È andato.* [разг.] | *Non funziona.* | *L'apparecchio presenta un guasto.* |
+| Извини(те) за опоздание | *Scusa il ritardo.* | *Mi dispiace per il ritardo.* | *Ci scusiamo per il ritardo.* |
+| Он ушёл с работы | *Ha mollato il lavoro.* [разг.] | *Ha lasciato il lavoro.* | *Ha rassegnato le dimissioni.* |
+
+Отличается дистанция между людьми, а не смысл. Дословно: *costa un occhio della testa* — «стоит глаз из головы», *fammi uno squillo* — «сделай мне звоночек», *mollare* — «бросить».
+
+В официальном письме *Lei, La, Le, Suo* часто пишут с большой буквы. Не смешивайте тона: после *Gentile signor Conti* — «уважаемый господин Конти» — нужны *Lei* и *Le invio i documenti* — «отправляю вам документы», а не *ti mando*.
+
+### Слова официального письма {#слова-официального-письма level=B2}
+
+| Официально | Обычно | Перевод |
+|---|---|---|
+| *richiedere* | *chiedere* | запрашивать |
+| *allegare; in allegato* | *mandare con la mail* | прилагать; во вложении |
+| *effettuare il pagamento* | *pagare* | произвести оплату |
+| *disporre di* | *avere* | располагать |
+| *comunicare, informare* | *dire* | сообщить |
+| *al più presto* | *prima possibile* | как можно скорее |
+| *in merito a, riguardo a* | *su* | относительно |
+| *tramite* | *con* | посредством |
+| *in attesa di un Suo riscontro* | *aspetto la tua risposta* | в ожидании вашего ответа |
+| *resto a disposizione* | *scrivimi se ti serve qualcosa* | остаюсь в вашем распоряжении |
+
+### Жалоба в магазин или компанию {#письмо-жалоба level=B2}
+
+> **Oggetto:** Reclamo per ordine difettoso n. 4815
+>
+> Gentili signori,
+>
+> scrivo in merito all'ordine n. 4815, ricevuto il 3 marzo. Aprendo il pacco ho constatato che la macchina del caffè non funziona.
+>
+> In allegato trovate la fattura e due fotografie. Vi chiedo di sostituire l'apparecchio o di rimborsarmi l'importo pagato.
+>
+> In attesa di un vostro riscontro, porgo cordiali saluti.
+>
+> Irina Sokolova
+
+**Перевод.** Тема: рекламация по бракованному заказу № 4815. Уважаемые господа! Пишу по поводу заказа № 4815, полученного 3 марта. Открыв посылку, я обнаружила, что кофемашина не работает. Во вложении вы найдёте счёт и две фотографии. Прошу заменить прибор или вернуть уплаченную сумму. В ожидании вашего ответа, с уважением, Ирина Соколова.
+
+После обращения в итальянском письме стоит запятая, и текст продолжают с маленькой буквы.
+
+### Письмо хозяину квартиры {#письмо-хозяину level=B1}
+
+> Buongiorno signora Carla,
+>
+> Le scrivo perché da ieri in cucina non c'è acqua calda. Ho controllato la caldaia e segnala un errore. Potrebbe chiamare un tecnico? Sono a casa tutti i giorni dopo le cinque.
+>
+> Volevo anche chiederLe se posso mettere una libreria in salotto.
+>
+> Grazie mille e buona giornata,
+>
+> Timur
+
+**Перевод.** Здравствуйте, синьора Карла! Пишу вам, потому что со вчерашнего дня на кухне нет горячей воды. Я проверил котёл, он показывает ошибку. Не могли бы вы вызвать мастера? Я дома каждый день после пяти. Ещё хотел спросить, можно ли поставить в гостиной книжный шкаф. Большое спасибо и хорошего дня, Тимур.
+
+### Отклик на вакансию {#письмо-вакансия level=B2}
+
+> **Oggetto:** Candidatura per il posto di impiegato amministrativo
+>
+> Gentile dottoressa Vitali,
+>
+> con la presente desidero candidarmi per il posto di impiegato amministrativo pubblicato sul vostro sito.
+>
+> Ho quattro anni di esperienza nell'assistenza clienti e nella gestione degli ordini. Parlo russo e inglese; il mio livello di italiano è B2. La vostra azienda mi interessa perché lavora con clienti di diversi Paesi.
+>
+> Allego il mio curriculum e resto a disposizione per un colloquio.
+>
+> Cordiali saluti,
+>
+> Pavel Orlov
+
+**Перевод.** Тема: отклик на должность администратора. Уважаемая госпожа Витали! Настоящим письмом предлагаю свою кандидатуру на должность администратора, опубликованную на вашем сайте. У меня четыре года опыта в обслуживании клиентов и обработке заказов. Я говорю по-русски и по-английски, мой уровень итальянского — B2. Ваша компания интересна мне тем, что работает с клиентами из разных стран. Прилагаю резюме и готов прийти на собеседование. С уважением, Павел Орлов.
+
+*Dottore, dottoressa* в Италии — обращение к любому человеку с высшим образованием, не только к врачу.
+
+### Короткие сообщения {#короткие-сообщения level=A2}
+
+- *Buongiorno, scrivo per l'annuncio della bici. È ancora disponibile?* — Здравствуйте, пишу по объявлению о велосипеде. Он ещё продаётся?
+- *Buongiorno, avete un posto libero questa settimana?* — Добрый день, есть ли у вас время на этой неделе?
+- *Arrivo con dieci minuti di ritardo, scusa!* — Опаздываю на десять минут, извини!
+- *Ricevuto, grazie mille.* — Получил, большое спасибо.
+- *Confermo per giovedì alle sei.* — Подтверждаю: в четверг в шесть.
+- *Scusi, ho sbagliato numero.* — Извините, я ошибся номером.
+
+Формулы приветствия и прощания — в [разделе&nbsp;38](#вежливость).
+
+:::
+
+## 53. Погода, место, время: разговорные формулы {#место-время-погода}
+
+### Погода {level=A2}
 
 | Фраза | Перевод |
 |---|---|
@@ -6713,7 +7166,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Fa un caldo boia.* | Дикая жара. |
 | *Piove a dirotto.* | Льёт как из ведра. |
 
-### Место
+### Место {level=A2}
 
 | Выражение | Значение |
 |---|---|
@@ -6727,7 +7180,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **da qualche parte** | где-то |
 | **altrove** | в другом месте |
 
-### Время
+### Время {level=A2}
 
 | Выражение | Значение |
 |---|---|
@@ -6742,15 +7195,15 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **a presto** | до скорого |
 | **a domani** | до завтра |
 
-### Прощания
+### Прощания {level=A2}
 
 *Ciao, arrivederci, a dopo, a presto, ci vediamo, ci sentiamo, buona giornata, buona serata, buonanotte, buon viaggio, buon weekend.*
 
-## 50. Город, улица и транспорт {#город-и-транспорт}
+## 54. Город, улица и транспорт {#город-и-транспорт}
 
-Слова и фразы для улицы, дороги и транспорта. Короткие фразы о билетах и дороге — в разделе 47, формулы места — в разделе 49.
+Слова и фразы для улицы, дороги и транспорта. Короткие фразы о билетах и дороге — в разделе 47, формулы места — в разделе 53.
 
-### Как объяснить дорогу
+### Как объяснить дорогу {level=A2}
 
 **Спросить:**
 
@@ -6775,7 +7228,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 **Улица:** *la via* — улица (в адресах: *via Verdi 12*); *il corso* — главная улица, проспект; *il viale* — бульвар; *il vicolo* — переулок; *la piazza* — площадь.
 
-### Светофор, переход, перекрёсток
+### Светофор, переход, перекрёсток {level=A2}
 
 | Что сказать | По-итальянски | Комментарий |
 |---|---|---|
@@ -6791,7 +7244,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 **Итальянская реальность:** на многих переходах машины останавливаются, только если пешеход уверенно вышел на зебру. Местные шутят: *Il rosso è un consiglio.* [шутл.] — Красный — это просто совет.
 
-### Общественный транспорт
+### Общественный транспорт {level=A2}
 
 | Слово | Значение | Пример и перевод |
 |---|---|---|
@@ -6809,7 +7262,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 **Где купить билет на автобус:** в *tabaccheria* (табачная лавка, знак «T») или в *edicola* (газетный киоск). В некоторых городах можно приложить банковскую карту прямо в автобусе.
 
-### Такси и приложения
+### Такси и приложения {level=A2}
 
 - *Mi può chiamare un taxi?* — Можете вызвать мне такси?
 - *Alla stazione, per favore.* — На вокзал, пожалуйста.
@@ -6819,7 +7272,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 **Слова:** *il posteggio dei taxi* — стоянка такси; *la tariffa* — тариф; *la mancia* — чаевые (таксисту обычно округляют сумму). Такси в Италии редко ловят на улице: его вызывают по телефону или берут на стоянке.
 
-### За рулём
+### За рулём {level=B1}
 
 | Слово | Значение | Пример и перевод |
 |---|---|---|
@@ -6861,7 +7314,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 **В сервисе.** *Ho una gomma a terra. Potete ripararla?* — У меня спустило колесо. Вы можете его починить?
 
-### Пешком, на велосипеде и самокате
+### Пешком, на велосипеде и самокате {level=B1}
 
 - *Ci si arriva a piedi.* — Туда можно дойти пешком.
 - *Andiamo a piedi?* — Пойдём пешком?
@@ -6870,7 +7323,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 - *il monopattino (elettrico)* — (электро)самокат.
 - *il motorino* — мопед, скутер: в итальянских городах это самый частый транспорт у молодёжи.
 
-### Ситуации
+### Ситуации {level=B1}
 
 - *Questo autobus va in centro?* — Этот автобус идёт в центр?
 - *Quante fermate sono?* — Сколько остановок?
@@ -6879,11 +7332,15 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 - *Il treno è stato soppresso.* — Поезд отменён.
 - *Ho perso la coincidenza.* — Я опоздал на пересадку.
 
-## 51. Идиомы и устойчивые выражения {#идиомы}
+## 55. Идиомы и устойчивые выражения {#идиомы}
+
+::: {.drill}
+**Потренироваться:** узнать идиому и вставить слово — [drills.f-y.name/it/idiomi](https://drills.f-y.name/it/idiomi).
+:::
 
 Идиомы (*modi di dire*) не переводятся по словам. Итальянские выражения особенно любят еду, тело и животных. Буквальный перевод дан в скобках, когда он помогает запомнить образ.
 
-### Еда
+### Еда {level=B2}
 
 | Выражение | Значение | Пример и перевод |
 |---|---|---|
@@ -6895,7 +7352,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *rendere pan per focaccia* (отдать хлеб за лепёшку) | отплатить той же монетой | *Gli ho reso pan per focaccia.* — Я отплатил ему той же монетой. |
 | *finire a tarallucci e vino* (кончиться печеньем и вином) | кончиться миром, без последствий | *Hanno litigato, ma è finita a tarallucci e vino.* — Поругались, но всё кончилось миром. |
 
-### Тело
+### Тело {level=B2}
 
 | Выражение | Значение | Пример и перевод |
 |---|---|---|
@@ -6908,7 +7365,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *prendere in giro* | разыгрывать, подшучивать | *Mi stai prendendo in giro?* — Ты надо мной смеёшься? |
 | *alzare il gomito* (поднять локоть) | выпить лишнего | *Ieri sera ha alzato un po' il gomito.* — Вчера он немного перебрал. |
 
-### Животные
+### Животные {level=B2}
 
 | Выражение | Значение | Пример и перевод |
 |---|---|---|
@@ -6920,7 +7377,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *essere la pecora nera* | быть паршивой овцой | *Sono sempre stato la pecora nera della famiglia.* — Я всегда был белой вороной в семье. |
 | *quattro gatti* (четыре кошки) | горстка людей | *Alla festa c'erano quattro gatti.* — На празднике было полтора человека. |
 
-### Деньги, работа, время
+### Деньги, работа, время {level=B2}
 
 | Выражение | Значение | Пример и перевод |
 |---|---|---|
@@ -6931,7 +7388,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *a babbo morto* (когда отец умрёт) | неизвестно когда, «после дождичка в четверг» | *Mi pagherà a babbo morto.* — Он заплатит мне неизвестно когда. |
 | *fare le ore piccole* (делать маленькие часы) | засиживаться допоздна | *Ieri abbiamo fatto le ore piccole.* — Вчера мы засиделись до утра. |
 
-### Характер и поведение
+### Характер и поведение {level=B2}
 
 | Выражение | Значение | Пример и перевод |
 |---|---|---|
@@ -6943,7 +7400,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *piove sul bagnato* (дождь на мокрое) | везёт тому, кому и так везёт; беда не приходит одна | *Ha vinto di nuovo? Piove sempre sul bagnato.* — Он опять выиграл? Везёт же везунчикам. |
 | *menare il can per l'aia* (водить собаку по гумну) | тянуть время, ходить вокруг да около | *Smettila di menare il can per l'aia!* — Хватит ходить вокруг да около! |
 
-### Пословицы
+### Пословицы {level=C1}
 
 - *Chi va piano va sano e va lontano.* — Тише едешь — дальше будешь.
 - *Meglio tardi che mai.* — Лучше поздно, чем никогда.
@@ -6958,9 +7415,9 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 - На *In bocca al lupo!* отвечают *Crepi!* (или *Crepi il lupo!*), а не *Grazie*.
 - *Rompere le scatole* — вежливый вариант; грубые аналоги — в разделе о ругательствах.
 
-## 52. Сленг и сокращения {#сленг}
+## 56. Сленг и сокращения {#сленг}
 
-### Молодёжный сленг
+### Молодёжный сленг {level=B2}
 
 | Слово | Значение |
 |---|---|
@@ -6981,7 +7438,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **in bocca al lupo** | ни пуха ни пера |
 | **crepi** | к чёрту (ответ) |
 
-### Сокращения
+### Сокращения {level=B2}
 
 | Сокращение | Полная форма |
 |---|---|
@@ -7002,15 +7459,15 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *qlcs* | qualcosa |
 | *dp* | dopo |
 
-### Английские заимствования
+### Английские заимствования {level=B2}
 
 *Il weekend, il computer, il mouse, il software, lo smartphone, il feedback, il budget, il meeting, cool, trendy, top, mood, il social, lo stream.*
 
-### В сообщениях
+### В сообщениях {level=B2}
 
 Итальянцы используют голосовые сообщения (*vocale*), эмодзи, сокращения. *Ci sentiamo dopo. Ti scrivo dopo. Mi fai uno squillo?* — Позвони, пожалуйста (дай сигнал).
 
-### Больше сленга и фразеологии
+### Больше сленга и фразеологии {level=B2}
 
 | Выражение | Значение |
 |---|---|
@@ -7038,7 +7495,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **dare buca** | подвести, не прийти |
 | **fare una figuraccia** | опозориться |
 
-### Сокращения в сообщениях
+### Сокращения в сообщениях {level=B2}
 
 | Сокращение | Значение |
 |---|---|
@@ -7052,7 +7509,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *tt* | tutto |
 | *dp* | dopo |
 
-### Англицизмы в итальянском
+### Англицизмы в итальянском {level=B2}
 
 | Слово | Значение |
 |---|---|
@@ -7071,7 +7528,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *fare shopping* | ходить по магазинам |
 | *essere cool, trendy* | |
 
-## 53. Ругательства и их смягчённые варианты {#ругательства}
+## 57. Ругательства и их смягчённые варианты {#ругательства}
 
 ::: {.warn}
 
@@ -7079,7 +7536,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 :::
 
-### Основные ругательства
+### Основные ругательства {level=B2}
 
 | Выражение | Значение | Перевод (смягчён) |
 |---|---|---|
@@ -7098,7 +7555,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *mannaggia!* | смягчённое | вот чёрт! |
 | *santo cielo!* | смягчённое | боже мой! |
 
-### Смягчённые варианты
+### Смягчённые варианты {level=B2}
 
 | Грубо | Мягче |
 |---|---|
@@ -7108,15 +7565,15 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *coglione* | *scemo, sciocco* |
 | *vaffanculo* | *vattene, va' al diavolo* |
 
-### Богохульство
+### Богохульство {level=C1}
 
 В Италии допустимо кощунство в разговоре (*porco Dio, madonna*), но оно сильно оскорбляет религиозных людей. Мягкие варианты: *porca miseria, mamma mia, Madonna santa* (в смысле удивления).
 
-### Когда можно
+### Когда можно {level=B2}
 
 Только с близкими друзьями и в неформальной обстановке. Нельзя: при пожилых людях, на работе, в письме, в официальной обстановке. В случае сомнения — используйте смягчённые выражения.
 
-### Ситуации, где слова допустимы
+### Ситуации, где слова допустимы {level=B2}
 
 | Слово | Регистр | Пример |
 |---|---|---|
@@ -7129,11 +7586,11 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *stronzo* | грубое | не употреблять |
 | *vaffanculo* | очень грубое | не употреблять |
 
-### Дружеские «оскорбления»
+### Дружеские «оскорбления» {level=B2}
 
 Итальянцы нередко шутливо называют друг друга *scemo, matto, pazzo, sciocco, furbo* — между друзьями это нормально, но иностранцу лучше не пробовать.
 
-### Эвфемизмы
+### Эвфемизмы {level=B2}
 
 | Грубо | Эвфемизм |
 |---|---|
@@ -7149,11 +7606,15 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 3. Смягчённые *caspita, accidenti, mannaggia, che peccato* — безопасны.
 4. Религиозные ругательства (*porco Dio, madonna*) оскорбительны для верующих и неприемлемы в публичной речи.
 
-## 54. Семья и родство — кто есть кто {#family}
+## 58. Семья и родство — кто есть кто {#family}
+
+::: {.drill}
+**Потренироваться:** кто кому кем приходится — [drills.f-y.name/it/famiglia](https://drills.f-y.name/it/famiglia).
+:::
 
 *I miei genitori* — мои родители, *i miei parenti* — мои родственники. С названием близкого родственника в единственном числе обычно опускают артикль. *Mia sorella abita qui.* — Моя сестра живёт здесь. Во множественном числе он возвращается. *Le mie sorelle abitano qui.* — Мои сёстры живут здесь.
 
-### Кровные родственники
+### Кровные родственники {level=A2}
 
 | Итальянский | По-русски |
 |---|---|
@@ -7183,7 +7644,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 ![Кровное родство от прапрадеда до праправнука](assets/family-blood.svg)
 
-### Родство через брак
+### Родство через брак {level=B1}
 
 | Итальянский | По-русски |
 |---|---|
@@ -7215,7 +7676,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 ![Родство через брак со стороны мужа и жены](assets/family-inlaws.svg)
 :::
 
-### Сводные братья и сёстры, крёстные и партнёры
+### Сводные братья и сёстры, крёстные и партнёры {level=B1}
 
 | Итальянский | По-русски |
 |---|---|
@@ -7233,3 +7694,393 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 У единокровных братьев и сестёр общий отец, у единоутробных — общая мать. У сводных нет общего родителя.
 
 *Abbiamo la stessa madre ma padri diversi.* — У нас одна мать и разные отцы. Такое уточнение снимает двусмысленность слова *fratellastro* — брат по одному родителю, иногда сводный брат. *Il mio fidanzato* в разговоре может означать «мой парень», даже если о свадьбе речи пока нет.
+
+# Часть 6. Повторение и поиск {.part}
+
+::: {.grammar-extension}
+
+## 59. Короткие тексты с разбором {#тексты-с-разбором}
+
+В каждом тексте выделены глаголы. Сначала прочитайте текст и попробуйте объяснить форму сами, потом сверьтесь с таблицей.
+
+### Рассказ о прошлом: passato prossimo, imperfetto, trapassato {#текст-прошлое level=B1}
+
+*Quella sera **pioveva** e io **ero** solo in casa. Alle undici **ha suonato** il campanello. **Ho aperto** la porta e **ho visto** la mia vicina: **aveva perso** le chiavi e non **sapeva** cosa fare. Mentre **aspettavamo** il fabbro, **ho preparato** un tè. Alla fine le chiavi **erano** nella sua borsa.*
+
+**Перевод.** В тот вечер шёл дождь, и я был дома один. В одиннадцать раздался звонок. Я открыл дверь и увидел соседку: она потеряла ключи и не знала, что делать. Пока мы ждали мастера, я заварил чай. В итоге ключи оказались у неё в сумке.
+
+| Форма | Почему |
+|---|---|
+| *pioveva, ero* | Imperfetto: фон, на котором всё происходит. |
+| *ha suonato, ho aperto, ho visto* | Passato prossimo: цепочка событий. |
+| *aveva perso* | Trapassato prossimo: потеряла раньше, чем пришла. |
+| *sapeva* | Imperfetto: состояние. *Ha saputo* значило бы «узнала». |
+| *aspettavamo… ho preparato* | Длительный процесс и законченное действие внутри него. |
+| *erano* | Положение дел в тот момент: ключи там лежали. |
+
+Правила — в [разделе&nbsp;6](#выбор-времён).
+
+### Планы и надежды: будущее и congiuntivo {#текст-планы level=B1}
+
+*Il mese prossimo **cambio** lavoro. **Spero** che i colleghi **siano** simpatici. Quando **finirò** la prima settimana, ti **chiamerò** e ti **racconterò** tutto. Mia madre **vuole** che io **torni** presto, ma non **credo** di **poter** viaggiare prima dell'estate. Se **avrò** le ferie ad agosto, **andrò** a trovarla.*
+
+**Перевод.** В следующем месяце я меняю работу. Надеюсь, коллеги окажутся приятными. Когда закончу первую неделю, я тебе позвоню и всё расскажу. Мама хочет, чтобы я поскорее вернулся, но не думаю, что смогу поехать раньше лета. Если в августе будет отпуск, я её навещу.
+
+| Форма | Почему |
+|---|---|
+| *cambio* | Presente о запланированном будущем. |
+| *spero che… siano* | Надежда о других: congiuntivo. |
+| *quando finirò* | После *quando* о будущем стоит futuro, как в русском. |
+| *vuole che io torni* | Желание о другом человеке: congiuntivo. |
+| *non credo di poter* | Подлежащее одно и то же, поэтому *di* + инфинитив. |
+| *se avrò… andrò* | Реальное условие: в обеих частях может стоять futuro. |
+
+Правила — в [разделе&nbsp;9](#выбор-наклонения) и [разделе&nbsp;11](#условные-предложения).
+
+### Упущенная возможность: условия и сожаление {#текст-условия level=B2}
+
+*Se **avessi accettato** quel posto, adesso **vivrei** a Torino. Allora mi **sembrava** troppo rischioso. Un amico mi **ha detto** che me ne **sarei pentito**, e **aveva** ragione. **Avrei dovuto ascoltarlo**. Comunque, se me lo **offrissero** oggi, non **so** se **accetterei**: qui **ho conosciuto** persone splendide.*
+
+**Перевод.** Если бы я тогда согласился на то место, сейчас я бы жил в Турине. Тогда это казалось мне слишком рискованным. Друг сказал, что я пожалею, и был прав. Надо было его послушать. Впрочем, если бы мне предложили его сегодня, не знаю, согласился бы я: здесь я познакомился с замечательными людьми.
+
+| Форма | Почему |
+|---|---|
+| *se avessi accettato… vivrei* | Смешанное условие: причина в прошлом, следствие сейчас. |
+| *ha detto che me ne sarei pentito* | Будущее в прошлом передаёт condizionale composto, не простой. |
+| *avrei dovuto ascoltarlo* | Упрёк себе: *avrei dovuto* + инфинитив. |
+| *se me lo offrissero… accetterei* | Воображаемая ситуация сейчас: congiuntivo imperfetto и condizionale. |
+| *non so se accetterei* | Здесь *se* — «ли», поэтому condizionale возможен. |
+
+Правила — в [разделе&nbsp;11](#условные-предложения) и [разделе&nbsp;10](#согласование-времён).
+
+### Описание: essere, stare, c'è и артикли {#текст-описание level=A2}
+
+*Il mio quartiere **è** tranquillo e **si trova** vicino al centro. **C'è** una piccola piazza con panchine e alberi. La piazza **è** piena di bambini il pomeriggio. All'angolo **c'è** un bar; il proprietario **è** sardo e **è** sempre di buon umore. La domenica **c'è** il mercato: **si tiene** in via Garibaldi, alle dieci.*
+
+**Перевод.** Мой район тихий и находится недалеко от центра. Есть небольшая площадь со скамейками и деревьями. Днём на площади полно детей. На углу есть бар; хозяин — сардинец, и он всегда в хорошем настроении. По воскресеньям бывает рынок: он проходит на улице Гарибальди, в десять.
+
+| Форма | Почему |
+|---|---|
+| *è tranquillo, è sardo* | Качество и происхождение — *essere*. |
+| *c'è una piazza → la piazza è* | Сначала вводим предмет: *c'è* + *una*. Потом он известен: *la*. |
+| *è di buon umore* | Настроение — тоже *essere*; *stare* говорят о самочувствии: *sto bene* — у меня всё хорошо. |
+| *si trova, si tiene* | «Находится» о месте, «проходит» о событии. |
+
+Правила — в [разделе&nbsp;16](#пассив-и-порядок-слов) и [разделе&nbsp;20](#артикли).
+
+:::
+
+::: {.grammar-extension}
+
+## 60. 50 типичных ошибок русскоязычных {#ошибки-русскоязычных}
+
+::: {.drill}
+**Потренироваться:** найти и исправить ошибку в готовой фразе — [drills.f-y.name/it/errori](https://drills.f-y.name/it/errori).
+:::
+
+Слева — то, что подсказывает русский язык, в середине — правильный вариант. Звёздочка в начале значит, что так не говорят.
+
+### Глагол {#ошибки-глагол level=B1}
+
+| № | Ошибка | Правильно | Почему |
+|-|------|-------|-------|
+| 1 | \**Io piaccio il caffè.* | *Mi piace il caffè.* — Мне нравится кофе. | Нравится кофе, он и управляет глаголом: [раздел&nbsp;13](#пьячере). |
+| 2 | \**Mi piace i gatti.* | *Mi piacciono i gatti.* — Мне нравятся кошки. | Глагол согласуется с тем, что нравится: [раздел&nbsp;13](#пьячере). |
+| 3 | \**Io medico.* | *Sono medico.* — Я врач. | Глагол-связку опускать нельзя: [раздел&nbsp;1](#индикатив). |
+| 4 | \**Ho andato al mercato.* | *Sono andato al mercato.* — Я ходил на рынок. | Движение с целью — *essere*: [раздел&nbsp;7](#avere-essere). |
+| 5 | \**Maria è andato via.* | *Maria è andata via.* — Мария ушла. | С *essere* причастие согласуется: [раздел&nbsp;7](#avere-essere). |
+| 6 | \**Mi ho lavato.* | *Mi sono lavato.* — Я помылся. | Возвратные глаголы — всегда с *essere*: [раздел&nbsp;7](#avere-essere). |
+| 7 | \**Sono trenta anni.* | *Ho trent'anni.* — Мне тридцать лет. | Возраст — *avere*: [раздел&nbsp;41](#числа-и-количества). |
+| 8 | \**Sono freddo.* | *Ho freddo.* — Мне холодно. | Холод, голод, страх — *avere*: [раздел&nbsp;35](#русские-выражения). |
+| 9 | \**Sul tavolo è un libro.* | *Sul tavolo c'è un libro.* — На столе лежит книга. | О новом предмете — *c'è*: [раздел&nbsp;16](#пассив-и-порядок-слов). |
+| 10 | \**C'è due sedie.* | *Ci sono due sedie.* — Есть два стула. | Во множественном числе — *ci sono*: [раздел&nbsp;16](#пассив-и-порядок-слов). |
+| 11 | \**Se avrei tempo, verrei.* | *Se avessi tempo, verrei.* — Если бы было время, я бы пришёл. | После *se* не ставят condizionale: [раздел&nbsp;11](#условные-предложения). |
+| 12 | \**Voglio che tu vieni.* | *Voglio che tu venga.* — Хочу, чтобы ты пришёл. | *Volere che* + congiuntivo: [раздел&nbsp;9](#выбор-наклонения). |
+| 13 | \**Penso che io vengo.* | *Penso di venire.* — Думаю прийти. | Одно подлежащее — *di* + инфинитив: [раздел&nbsp;9](#выбор-наклонения). |
+| 14 | \**Ha detto che verrebbe.* | *Ha detto che sarebbe venuto.* — Он сказал, что придёт. | Будущее в прошлом — condizionale composto: [раздел&nbsp;2](#кондиционале). |
+| 15 | \**Vivo qui per cinque anni.* | *Vivo qui da cinque anni.* — Живу здесь пять лет. | Действие продолжается — *da*: [раздел&nbsp;33](#время-и-срок). |
+| 16 | \**Da piccolo sono andato al mare ogni estate.* | *Da piccolo andavo al mare ogni estate.* — В детстве я каждое лето ездил на море. | Привычка в прошлом — imperfetto: [раздел&nbsp;6](#выбор-времён). |
+| 17 | \**Leggevo il libro in due giorni.* | *Ho letto il libro in due giorni.* — Прочитал книгу за два дня. | Законченное действие со сроком: [раздел&nbsp;6](#выбор-времён). |
+| 18 | \**Non parla!* (другу) | *Non parlare!* — Не говори! | Запрет на «ты» — *non* + инфинитив: [раздел&nbsp;4](#императив-и-неличные). |
+| 19 | \**Posso nuotare* («я умею») | *So nuotare.* — Я умею плавать. | Умение — *sapere*: [раздел&nbsp;8](#модальные). |
+| 20 | \**Domani vado da te.* | *Domani vengo da te.* — Завтра я приду к тебе. | Движение к собеседнику — *venire*: [раздел&nbsp;17](#похожие-глаголы). |
+
+### Артикли и местоимения {#ошибки-артикли level=B1}
+
+| № | Ошибка | Правильно | Почему |
+|-|------|-------|-------|
+| 21 | \**Mi piace musica.* | *Mi piace la musica.* — Я люблю музыку. | Предмет в целом — с артиклем: [раздел&nbsp;20](#артикли). |
+| 22 | \**Il studente* | *Lo studente* — студент | Перед *s* + согласный — *lo*: [раздел&nbsp;20](#артикли). |
+| 23 | \**Un'amico* | *Un amico* — друг | Апостроф — только в женском роде: *un'amica*: [раздел&nbsp;20](#артикли). |
+| 24 | \**Mio libro* | *Il mio libro* — моя книга | С притяжательным нужен артикль: [раздел&nbsp;24](#притяжательные-и-указательные). |
+| 25 | \**La mia madre* | *Mia madre* — моя мать | Родственник в единственном числе — без артикля: [раздел&nbsp;24](#притяжательные-и-указательные). |
+| 26 | \**Lavo le mie mani.* | *Mi lavo le mani.* — Я мою руки. | Чьи руки, показывает *mi*: [раздел&nbsp;20](#артикли). |
+| 27 | \**Io penso che io ho ragione.* | *Penso di avere ragione.* — Думаю, я прав. | Местоимение-подлежащее лишнее: [раздел&nbsp;22](#местоимения). |
+| 28 | \**Ho visto la.* | *L'ho vista.* — Я её видел. | Местоимение — перед глаголом, причастие согласуется: [раздел&nbsp;22](#местоимения). |
+| 29 | \**Le lo do.* | *Glielo do.* — Я ей это даю. | *Gli / le* + *lo* = *glielo*: [раздел&nbsp;22](#местоимения). |
+| 30 | \**Per io* | *Per me* — для меня | После предлога — *me, te*: [раздел&nbsp;22](#местоимения). |
+| 31 | \**Quanti figli hai? — Ho due.* | *Ne ho due.* — Сколько у тебя детей? — Двое. | Количество без существительного требует *ne*: [раздел&nbsp;23](#ci-и-ne). |
+| 32 | \**La casa che vivo in* | *La casa in cui vivo* — дом, в котором я живу | Предлог стоит перед *cui*: [раздел&nbsp;25](#относительные-конструкции). |
+
+### Род, число, сравнение {#ошибки-род level=A2}
+
+| № | Ошибка | Правильно | Почему |
+|-|------|-------|-------|
+| 33 | \**La problema* | *Il problema* — проблема | Слова на *-ma* греческого происхождения — мужского рода: [раздел&nbsp;19](#род-и-число). |
+| 34 | \**Il mano* | *La mano* — рука | Исключение, женский род: [раздел&nbsp;19](#род-и-число). |
+| 35 | \**Due caffèi* | *Due caffè* — два кофе | Слова с ударением на конце не меняются: [раздел&nbsp;19](#род-и-число). |
+| 36 | \**La gente sono gentili.* | *La gente è gentile.* — Люди приветливые. | *Gente* — единственное число: [раздел&nbsp;19](#род-и-число). |
+| 37 | \**I soldi è pochi.* | *I soldi sono pochi.* — Денег мало. | *Soldi* — множественное число: [раздел&nbsp;19](#род-и-число). |
+| 38 | \**Più alto che me* | *Più alto di me* — выше меня | Перед местоимением и именем — *di*: [раздел&nbsp;27](#сравнения-и-прилагательные). |
+| 39 | \**Più meglio* | *Meglio* — лучше | *Meglio* уже сравнительная степень: [раздел&nbsp;27](#сравнения-и-прилагательные). |
+| 40 | \**Molto persone* | *Molte persone* — много людей | Перед существительным *molto* согласуется: [раздел&nbsp;28](#короткие-слова). |
+
+### Предлоги, связки, слова {#ошибки-предлоги level=B1}
+
+| № | Ошибка | Правильно | Почему |
+|-|------|-------|-------|
+| 41 | \**Penso su te.* | *Penso a te.* — Думаю о тебе. | *Pensare a*: [раздел&nbsp;31](#глагольные-предлоги). |
+| 42 | \**Vado in Roma.* | *Vado a Roma.* — Еду в Рим. | Город — *a*, страна — *in*: [раздел&nbsp;21](#слитные-предлоги). |
+| 43 | \**Vado a medico.* | *Vado dal medico.* — Иду к врачу. | К человеку — *da*: [раздел&nbsp;21](#слитные-предлоги). |
+| 44 | \**Aspetto per l'autobus.* | *Aspetto l'autobus.* — Жду автобус. | *Aspettare* — без предлога: [раздел&nbsp;31](#глагольные-предлоги). |
+| 45 | \**Viene nessuno.* | *Non viene nessuno.* — Никто не придёт. | *Nessuno* после глагола требует *non*: [раздел&nbsp;28](#короткие-слова). |
+| 46 | \**Perché piove, resto a casa.* | *Siccome piove, resto a casa.* — Раз идёт дождь, останусь дома. | В начале фразы — *siccome*: [раздел&nbsp;29](#ma-però). |
+| 47 | \**Che è il tuo numero?* | *Qual è il tuo numero?* — Какой у тебя номер? | Выбор — *quale*; *qual è* без апострофа: [раздел&nbsp;26](#вопросительные-слова). |
+| 48 | \**Compro il pane in magazzino.* | *Compro il pane in negozio.* — Покупаю хлеб в магазине. | *Magazzino* — склад: [раздел&nbsp;37](#ложные-друзья). |
+| 49 | \**È una ragazza simpatica* («симпатичная») | *È una ragazza carina.* — Она симпатичная девушка. | *Simpatico* — приятный в общении: [раздел&nbsp;37](#ложные-друзья). |
+| 50 | \**Prego* («пожалуйста» в просьбе) | *Per favore.* — Пожалуйста. | *Prego* — ответ на спасибо и приглашение: [раздел&nbsp;38](#вежливость). |
+
+:::
+
+::: {.colloquial-section}
+
+## 61. Указатель: как сказать по-русски → по-итальянски {#указатель}
+
+Здесь собраны русские слова, у которых нет одного готового перевода. Найдите слово по алфавиту, выберите смысл и откройте раздел с примерами. Прочерк значит, что отдельного раздела нет и пример дан прямо в таблице.
+
+### А–Г {#указатель-а-г}
+
+| По-русски | По-итальянски | Где подробнее |
+|---|---|---|
+| **А** (противопоставление) | *e; ma; invece* — *Io lavoro, lei invece studia.* — Я работаю, а она учится. | [раздел&nbsp;29](#ma-però) |
+| **А то** | *sennò; altrimenti* — *Corri, sennò perdiamo il treno.* — Беги, а то опоздаем на поезд. | — |
+| **А что, если…** | *e se…?* | [раздел&nbsp;49](#просьбы-и-советы) |
+| **Билет** | *biglietto* | [раздел&nbsp;47](#живая-речь) |
+| **Больше не** | *non… più* | [раздел&nbsp;28](#короткие-слова) |
+| **Бросить** (перестать) | *smettere di* + infinito | [раздел&nbsp;12](#перифразы) |
+| **Будто** | *come se* + congiuntivo | [раздел&nbsp;11](#условные-предложения) |
+| **В общем** | *insomma* | [раздел&nbsp;48](#реакции-и-мнение) |
+| **Вдруг** (неожиданно) | *all'improvviso; a un tratto* — *All'improvviso è andata via la luce.* — Вдруг погас свет. | — |
+| **Вдруг** (на всякий случай) | *caso mai; nel caso* — *Prendi l'ombrello, caso mai piovesse.* — Возьми зонт, вдруг пойдёт дождь. | — |
+| **Вот-вот** | *stare per* + infinito | [раздел&nbsp;12](#перифразы) |
+| **Всё ещё** | *ancora* | [раздел&nbsp;28](#короткие-слова) |
+| **Всё равно** (безразлично) | *per me è uguale; fa lo stesso* — *Fa lo stesso.* — Мне всё равно. | — |
+| **Всё равно** (несмотря на это) | *lo stesso; comunque* — *Vengo lo stesso.* — Я всё равно приду. | — |
+| **Говорят, что** | *si dice che; dicono che* | [раздел&nbsp;16](#пассив-и-порядок-слов) |
+
+### Д–З {#указатель-д-з}
+
+| По-русски | По-итальянски | Где подробнее |
+|---|---|---|
+| **Давай** (предложение) | *dai; perché non…?* | [раздел&nbsp;49](#просьбы-и-советы) |
+| **Давно** | *da tanto; tanto tempo fa* — *Non ci vediamo da tanto.* — Мы давно не виделись. | — |
+| **Даже** | *perfino; anche; neanche* (в отрицании) | [раздел&nbsp;28](#короткие-слова) |
+| **Дело в том, что** | *è che; il fatto è che* — *È che non ho tempo.* — Дело в том, что у меня нет времени. | — |
+| **Договориться** (о встрече) | *mettersi d'accordo; darsi appuntamento* — *Ci siamo dati appuntamento alle sei.* — Мы договорились на шесть. | — |
+| **Должно быть** | *dovere* + infinito; futuro — *Sarà a casa.* — Должно быть, он дома. | [раздел&nbsp;8](#модальные) |
+| **Ещё** | *ancora; un altro* — *Un altro caffè, per favore.* — Ещё один кофе, пожалуйста. | [раздел&nbsp;28](#короткие-слова) |
+| **Жаль** | *peccato; mi dispiace che* | [раздел&nbsp;48](#реакции-и-мнение) |
+| **Ждать не дождусь** | *non vedo l'ora di* | [раздел&nbsp;50](#эмоции-и-настроение) |
+| **Жениться, выйти замуж** | *sposarsi con; sposare* | [раздел&nbsp;14](#возвратные) |
+| **За** (время, срок) | *in* — *L'ho fatto in un'ora.* — Сделал за час. | [раздел&nbsp;33](#время-и-срок) |
+| **Заодно** | *già che ci sono* — *Già che esci, compra il pane.* — Раз уж выходишь, купи заодно хлеба. | — |
+| **Зато** | *però; in compenso* — *È piccolo, in compenso costa poco.* — Он маленький, зато недорогой. | [раздел&nbsp;29](#ma-però) |
+| **Зря** | *non avrei dovuto; inutilmente* — *Hai aspettato inutilmente.* — Ты зря ждал. | [раздел&nbsp;48](#реакции-и-мнение) |
+
+### И–Н {#указатель-и-н}
+
+| По-русски | По-итальянски | Где подробнее |
+|---|---|---|
+| **Из-за** | *a causa di; per; per colpa di* | [раздел&nbsp;30](#предлоги) |
+| **Интересно, …** (сам себе) | *chissà; mi chiedo se* — *Chissà che ore sono.* — Интересно, который час. | — |
+| **Кажется** | *sembra che; mi pare che* | [раздел&nbsp;48](#реакции-и-мнение) |
+| **Как бы ни** | *per quanto; comunque* + congiuntivo | [раздел&nbsp;9](#выбор-наклонения) |
+| **Как раз** | *proprio; giusto* — *Stavo proprio per chiamarti.* — Я как раз собирался тебе звонить. | [раздел&nbsp;28](#короткие-слова) |
+| **Какой** | *che; quale* | [раздел&nbsp;26](#вопросительные-слова) |
+| **Кстати** | *a proposito* | [раздел&nbsp;51](#вести-разговор) |
+| **Лишь бы** | *purché; basta che* + congiuntivo | [раздел&nbsp;9](#выбор-наклонения) |
+| **Любой** | *qualsiasi; chiunque* | [раздел&nbsp;9](#выбор-наклонения) |
+| **Мне бы** | *vorrei; mi piacerebbe* | [раздел&nbsp;2](#кондиционале) |
+| **Мне пора** | *devo andare; scappo* | [раздел&nbsp;51](#вести-разговор) |
+| **Может быть** | *forse; può darsi che* + congiuntivo; *magari* | [раздел&nbsp;48](#реакции-и-мнение) |
+| **Надо** | *bisogna; dovere; ci vuole* | [раздел&nbsp;8](#модальные) |
+| **Надоело** | *sono stufo di; non ne posso più* | [раздел&nbsp;50](#эмоции-и-настроение) |
+| **Не за что** | *di niente; figurati; prego* | [раздел&nbsp;48](#реакции-и-мнение) |
+| **Не хватает** | *manca; mancano* | [раздел&nbsp;13](#пьячере) |
+| **Неужели** | *davvero?; possibile che…?* — *Possibile che non ci sia nessuno?* — Неужели никого нет? | [раздел&nbsp;48](#реакции-и-мнение) |
+| **Ничего себе!** | *mamma mia!; accidenti!* | [раздел&nbsp;48](#реакции-и-мнение) |
+| **Ну** | *beh; allora; dai* | [раздел&nbsp;48](#реакции-и-мнение) |
+
+### О–Р {#указатель-о-р}
+
+| По-русски | По-итальянски | Где подробнее |
+|---|---|---|
+| **Обычно** | *di solito* | [раздел&nbsp;6](#выбор-времён) |
+| **Оказывается** | *a quanto pare; si scopre che* — *A quanto pare sono cugini.* — Оказывается, они двоюродные братья. | — |
+| **Опять** | *di nuovo; un'altra volta* | [раздел&nbsp;28](#короткие-слова) |
+| **Остаться** | *restare; rimanere* | [раздел&nbsp;17](#похожие-глаголы) |
+| **Перестать** | *smettere di* | [раздел&nbsp;12](#перифразы) |
+| **По-моему** | *secondo me; per me* | [раздел&nbsp;48](#реакции-и-мнение) |
+| **Пока** (в то время как) | *mentre* | [раздел&nbsp;6](#выбор-времён) |
+| **Пока не** | *finché non* — *Aspetta finché non torno.* — Подожди, пока я не вернусь. | — |
+| **Получается** (удаётся) | *riuscire a; mi viene* — *Non riesco ad aprirlo.* — Не получается это открыть. | [раздел&nbsp;8](#модальные) |
+| **Пора** | *è ora di* — *È ora di andare.* — Пора идти. | — |
+| **Прийти** | *venire; arrivare* | [раздел&nbsp;17](#похожие-глаголы) |
+| **Просто** | *solo che; semplicemente* — *Solo che non mi va.* — Просто мне не хочется. | — |
+| **Пусть** | *che* + congiuntivo — *Che entri pure.* — Пусть войдёт. | [раздел&nbsp;3](#конгиунтиво) |
+| **Раз** (поскольку) | *visto che; dato che; siccome* | [раздел&nbsp;29](#ma-però) |
+| **Разве** | *ma… non?; mica* — *Non sei mica arrabbiato?* — Ты разве не сердишься? | [раздел&nbsp;28](#короткие-слова) |
+
+### С–Я {#указатель-с-я}
+
+| По-русски | По-итальянски | Где подробнее |
+|---|---|---|
+| **Сам** | *da solo; io stesso* — *L'ho fatto da solo.* — Я сделал это сам. | — |
+| **Свой** | *suo; proprio* | [раздел&nbsp;24](#притяжательные-и-указательные) |
+| **Скучать** (по кому-то) | *mi manca* | [раздел&nbsp;13](#пьячере) |
+| **Скучно** | *mi annoio; che noia* | [раздел&nbsp;50](#эмоции-и-настроение) |
+| **Слишком** | *troppo* | [раздел&nbsp;28](#короткие-слова) |
+| **Смотря…** | *dipende da* | [раздел&nbsp;31](#глагольные-предлоги) |
+| **Собираться** (намерение) | *avere intenzione di; stare per; pensare di* | [раздел&nbsp;12](#перифразы) |
+| **Стать** | *diventare; farsi; rimanere* | [раздел&nbsp;15](#стать) |
+| **Стоит** (имеет смысл) | *vale la pena di; conviene* — *Vale la pena di provare.* — Стоит попробовать. | [раздел&nbsp;49](#просьбы-и-советы) |
+| **Так и не** | *alla fine non* — *Alla fine non è venuto.* — Он так и не пришёл. | — |
+| **Тоже, тоже не** | *anche; neanche* | [раздел&nbsp;28](#короткие-слова) |
+| **Только что** | *appena* — *È appena uscito.* — Он только что вышел. | [раздел&nbsp;28](#короткие-слова) |
+| **Уже** | *già; ormai* | [раздел&nbsp;28](#короткие-слова) |
+| **Уметь** | *sapere* + infinito | [раздел&nbsp;8](#модальные) |
+| **Успеть** | *fare in tempo a* — *Non ho fatto in tempo a mangiare.* — Я не успел поесть. | — |
+| **Хватит** | *basta; smettila* | [раздел&nbsp;50](#эмоции-и-настроение) |
+| **Хоть бы** | *magari; speriamo che* + congiuntivo | [раздел&nbsp;3](#конгиунтиво) |
+| **Хотя** | *anche se* + Indicativo; *benché, sebbene* + congiuntivo | [раздел&nbsp;9](#выбор-наклонения) |
+| **Чем…, тем…** | *più…, più…* | [раздел&nbsp;27](#сравнения-и-прилагательные) |
+| **Чтобы** | *per* + infinito; *perché, affinché* + congiuntivo | [раздел&nbsp;9](#выбор-наклонения) |
+| **Чуть не** | *per poco non; quasi* — *Per poco non cadevo.* — Я чуть не упал. | — |
+
+:::
+
+::: {.grammar-extension}
+
+## 62. Шпаргалки на одну страницу {#шпаргалки}
+
+Каждую шпаргалку можно распечатать отдельно: она занимает одну страницу.
+
+### Времена глагола {#шпаргалка-времена}
+
+::: {.drill}
+**Потренироваться:** спряжения на время — сколько форм вы назовёте за минуту — [drills.f-y.name/it/speed](https://drills.f-y.name/it/speed).
+:::
+
+| Время | Parlare, credere, partire (я) | Когда | Слова-подсказки |
+|---|---|---|---|
+| **Presente** | *parlo, credo, parto* | сейчас, обычно, план | *adesso, sempre, domani* — сейчас, всегда, завтра |
+| **Passato prossimo** | *ho parlato, ho creduto, sono partito* | событие завершилось | *ieri, già, due ore fa* — вчера, уже, два часа назад |
+| **Imperfetto** | *parlavo, credevo, partivo* | фон, привычка, описание | *mentre, ogni giorno, di solito* — пока, каждый день, обычно |
+| **Trapassato prossimo** | *avevo parlato, ero partito* | раньше другого прошлого | *già, prima* — уже, до этого |
+| **Passato remoto** | *parlai, credei (credetti), partii* | рассказ в книге; на юге и в Тоскане — в речи | *nel 1861, un giorno* — в 1861-м, однажды |
+| **Futuro semplice** | *parlerò, crederò, partirò* | прогноз, обещание, «наверное» | *fra un mese* — через месяц |
+| **Condizionale** | *parlerei, crederei, partirei* | «бы», вежливость, совет | *al posto tuo* — на твоём месте |
+
+**Essere в passato prossimo:** *andare, venire, arrivare, partire, uscire, entrare, tornare, restare, nascere, morire, diventare, piacere* и все возвратные глаголы.
+
+**Неправильные причастия:** *fatto, detto, scritto, letto, visto, preso, messo, aperto, chiuso, rimasto, venuto, stato*.
+
+**Основы futuro и condizionale:** *sar-, avr-, andr-, dovr-, potr-, sapr-, vedr-, verr-, vorr-, rimarr-, far-, dar-, star-*.
+
+Подробно — в [разделе&nbsp;6](#выбор-времён) и [разделе&nbsp;7](#avere-essere).
+
+### Congiuntivo {#шпаргалка-congiuntivo .new-page}
+
+**Presente:** *parli, parli, parli, parliamo, parliate, parlino*; *creda… credano*; *parta… partano*; *finisca… finiscano*. Особые: *essere → sia, avere → abbia, andare → vada, fare → faccia, dire → dica, venire → venga, potere → possa, volere → voglia, dovere → debba, sapere → sappia, dare → dia, stare → stia*.
+
+**Imperfetto:** *parlassi, credessi, partissi*; особые: *essere → fossi, dare → dessi, stare → stessi, fare → facessi, dire → dicessi*.
+
+| Congiuntivo нужен после | Пример |
+|---|---|
+| желания о другом: *voglio che, spero che* | *Voglio che tu venga.* — Хочу, чтобы ты пришёл. |
+| мнения и сомнения: *penso che, credo che, non sono sicuro che* | *Penso che sia tardi.* — Думаю, уже поздно. |
+| чувства: *sono contento che, mi dispiace che* | *Mi dispiace che tu stia male.* — Жаль, что тебе плохо. |
+| безличной оценки: *bisogna che, è meglio che* | *È meglio che tu vada.* — Лучше тебе уйти. |
+| *perché* («чтобы»), *affinché* | *Parlo piano perché tu capisca.* — Говорю медленно, чтобы ты понял. |
+| *benché, sebbene, nonostante* | *Benché piova, esco.* — Хотя идёт дождь, я выйду. |
+| *prima che, senza che, a meno che non, purché* | *Vai prima che chiuda.* — Иди, пока не закрылось. |
+| *chiunque, qualunque, ovunque* | *Chiunque sia, non aprire.* — Кто бы это ни был, не открывай. |
+
+| Indicativo остаётся после | Пример |
+|---|---|
+| *so che, è chiaro che, dico che* | *So che viene.* — Я знаю, что он придёт. |
+| *anche se* | *Anche se piove, esco.* — Хотя идёт дождь, я выйду. |
+| *secondo me, forse* | *Forse viene.* — Может быть, он придёт. |
+| *quando, dopo che* | *Quando arrivi, chiama.* — Когда приедешь, позвони. |
+
+**Условия:** *se ho tempo, vengo* — реальное; *se avessi tempo, verrei* — воображаемое; *se avessi avuto tempo, sarei venuto* — упущенное.
+
+Подробно — в [разделе&nbsp;3](#конгиунтиво), [разделе&nbsp;9](#выбор-наклонения) и [разделе&nbsp;11](#условные-предложения).
+
+### Предлоги {#шпаргалка-предлоги .new-page}
+
+| | il | lo | l' | la | i | gli | le |
+|---|---|---|---|---|---|---|---|
+| **a** | *al* | *allo* | *all'* | *alla* | *ai* | *agli* | *alle* |
+| **da** | *dal* | *dallo* | *dall'* | *dalla* | *dai* | *dagli* | *dalle* |
+| **di** | *del* | *dello* | *dell'* | *della* | *dei* | *degli* | *delle* |
+| **in** | *nel* | *nello* | *nell'* | *nella* | *nei* | *negli* | *nelle* |
+| **su** | *sul* | *sullo* | *sull'* | *sulla* | *sui* | *sugli* | *sulle* |
+
+| Предлог | Значение | Пример |
+|---|---|---|
+| **a** | город; во сколько; кому | *Vado a Napoli alle tre.* — Еду в Неаполь в три. |
+| **in** | страна; помещение; за какой срок | *Vivo in Italia. L'ho fatto in un'ora.* — Живу в Италии. Сделал за час. |
+| **da** | откуда; к кому, у кого; с какого времени | *Vengo da Kazan'. Sono dal medico. Aspetto da un'ora.* — Я из Казани. Я у врача. Жду уже час. |
+| **di** | чей; из чего; о чём | *La casa di Eva. Parliamo di te.* — Дом Эвы. Говорим о тебе. |
+| **per** | для; из-за; сколько времени | *È per te. Ho studiato per due ore.* — Это тебе. Я занимался два часа. |
+| **su** | на; о теме | *Il libro è sul tavolo.* — Книга на столе. |
+| **con / senza** | с / без | *Caffè con latte, senza zucchero.* — Кофе с молоком, без сахара. |
+| **tra / fra** | между; через (о времени) | *Torno tra un'ora.* — Вернусь через час. |
+
+**Глагол + предлог:** *pensare a* — думать о; *parlare di* — говорить о; *innamorarsi di* — влюбиться в; *fidarsi di* — доверять; *dipendere da* — зависеть от; *contare su* — рассчитывать на; *cominciare a* — начать; *smettere di* — перестать; *provare a* — попробовать; *cercare di* — постараться.
+
+Подробно — в [разделе&nbsp;21](#слитные-предлоги), [разделе&nbsp;30](#предлоги) и [разделе&nbsp;31](#глагольные-предлоги).
+
+### Местоимения {#шпаргалка-местоимения .new-page}
+
+| Кто | Кого (прямое) | Кому (косвенное) | Себя | После предлога |
+|---|---|---|---|---|
+| *io* | *mi* | *mi* | *mi* | *me* |
+| *tu* | *ti* | *ti* | *ti* | *te* |
+| *lui / lei* | *lo / la* | *gli / le* | *si* | *lui / lei* |
+| *Lei* (вы) | *La* | *Le* | *si* | *Lei* |
+| *noi* | *ci* | *ci* | *ci* | *noi* |
+| *voi* | *vi* | *vi* | *vi* | *voi* |
+| *loro* | *li / le* | *gli* | *si* | *loro* |
+
+- **Два местоимения:** *mi, ti, ci, vi* → *me, te, ce, ve*: *Me lo dai?* — Ты мне это дашь?
+- ***Gli / le* + *lo, la, li, le, ne*:** *glielo, gliela, glieli, gliele, gliene*: *Glielo dico io.* — Я ему это скажу.
+- **Перед спрягаемым глаголом:** *Lo vedo.* — Я его вижу.
+- **В конце слитно** — с инфинитивом, герундием, императивом на «ты»: *Dimmelo.* — Скажи мне это.
+- **Причастие согласуется** с *lo, la, li, le*: *Le ho comprate.* — Я их купил.
+- ***Ne*** — «этого, из них, об этом»: *Ne prendo due.* — Возьму два.
+- ***Ci*** — «туда, там, об этом»: *Ci penso io.* — Я этим займусь.
+
+| Чей | Мужской род | Женский род |
+|---|---|---|
+| мой | *il mio, i miei* | *la mia, le mie* |
+| твой | *il tuo, i tuoi* | *la tua, le tue* |
+| его, её, ваш | *il suo, i suoi* | *la sua, le sue* |
+| наш | *il nostro, i nostri* | *la nostra, le nostre* |
+| ваш | *il vostro, i vostri* | *la vostra, le vostre* |
+| их | *il loro, i loro* | *la loro, le loro* |
+
+Подробно — в [разделе&nbsp;22](#местоимения), [разделе&nbsp;23](#ci-и-ne) и [разделе&nbsp;24](#притяжательные-и-указательные).
+
+:::

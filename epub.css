@@ -24,3 +24,4 @@ figcaption { font-size: 0.85em; text-align: center; }
 svg.diagram { display: block; width: 100%; height: auto; }
 
 .drill { border-left: 4px solid #cbd4de; padding: 0 0.6em; margin: 0.8em 0; }
+h3[data-level]::after { content: attr(data-level); margin-left: 0.5em; padding: 0 0.35em; border: 1px solid #9cc3dd; border-radius: 0.2em; color: #287eb5; font-size: 0.7em; }
