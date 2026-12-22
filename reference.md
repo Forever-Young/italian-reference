@@ -542,19 +542,51 @@ Gerundio соответствует и русскому деепричастию
 - Отрицание *tu*: **non + инфинитив**: *Non parlare! Non scrivere!*
 - *Noi* = *voi* в обычной форме presente: *Mangiamo! Mangiate!*
 - Вежливые формы — congiuntivo: *Mi scusi. Si sieda. Venga qui.*
-- В объявлениях — инфинитив: *Non fumare. Spingere. Tirare.* («Не курить», «От себя», «На себя»)
+
+### Приказать без императива: Che entri!, A tavola!, Non fumare {#приказ-без-императива level=B1}
+
+| Модель | Когда | Пример и перевод |
+|---|---|---|
+| **che + congiuntivo** | «пусть», через кого-то | *Che entri il prossimo.* — Пусть войдёт следующий. *Che ci pensi lui!* — Пусть он этим и займётся! |
+| **a + место или дело** | позвать, часто детей | *A tavola!* — За стол! *A letto!* — Спать! *Al lavoro!* — За работу! |
+| **инфинитив** | таблички, инструкции, рецепты | *Non fumare.* — Не курить. *Spingere / Tirare.* — От себя / На себя. *Aggiungere il sale e mescolare.* — Добавить соль и перемешать. |
+| **vietato + инфинитив** | официальный запрет | *Vietato entrare.* — Вход запрещён. |
+| **presente** | распоряжение: всё уже решено | *Tu resti qui e mi aspetti.* — Ты остаёшься здесь и ждёшь меня. |
+| **e + императив** | приказ с раздражением | *E smettila!* — Да прекрати ты! *E sta' zitto!* — Да замолчи ты! |
 
 ### Придаточные с infinito и gerundio {level=B2}
+
+::: {.drill}
+**Потренироваться:** инфинитив вместо придаточного и ошибки с gerundio — [drills.f-y.name/it/infinito](https://drills.f-y.name/it/infinito).
+:::
 
 | Конструкция | Пример | Перевод |
 |---|---|---|
 | **a + infinito** (условие, время) | *A saperlo, non venivo.* | Знай я, не пришёл бы. |
 | **dopo + inf. passato** | *Dopo aver mangiato, esco.* | Пообедав, выхожу. |
 | **prima di + inf.** | *Prima di uscire, spegni la luce.* | Прежде чем выйти, выключи свет. |
+| **nel + inf.** (когда, в тот момент) | *Nel chiudere la porta, mi sono fatto male.* | Закрывая дверь, я поранился. |
+| **per + inf. passato** (причина) | *Mi hanno multato per aver parcheggiato qui.* | Меня оштрафовали за то, что я здесь припарковался. |
+| **a forza di + inf.** (многократно) | *A forza di ripetere, l'ho imparato.* | Я столько повторял, что выучил. |
+| **senza + inf.** | *Se n'è andato senza salutare.* | Он ушёл не попрощавшись. |
+| **basta + inf.** (достаточно) | *Basta chiamare un giorno prima.* | Достаточно позвонить за день. |
+| **una volta + причастие** | *Una volta firmato il contratto, non si torna indietro.* | Когда договор подписан, назад дороги нет. |
 | **gerundio (причина)** | *Essendo malato, è rimasto a casa.* | Будучи больным, он остался дома. |
 | **gerundio (условие)** | *Volendo, puoi venire.* | Если хочешь, можешь прийти. |
 | **gerundio (способ)** | *Ho imparato lavorando.* | Я научился, работая. |
 | **gerundio (время)** | *Uscendo, ho visto Maria.* | Выходя, я увидел Марию. |
+
+### Когда gerundio не подходит {#ошибки-gerundio level=B2}
+
+| Ошибка | Правильно | Почему |
+|---|---|---|
+| *una scatola contenendo libri* | *una scatola che contiene libri* / *una scatola con dei libri* — коробка с книгами | «Какая?» — *che* + глагол. Gerundio отвечает на вопрос «как?». |
+| *È sedendo sul divano.* | *È seduto sul divano.* — Он сидит на диване. | Поза — причастие: *seduto, sdraiato, appoggiato* — сидя, лёжа, опираясь. |
+| *dopo mangiando* | *dopo aver mangiato* — поев | После предлога — инфинитив. |
+| *Fumando fa male.* | *Fumare fa male.* — Курить вредно. | Подлежащее — инфинитив. |
+| *Uscendo, è cominciata la pioggia.* | *Quando sono uscito, è cominciata la pioggia.* — Когда я вышел, начался дождь. | Действия разных лиц: нужно придаточное. |
+
+*L'ho vista attraversando la strada* значит «я увидел её, когда **я** переходил улицу». Если переходила она: *L'ho vista attraversare la strada* или *mentre attraversava la strada*.
 
 ### Infinito как подлежащее и дополнение {level=B1}
 
@@ -960,6 +992,16 @@ Passato remoto уместен, когда событие **отрезано** о
 | Событие раньше другого прошлого | trapassato prossimo | *Era già uscito quando sono arrivato.* |
 | Далёкое закрытое прошлое (книга, история) | passato remoto | *Nacque nel 1265.* |
 | Результат важен сейчас | passato prossimo | *Ho perso le chiavi.* |
+
+### Возраст и часы в прошлом {#возраст-и-часы level=A2}
+
+| Что | Фон: imperfetto | Событие: passato prossimo |
+|---|---|---|
+| **Возраст** | *Avevo dieci anni.* — Мне было десять лет. | *Ho compiuto dieci anni.* — Мне исполнилось десять лет. |
+| **Время на часах** | *Erano le cinque.* — Было пять часов. | *Sono suonate le cinque.* — Пробило пять. |
+| **Срок** | *Vivevo a Pisa quando ci siamo conosciuti.* — Я жил в Пизе, когда мы познакомились. | *Ho vissuto a Pisa tre anni.* — Я прожил в Пизе три года. |
+
+Возраст и время суток — фон рассказа, поэтому не говорят *ho avuto dieci anni* и *sono state le cinque*. Один час — единственное число: *Era l'una.* — Был час дня.
 
 ## 7. Avere или essere: выбор вспомогательного глагола {#avere-essere}
 
@@ -5341,6 +5383,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *buono* | *bene* | хорошо |
 | *cattivo* | *male* | плохо |
 
+**Два наречия подряд:** *-mente* пишут у обоих: *lentamente e chiaramente* — медленно и ясно. В испанском суффикс стоит только у последнего.
+
 ### Приставки {level=B1}
 
 | Приставка | Значение | Пример |
@@ -6070,6 +6114,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **centinaia / migliaia di** | с *di* | *centinaia di persone* |
 | **una dozzina di** | с *di* | *una dozzina di uova* |
 | **un paio di** | с *di* | *un paio di scarpe* |
+
+**«Оба» и «по одному»:** *Entrambi i fratelli vivono all'estero.* — Оба брата живут за границей: артикль обязателен. В разговоре чаще *tutti e due*: *Vengono tutti e due.* — Придут оба. *Hanno ricevuto due biglietti ciascuno.* — Они получили по два билета.
 
 ### Номера и обозначения {level=A2}
 
@@ -6898,6 +6944,16 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 - *Mi dispiace tanto. Ti sono vicino.* — Мне очень жаль. Я с тобой.
 - *Condoglianze.* — Примите соболезнования.
 
+### Смириться {#смириться level=B1}
+
+- *Pazienza!* — Ну что ж, ничего не поделаешь!
+- *Che ci vuoi fare!* — Что тут поделаешь!
+- *Non c'è niente da fare.* — Ничего не поделать.
+- *È così e basta.* — Так есть, и всё тут.
+- *Così è la vita.* — Такова жизнь.
+- *Non ho scelta.* — У меня нет выбора.
+- *Mi tocca lavorare anche domenica.* — Мне и в воскресенье придётся работать.
+
 :::
 
 ::: {.colloquial-section}
@@ -7018,6 +7074,8 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 - *Cambiando discorso…* — Сменим тему…
 - *Dicevamo?* — На чём мы остановились?
 - *Tornando a quello che dicevi…* — Возвращаясь к тому, что ты говорил…
+
+**Закрыть неприятную тему:** *Lasciamo perdere.* — Оставим это. *Preferisco non parlarne.* — Предпочитаю об этом не говорить. *Questo non c'entra.* — Это к делу не относится. *Non sono affari tuoi.* — Не твоё дело (грубо).
 
 ### Проверить понимание {#понимание level=B1}
 
@@ -7920,6 +7978,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **Неужели** | *davvero?; possibile che…?* — *Possibile che non ci sia nessuno?* — Неужели никого нет? | [раздел&nbsp;48](#реакции-и-мнение) |
 | **Ничего себе!** | *mamma mia!; accidenti!* | [раздел&nbsp;48](#реакции-и-мнение) |
 | **Ну** | *beh; allora; dai* | [раздел&nbsp;48](#реакции-и-мнение) |
+| **Оба, обе** | *tutti e due; entrambi* | [раздел&nbsp;41](#числа-и-количества) |
 
 ### О–Р {#указатель-о-р}
 
@@ -7964,6 +8023,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **Хоть бы** | *magari; speriamo che* + congiuntivo | [раздел&nbsp;3](#конгиунтиво) |
 | **Хотя** | *anche se* + Indicativo; *benché, sebbene* + congiuntivo | [раздел&nbsp;9](#выбор-наклонения) |
 | **Чем…, тем…** | *più…, più…* | [раздел&nbsp;27](#сравнения-и-прилагательные) |
+| **Что поделаешь** | *che ci vuoi fare; pazienza* | [раздел&nbsp;49](#смириться) |
 | **Чтобы** | *per* + infinito; *perché, affinché* + congiuntivo | [раздел&nbsp;9](#выбор-наклонения) |
 | **Чуть не** | *per poco non; quasi* — *Per poco non cadevo.* — Я чуть не упал. | — |
 
