@@ -24,7 +24,7 @@
 |---|---|---|---|---|
 | **Presente** | Presente indicativo | *Canta.* — Он поёт. | present simple / continuous | presente |
 | **Passato prossimo** | «ближайшее прошедшее»; перфект | *Ha cantato.* — Он спел / пел. | present perfect; часто past simple | pretérito perfecto (но шире) |
-| **Passato remoto** | «отдалённое прошедшее»; pretérito | *Cantò.* — Он спел (давно, в закрытом прошлом). | past simple | pretérito indefinido |
+| **Passato remoto** | «отдалённое прошедшее» | *Cantò.* — Он спел (давно, в закрытом прошлом). | past simple | pretérito indefinido |
 | **Imperfetto** | Imperfetto indicativo | *Cantava.* — Он пел / обычно пел. | past continuous; «used to» | pretérito imperfecto |
 | **Trapassato prossimo** | Piuccheperfetto | *Aveva cantato.* — Он уже спел (раньше другого момента). | past perfect | pluscuamperfecto |
 | **Trapassato remoto** | — | *Ebbe cantato.* — Когда он спел (литературное). | — | pretérito anterior |
@@ -51,7 +51,7 @@
 - Местоимения-подлежащие (*io, tu, lui…*) обычно опускаются: форма глагола и так показывает лицо. Их ставят для контраста: *Io parlo, tu ascolti.* — Я говорю, а ты слушай.
 - Глаголы на **-ire** делятся на две группы: с *-isc-* (*finire, capire, preferire, pulire, spedire*) и без (*dormire, partire, sentire, aprire, servire*). Группа указана в словаре; надёжного правила нет. С *-isc-* в 1-м, 2-м, 3-м лице ед. числа и 3-м лице мн. числа, без — в *noi* и *voi*.
 - Глаголы на **-care / -gare** сохраняют звук: *cercare → cerchi, cerchiamo*; *pagare → paghi, paghiamo* (добавляется *h*). Глаголы на **-ciare / -giare** теряют *i* перед *i*: *mangiare → mangi, mangiamo*; *cominciare → cominci*.
-- Глаголы на **-iare** с ударным *i* сохраняют его: *inviare → invìi*, *sciare → scii*.
+- Глаголы на **-iare** с ударным *i* сохраняют его: *inviare → invii*, *sciare → scii*.
 
 **Неправильные глаголы настоящего времени** (самые частые):
 
@@ -91,7 +91,7 @@
 
 Неправильные причастия («сильные») нужно знать наизусть; они собраны в [разделе 5](#неправильные-глаголы).
 
-**Согласование.** С *essere* причастие согласуется с подлежащим в роде и числе: *Maria è andata, i ragazzi sono andati.* С *avere* причастие не меняется, но согласуется с **прямым дополнением-местоимением** *lo, la, li, le* (и *ne* в количественном значении): *Hai visto Maria? — Sì, l'ho vista.* — Ты видел Марию? — Да, я её видел. Подробнее в [разделе 22](#местоимения).
+**Согласование.** С *essere* причастие согласуется с подлежащим в роде и числе: *Maria è andata, i ragazzi sono andati.* — Мария ушла, ребята ушли. С *avere* причастие не меняется, но согласуется с **прямым дополнением-местоимением** *lo, la, li, le* (и *ne* в количественном значении): *Hai visto Maria? — Sì, l'ho vista.* — Ты видел Марию? — Да, я её видел. Подробнее в [разделе 22](#местоимения).
 
 **Значение.** Passato prossimo говорит о событии, которое завершено, и связывает его с настоящим или просто сообщает о прошедшем. Во многих регионах оно вытесняет *passato remoto* полностью:
 
@@ -100,7 +100,7 @@
 - *Quest'anno sono stato in Giappone.* — В этом году я был в Японии.
 - *Dante è nato a Firenze.* — Данте родился во Флоренции (passato prossimo допустимо и для далёкого прошлого: речь идёт о факте, а не о рассказе).
 
-Русским: итальянское *passato prossimo* соответствует и «сделал», и «делал», когда глагол единичного действия. Привычку и фон передаёт *imperfetto*.
+Русским: итальянское *passato prossimo* соответствует и «сделал», и «делал», когда речь о единичном действии. Привычку и фон передаёт *imperfetto*.
 
 ### Passato remoto {level=B2}
 
@@ -136,7 +136,7 @@
 | voi | parl**avate** | vend**evate** | dorm**ivate** |
 | loro | parl**avano** | vend**evano** | dorm**ivano** |
 
-Почти правильно образуют формы все глаголы. Исключения: *essere — ero, eri, era, eravamo, eravate, erano*; *fare — facevo*; *dire — dicevo*; *bere — bevevo*; *porre — ponevo*; *tradurre — traducevo* (основа берётся от старой формы инфинитива).
+Почти все глаголы образуют формы правильно. Исключения: *essere — ero, eri, era, eravamo, eravate, erano*; *fare — facevo*; *dire — dicevo*; *bere — bevevo*; *porre — ponevo*; *tradurre — traducevo* (основа берётся от старой формы инфинитива).
 
 - *Da bambino giocavo sempre in cortile.* — В детстве я всегда играл во дворе.
 - *Pioveva e faceva freddo.* — Шёл дождь и было холодно.
@@ -157,7 +157,7 @@
 - *Non ho comprato il libro perché l'avevo già letto.* — Я не купил книгу, потому что уже читал её.
 - *Dissi che avevo finito.* — Я сказал, что закончил (дословно: «что закончил к тому моменту»).
 
-**Trapassato remoto** (*ebbi mangiato, fui andato*) встречается только в литературном стиле после *dopo che, appena, quando* в сочетании с *passato remoto*: *Appena ebbe finito, uscì.* — Едва закончив, он вышел. В разговоре заменяйте *trapassato prossimo*.
+**Trapassato remoto** (*ebbi mangiato, fui andato*) встречается только в литературном стиле после *dopo che, appena, quando* в сочетании с *passato remoto*: *Appena ebbe finito, uscì.* — Едва закончив, он вышел. В разговоре вместо него используют *trapassato prossimo*.
 
 ### Futuro semplice {level=A2}
 
@@ -185,13 +185,13 @@
 
 ### Futuro anteriore {level=B2}
 
-*Avere / essere* в futuro semplice + participio: *avrò mangiato, sarò andato.*
+*Avere / essere* в futuro semplice + participio: *avrò mangiato, sarò andato* — (я) поем, схожу (к тому времени).
 
 - *Quando avrai finito, chiamami.* — Когда закончишь, позвони мне.
 - *Appena sarò arrivato, ti scriverò.* — Как только приеду, напишу тебе.
 - **Предположение о прошлом:** *Sarà partito ieri.* — Видимо, он уехал вчера. *Avrà dimenticato.* — Наверное, забыл.
 
-В отличие от русского, где в придаточных времени после «когда, как только» стоит будущее без особых форм, итальянский требует *futuro semplice* или *futuro anteriore* в придаточном: *Quando arriverò, ti chiamerò.* — Когда приеду, позвоню. Русский: «когда приеду» — тоже будущее; английский же использует presente (*when I arrive*). Для русскоязычного это совпадение.
+После «когда, как только» о будущем итальянский, как и русский, ставит будущее время — *futuro semplice* или *futuro anteriore*: *Quando arriverò, ti chiamerò.* — Когда приеду, позвоню. Английский в таком придаточном использует настоящее (*when I arrive*), поэтому не переносите его правило на итальянский.
 
 ## 2. Condizionale и «будущее в прошедшем» {#кондиционале}
 
@@ -216,13 +216,13 @@
 
 ### Condizionale composto {level=B1}
 
-*Avere / essere* в condizionale semplice + participio passato: *avrei mangiato, sarei andato.*
+*Avere / essere* в condizionale semplice + participio passato: *avrei mangiato, sarei andato* — я бы поел, я бы пошёл (тогда).
 
 ### Значения {level=B2}
 
 | Значение | Пример | Перевод |
 |---|---|---|
-| Вежливая просьба | *Potrebbe aprire la finestra?* | Не могли бы вы открыть окно? |
+| Вежливая просьба | *Potrebbe aprire la finestra?* — Не могли бы вы открыть окно? | Не могли бы вы открыть окно? |
 | Желание | *Vorrei un caffè.* | Я бы хотел кофе. |
 | Совет | *Dovresti dormire di più.* | Тебе стоило бы спать больше. |
 | Сомнение, слух | *Secondo i giornali, il ministro si dimetterebbe.* | По сообщениям газет, министр, якобы, уйдёт в отставку. |
@@ -268,12 +268,12 @@
 | *avrei dovuto* | мне надо было (упущено) | *Avrei dovuto studiare.* — Надо было учиться. |
 | *potrei* | я мог бы | *Potrei venire.* — Я мог бы прийти. |
 | *avrei potuto* | я мог бы (но не…) | *Avrei potuto vincere.* — Я мог бы выиграть. |
-| *vorrei* | я бы хотел | *Vorrei partire.* |
-| *avrei voluto* | я бы хотел (но не вышло) | *Avrei voluto venire.* |
+| *vorrei* | я бы хотел | *Vorrei partire.* — Я бы хотел уехать. |
+| *avrei voluto* | я бы хотел (но не вышло) | *Avrei voluto venire.* — Я бы хотел прийти. |
 
 ### Condizionale composto и essere / avere {level=B2}
 
-Вспомогательный выбирается так же, как в passato prossimo: *sarei andato, avrei mangiato, mi sarei lavato.* С *dovere / potere / volere* — по инфинитиву: *Sarei dovuto andare.*
+Вспомогательный выбирается так же, как в passato prossimo: *sarei andato, avrei mangiato, mi sarei lavato.* С *dovere / potere / volere* — по инфинитиву: *Sarei dovuto andare.* — Мне надо было пойти.
 
 ### Ловушки {level=B1}
 
@@ -305,7 +305,7 @@ Congiuntivo выражает не факт, а **мнение, сомнение,
 | che voi | parl**iate** | vend**iate** | dorm**iate** | fin**iate** |
 | che loro | parl**ino** | vend**ano** | dorm**ano** | fin**iscano** |
 
-В первых трёх лицах формы совпадают. Чтобы избежать неопределённости, в письменной речи и осторожной речи добавляют местоимение: *Penso che tu abbia ragione.*
+В первых трёх лицах формы совпадают. Чтобы избежать неопределённости, в письменной и в тщательной устной речи добавляют местоимение: *Penso che tu abbia ragione.* — Думаю, ты прав.
 
 Неправильные глаголы:
 
@@ -318,7 +318,7 @@ Congiuntivo выражает не факт, а **мнение, сомнение,
 
 ### Congiuntivo passato {level=B1}
 
-*Essere / avere* в congiuntivo presente + participio passato: *che io abbia parlato, che lui sia andato.*
+*Essere / avere* в congiuntivo presente + participio passato: *che io abbia parlato, che lui sia andato* — чтобы (что) я говорил, он ушёл.
 
 ### Congiuntivo imperfetto {level=B1}
 
@@ -335,7 +335,7 @@ Congiuntivo выражает не факт, а **мнение, сомнение,
 
 ### Congiuntivo trapassato {level=B2}
 
-*Avere / essere* в congiuntivo imperfetto + participio passato: *avessi parlato, fossi andato.*
+*Avere / essere* в congiuntivo imperfetto + participio passato: *avessi parlato, fossi andato* — если бы я (тогда) поговорил, пошёл.
 
 ### Основная схема употребления {level=B1}
 
@@ -373,24 +373,24 @@ Congiuntivo выражает не факт, а **мнение, сомнение,
 
 | Группа | Слова | Пример |
 |---|---|---|
-| **Мнение** (без уверенности) | *pensare, credere, ritenere, supporre, immaginare, parere, sembrare, avere l'impressione* | *Immagino che sia stanco.* — Представляю, что он устал. |
+| **Мнение** (без уверенности) | *pensare, credere, ritenere, supporre, immaginare, parere, sembrare, avere l'impressione* | *Immagino che sia stanco.* — Полагаю, он устал. |
 | **Желание, воля** | *volere, desiderare, preferire, esigere, pretendere, ordinare, permettere, proibire, sperare, augurarsi* | *Preferisco che tu resti.* — Я бы предпочёл, чтобы ты остался. |
 | **Чувства** | *essere contento / felice / triste, dispiacere, temere, avere paura, vergognarsi, stupirsi, meravigliarsi, rallegrarsi* | *Sono felice che tu sia qui.* — Я рад, что ты здесь. |
 | **Сомнение** | *dubitare, non essere sicuro, non sapere se, chissà se* | *Dubito che venga.* — Сомневаюсь, что он придёт. |
-| **Необходимость, оценка** | *bisogna, occorre, è necessario, è importante, è meglio, è giusto, è strano, è normale, basta, conviene, vale la pena* | *È giusto che paghi.* — Справедливо, что он платит. |
-| **Возможность** | *è possibile, è probabile, può darsi, forse* (по желанию) | *Può darsi che sia vero.* — Возможно, это правда. |
+| **Необходимость, оценка** | *bisogna, occorre, è necessario, è importante, è meglio, è giusto, è strano, è normale, basta, conviene, vale la pena* | *È giusto che paghi.* — Справедливо, чтобы он платил. |
+| **Возможность** | *è possibile, è probabile, può darsi* (но после *forse* — indicativo) | *Può darsi che sia vero.* — Возможно, это правда. |
 | **Отрицание уверенности** | *non credo, non penso, non mi sembra, non è vero che, non è detto che* | *Non è vero che sia difficile.* — Неправда, что это трудно. |
 
 ### Сравните: «знать» и «думать» {level=B1}
 
 | Indicativo (факт) | Congiuntivo (мнение) |
 |---|---|
-| *So che è a casa.* | *Penso che sia a casa.* |
-| *Vedo che hai ragione.* | *Credo che tu abbia ragione.* |
-| *Dico che parte.* | *Voglio che parta.* |
-| *È certo che viene.* | *Non è certo che venga.* |
-| *È evidente che sbaglia.* | *Non è evidente che sbagli.* |
-| *Sono sicuro che arriva.* | *Non sono sicuro che arrivi.* |
+| *So che è a casa.* — Я знаю, что он дома. | *Penso che sia a casa.* — Думаю, он дома. |
+| *Vedo che hai ragione.* — Вижу, что ты прав. | *Credo che tu abbia ragione.* — Думаю, ты прав. |
+| *Dico che parte.* — Я говорю, что он уезжает. | *Voglio che parta.* — Я хочу, чтобы он уехал. |
+| *È certo che viene.* — Точно, что он придёт. | *Non è certo che venga.* — Не факт, что он придёт. |
+| *È evidente che sbaglia.* — Очевидно, что он ошибается. | *Non è evidente che sbagli.* — Не очевидно, что он ошибается. |
+| *Sono sicuro che arriva.* — Я уверен, что он приедет. | *Non sono sicuro che arrivi.* — Я не уверен, что он приедет. |
 
 **Практическое правило:** если вы *знаете* (видел, слышал сам, это факт) — indicativo; если *считаете, предполагаете, хотите, боитесь, не уверены* — congiuntivo.
 
@@ -405,24 +405,24 @@ Congiuntivo нужно после слов с оттенком «любой, к�
 | **dovunque** | где бы ни | *Dovunque tu vada, ti seguo.* — Куда бы ты ни пошёл, пойду за тобой. |
 | **comunque** | как бы ни | *Comunque vada, ti chiamo.* — Как бы ни вышло, позвоню. |
 | **per quanto** | как бы ни, хоть и | *Per quanto sia difficile, ce la faremo.* — Как бы ни было трудно, справимся. |
-| **per quanto riguarda** | что касается (indicativo) | *Per quanto mi riguarda, va bene.* |
+| **per quanto riguarda** | что касается (indicativo) | *Per quanto mi riguarda, va bene.* — Что касается меня, всё в порядке. |
 
 ### Congiuntivo после превосходной степени и слов «единственный, первый, последний» {level=B2}
 
-*È il film più bello che io abbia mai visto.* — Это лучший фильм из тех, что я видел. *Sei l'unica persona che mi capisca.* — Ты единственный человек, который меня понимает. *È la prima volta che io veda una cosa simile.* В живой речи после превосходной степени всё чаще слышен indicativo (*che ho visto*).
+*È il film più bello che io abbia mai visto.* — Это лучший фильм из тех, что я видел. *Sei l'unica persona che mi capisca.* — Ты единственный человек, который меня понимает. *È la prima volta che io veda una cosa simile.* — Я впервые вижу такое. В живой речи после превосходной степени всё чаще слышен indicativo (*che ho visto*).
 
 ### Ловушки: слова, после которых congiuntivo НЕ нужен {level=B1}
 
 | Слово | Наклонение | Пример |
 |---|---|---|
 | **anche se** | indicativo | *Anche se piove, esco.* — Даже если идёт дождь, выйду. |
-| **dopo che** | indicativo | *Dopo che hai finito, chiamami.* |
-| **mentre** | indicativo | *Mentre mangio, leggo.* |
-| **finché** | indicativo (факт) / congiuntivo (цель) | *Aspetto finché arriva.* / *Aspetto finché non arrivi.* |
-| **perché** (причина) | indicativo | *Non vengo perché sono stanco.* |
-| **quando, appena, ogni volta che** | indicativo | *Quando vieni, portami il libro.* |
-| **siccome, poiché, dato che** | indicativo | *Siccome piove, resto a casa.* |
-| **sapere, vedere, dire, sentire, ricordare che** | indicativo | *Ricordo che era tardi.* |
+| **dopo che** | indicativo | *Dopo che hai finito, chiamami.* — Когда закончишь, позвони мне. |
+| **mentre** | indicativo | *Mentre mangio, leggo.* — Я ем и читаю. |
+| **finché** | indicativo (факт) / congiuntivo (ожидаемое событие) | *Resto finché c'è il sole.* — Я останусь, пока светит солнце. / *Aspetto finché non arrivi.* — Жду, пока он не придёт. |
+| **perché** (причина) | indicativo | *Non vengo perché sono stanco.* — Я не приду, потому что устал. |
+| **quando, appena, ogni volta che** | indicativo | *Quando vieni, portami il libro.* — Когда придёшь, принеси мне книгу. |
+| **siccome, poiché, dato che** | indicativo | *Siccome piove, resto a casa.* — Раз идёт дождь, я остаюсь дома. |
+| **sapere, vedere, dire, sentire, ricordare che** | indicativo | *Ricordo che era tardi.* — Помню, что было поздно. |
 
 ### Типичные ошибки русскоязычных {level=B1}
 
@@ -430,9 +430,9 @@ Congiuntivo нужно после слов с оттенком «любой, к�
 2. **Congiuntivo при совпадающем подлежащем:** *Spero che io vinca* → *Spero di vincere.*
 3. **Лишний congiuntivo после «знаю»:** *So che sia vero* → *So che è vero.*
 4. **Забыть согласование:** *Pensavo che è a casa* → *Pensavo che fosse a casa.*
-5. **Путать формы 1–3 лица:** *che io parli, che tu parli, che lui parli* совпадают, и итальянцы добавляют местоимение для ясности: *Penso che lui sia partito.*
+5. **Путать формы 1–3 лица:** *che io parli, che tu parli, che lui parli* совпадают, и итальянцы добавляют местоимение для ясности: *Penso che lui sia partito.* — Думаю, он уехал.
 6. **Забыть об *-isc-*:** *che io finisca*, не *che io fini*.
-7. **Использовать congiuntivo в просьбах вместо imperativo:** вежливое «Вы» — congiuntivo, «ты» — imperativo: *Parla! / Parli!*
+7. **Использовать congiuntivo в просьбах вместо imperativo:** вежливое «Вы» — congiuntivo, «ты» — imperativo: *Parla! / Parli!* — Говори! / Говорите!
 
 ### Как проверить себя за три шага {level=B1}
 
@@ -468,22 +468,22 @@ Congiuntivo нужно после слов с оттенком «любой, к�
 | Loro (книжн.) | parl**ino** | vend**ano** | dorm**ano** | fin**iscano** |
 
 - Для **Lei** и **Loro** используются формы congiuntivo presente.
-- **Отрицательный императив tu** — **non + infinito**: *Non parlare!* Для остальных лиц — обычная форма с *non*: *Non parli!* (Lei), *Non parliamo*, *Non parlate*.
+- **Отрицательный императив tu** — **non + infinito**: *Non parlare!* — Не говори! Для остальных лиц — обычная форма с *non*: *Non parli!* (Lei) — Не говорите! *Non parliamo* — не будем говорить, *Non parlate* — не говорите.
 - Неправильные формы tu: *essere — sii; avere — abbi; andare — va' (vai); dare — da' (dai); dire — di'; fare — fa' (fai); stare — sta' (stai); sapere — sappi; venire — vieni; uscire — esci*.
 
 ### Императив с местоимениями {level=A2}
 
-Местоимения присоединяются **к концу** утвердительного императива: *Dimmi!* (di' + mi, согласный удваивается), *Dammelo!*, *Fallo!*, *Vattene!*, *Parlategli!* Исключение — форма **Lei**: местоимение стоит **перед** глаголом: *Mi dica!* — Скажите мне. *Lo faccia!* — Сделайте это.
+Местоимения присоединяются **к концу** утвердительного императива: *Dimmi!* (di' + mi, согласный удваивается) — Скажи мне! *Dammelo!* — Дай мне это! *Fallo!* — Сделай это! *Vattene!* — Уходи! *Parlategli!* — Поговорите с ним! Исключение — форма **Lei**: местоимение стоит **перед** глаголом: *Mi dica!* — Скажите мне. *Lo faccia!* — Сделайте это.
 
-В отрицательной форме местоимение можно ставить как до, так и после: *Non lo fare! / Non farlo!*
+В отрицательной форме местоимение можно ставить как до, так и после: *Non lo fare! / Non farlo!* — Не делай этого!
 
 С односложными *da', di', fa', sta', va'* начальный согласный местоимения удваивается (кроме *gli*): *dammi, dimmi, fammi, stammi, vattene*, но *digli*.
 
 ### Infinito {level=A2}
 
-Инфинитив — словарная форма. Имеет прошедшую форму: *avere / essere + participio* (*aver mangiato, essere andato*). Может быть существительным с артиклем: *il mangiare, il bere*. Стоит после предлога: *prima di partire, dopo aver mangiato, senza parlare, per capire, invece di dormire*.
+Инфинитив — словарная форма. Имеет прошедшую форму: *avere / essere + participio* (*aver mangiato, essere andato*). Может быть существительным с артиклем: *il mangiare, il bere* — еда, питьё. Стоит после предлога: *prima di partire, dopo aver mangiato, senza parlare, per capire, invece di dormire* — перед отъездом, поев, не разговаривая, чтобы понять, вместо того чтобы спать.
 
-**Dopo + avere/essere + participio:** *Dopo aver mangiato, sono uscito.* — Пообедав, я вышел. Русский деепричастие часто совпадает с этой формой.
+**Dopo + avere/essere + participio:** *Dopo aver mangiato, sono uscito.* — Пообедав, я вышел. Русское деепричастие часто совпадает с этой формой.
 
 ### Gerundio {level=A2}
 
@@ -515,7 +515,7 @@ Gerundio соответствует и русскому деепричастию
 Образование — [раздел 1](#индикатив), неправильные — [раздел 5](#неправильные-глаголы). Роли:
 
 - в сложных временах: *ho mangiato, sono andato*;
-- как прилагательное, согласуется в роде и числе: *una porta chiusa, i libri letti*;
+- как прилагательное, согласуется в роде и числе: *una porta chiusa, i libri letti* — закрытая дверь, прочитанные книги;
 - в абсолютном обороте, заменяющем придаточное с *dopo che*: *Finita la cena, siamo usciti.* — Когда ужин закончился, мы вышли. *Arrivati a casa, abbiamo mangiato.* — Придя домой, мы поели.
 
 Причастие в абсолютном обороте согласуется с существительным или местоимением: *Fatto il lavoro, andò via.* — Закончив работу, он ушёл; *Fatte le valigie, partimmo.* — Собрав чемоданы, мы поехали.
@@ -538,10 +538,10 @@ Gerundio соответствует и русскому деепричастию
 
 ### Императив: ошибки и нюансы {level=B1}
 
-- Утвердительный *tu* для *-are* оканчивается на **-a**, для *-ere / -ire* на **-i**: *parla, scrivi, dormi.* Для *-isc-*: *finisci, capisci.*
-- Отрицание *tu*: **non + инфинитив**: *Non parlare! Non scrivere!*
-- *Noi* = *voi* в обычной форме presente: *Mangiamo! Mangiate!*
-- Вежливые формы — congiuntivo: *Mi scusi. Si sieda. Venga qui.*
+- Утвердительный *tu* для *-are* оканчивается на **-a**, для *-ere / -ire* на **-i**: *parla, scrivi, dormi.* — говори, пиши, спи. Для *-isc-*: *finisci, capisci.* — заканчивай, пойми.
+- Отрицание *tu*: **non + инфинитив**: *Non parlare! Non scrivere!* — Не говори! Не пиши!
+- Формы *noi* и *voi* совпадают с presente: *Mangiamo! Mangiate!* — Давайте есть! Ешьте!
+- Вежливые формы — congiuntivo: *Mi scusi. Si sieda. Venga qui.* — Извините. Садитесь. Идите сюда.
 
 ### Приказать без императива: Che entri!, A tavola!, Non fumare {#приказ-без-императива level=B1}
 
@@ -600,12 +600,12 @@ Gerundio соответствует и русскому деепричастию
 
 | Конструкция | Пример | Особенность |
 |---|---|---|
-| *sto + gerundio* | *Sto mangiando.* | процесс сейчас |
-| *stavo + gerundio* | *Stavo mangiando quando…* | процесс в прошлом, прерванный |
-| *starò + gerundio* | *Domani starò lavorando.* | процесс в будущем |
-| *stare per + inf.* | *Sto per partire.* | вот-вот |
-| *andare + gerundio* | *Va peggiorando.* | постепенное изменение |
-| *venire + gerundio* | *Veniva dicendo.* | постепенно (книжн.) |
+| *sto + gerundio* | *Sto mangiando.* — Я ем. | процесс сейчас |
+| *stavo + gerundio* | *Stavo mangiando quando…* — Я ел, когда… | процесс в прошлом, прерванный |
+| *starò + gerundio* | *Domani starò lavorando.* — Завтра я буду работать. | процесс в будущем |
+| *stare per + inf.* | *Sto per partire.* — Я вот-вот уеду. | вот-вот |
+| *andare + gerundio* | *Va peggiorando.* — Становится всё хуже. | постепенное изменение |
+| *venire + gerundio* | *Veniva dicendo.* — Он всё говорил и говорил. | постепенно (книжн.) |
 
 **С глаголами состояния** (*sapere, avere, essere*) *stare + gerundio* не употребляют: *Sto sapendo* — неверно.
 
@@ -613,9 +613,9 @@ Gerundio соответствует и русскому деепричастию
 
 | Форма | Существительное / прилагательное | Пример |
 |---|---|---|
-| *-ante* (-are) | *cantante, studente, abitante* | *gli abitanti* — жители |
-| *-ente* (-ere, -ire) | *credente, dirigente* | *un uomo sorridente* |
-| устойчивые | *lo studente, l'insegnante, il presidente* | |
+| *-ante* (-are) | *cantante, abitante, insegnante* — певец, житель, преподаватель | *gli abitanti* — жители |
+| *-ente* (-ere, -ire) | *credente, dirigente* — верующий, руководитель | *un uomo sorridente* — улыбающийся человек |
+| устойчивые | *lo studente, il presidente* — студент, председатель | *lo studente di medicina* — студент-медик |
 
 Как глагол встречается в юридических и научных текстах: *la persona richiedente* — подающее заявку лицо.
 
@@ -676,7 +676,7 @@ Gerundio соответствует и русскому деепричастию
 |---|---|
 | *-g-* в 1 л. ед. и 3 л. мн. | *tenere — tengo, tengono; venire — vengo, vengono; porre — pongo; rimanere — rimango; scegliere — scelgo; salire — salgo; valere — valgo* |
 | *-sc-* | *conoscere — conosco, conoscono* (звук *sk* перед *o*, *a*) |
-| Дифтонг *uo* → *o* при смещении ударения | *muovere — muovo, ma moviamo; suonare — suono, но suoniamo; potere — puoi, но possiamo* |
+| Дифтонг *uo* → *o* при смещении ударения | *morire — muoio, но moriamo; potere — puoi, но possiamo; muovere — muovo, но moviamo* (чаще *muoviamo*) |
 | Дифтонг *ie* → *e* | *tenere — tiene, но teniamo; venire — viene, но veniamo* |
 | Чередование *c/g + i* | *cercare — cerchi; dimenticare — dimentichi; mangiare — mangi* |
 | Особая основа | *andare — vado, vai, va, andiamo*; *uscire — esco, esci, esce, usciamo* |
@@ -687,19 +687,19 @@ Gerundio соответствует и русскому деепричастию
 |---|---|---|
 | **chiese / chiesi** | *chiese* — 3 л. ед. passato remoto; *chiesi* — 1 л. | *Lei chiese aiuto.* — Она попросила помощи. *Io chiesi aiuto.* — Я попросил помощи. |
 | **rimase / rimasi** | то же | *Rimasi a casa.* — Я остался дома. |
-| **sono / sono** | 1 л. ед. и 3 л. мн. *essere* | *Sono stanco. Sono stanchi.* |
-| **ho / o** | *ho* (avere), *o* («или») | *Ho una sorella o un fratello?* |
-| **ha / a** | *ha* (avere), *a* (предлог) | *Ha dato il libro a Maria.* |
-| **hai / ai** | *hai* (avere), *ai* (a + i) | *Hai parlato ai ragazzi.* |
-| **anno / hanno** | *anno* — год; *hanno* — они имеют | *Hanno un anno.* |
-| **e / è** | *e* — «и»; *è* — «есть, является» | *È a casa e studia.* |
-| **da / dà** | *da* — предлог; *dà* — «даёт» | *Dà il libro da leggere.* |
-| **si / sì** | *si* — возвратная частица; *sì* — «да» | *Sì, si lava.* |
-| **la / là** | *la* — артикль, местоимение; *là* — «там» | *La vedo là.* |
-| **li / lì** | *li* — местоимение; *lì* — «там» | *Li vedo lì.* |
-| **ne / né** | *ne* — местоимение; *né* — «ни» | *Né lui né lei ne parlano.* |
-| **se / sé** | *se* — «если»; *sé* — «себя» | *Se parla di sé.* |
-| **tè / te** | *tè* — «чай»; *te* — «тебя» | *Prendo il tè con te.* |
+| **sono / sono** | 1 л. ед. и 3 л. мн. *essere* | *Sono stanco. Sono stanchi.* — Я устал. Они устали. |
+| **ho / o** | *ho* (avere), *o* («или») | *Ho tempo oggi o domani.* — У меня есть время сегодня или завтра. |
+| **ha / a** | *ha* (avere), *a* (предлог) | *Ha dato il libro a Maria.* — Он дал книгу Марии. |
+| **hai / ai** | *hai* (avere), *ai* (a + i) | *Hai parlato ai ragazzi.* — Ты поговорил с ребятами. |
+| **anno / hanno** | *anno* — год; *hanno* — они имеют | *Hanno un anno.* — Им по году. |
+| **e / è** | *e* — «и»; *è* — «есть, является» | *È a casa e studia.* — Он дома и занимается. |
+| **da / dà** | *da* — предлог; *dà* — «даёт» | *Dà il libro da leggere.* — Он даёт книгу почитать. |
+| **si / sì** | *si* — возвратная частица; *sì* — «да» | *Sì, si lava.* — Да, он моется. |
+| **la / là** | *la* — артикль, местоимение; *là* — «там» | *La vedo là.* — Я вижу её там. |
+| **li / lì** | *li* — местоимение; *lì* — «там» | *Li vedo lì.* — Я вижу их там. |
+| **ne / né** | *ne* — местоимение; *né* — «ни» | *Né lui né lei ne parlano.* — Ни он, ни она об этом не говорят. |
+| **se / sé** | *se* — «если»; *sé* — «себя» | *Se parla di sé.* — Если он говорит о себе. |
+| **tè / te** | *tè* — «чай»; *te* — «тебя» | *Prendo il tè con te.* — Я пью чай с тобой. |
 | **ancora / àncora** | ударение | *ancora* — «ещё»; *àncora* — «якорь» |
 | **principi / prìncipi** | ударение | *principi* — «принципы»; *prìncipi* — «принцы» |
 
@@ -735,7 +735,7 @@ Gerundio соответствует и русскому деепричастию
 |---|---|---|---|
 | accendere | acceso | prendere | preso |
 | apparire | apparso | produrre | prodotto |
-| conoscere | conosciuto | rimanere | rimasto |
+| risolvere | risolto | rimanere | rimasto |
 | correre | corso | rompere | rotto |
 | cuocere | cotto | scendere | sceso |
 | decidere | deciso | scoprire | scoperto |
@@ -745,19 +745,20 @@ Gerundio соответствует и русскому деепричастию
 | mettere | messo | vincere | vinto |
 | muovere | mosso | vivere | vissuto |
 | nascondere | nascosto | porre | posto |
-| offendere | offeso | tenere | tenuto |
+| offendere | offeso | raccogliere | raccolto |
 | piangere | pianto | togliere | tolto |
-| rimanere | rimasto | trarre | tratto |
+| ridere | riso | trarre | tratto |
 
 ### Правила-ориентиры для угадывания {level=B2}
 
 | Окончание инфинитива | Типичное причастие | Примеры |
 |---|---|---|
 | *-dere* | *-so, -sso* | *chiudere → chiuso, decidere → deciso, prendere → preso, scendere → sceso, perdere → perso* |
-| *-gere* | *-tto* | *leggere → letto, scrivere → scritto, distruggere → distrutto, piangere → pianto* |
+| *-ggere* | *-tto* | *leggere → letto, distruggere → distrutto, correggere → corretto* |
+| *-ngere* | *-nto* | *piangere → pianto, spingere → spinto, dipingere → dipinto* |
 | *-ndere* | *-so* | *accendere → acceso, spendere → speso* |
-| *-rre* | *-tto* | *porre → posto, trarre → tratto, tradurre → tradotto* |
-| *-cere* | *-tto* | *cuocere → cotto, vincere → vinto* |
+| *-rre* | *-tto, -sto* | *porre → posto, trarre → tratto, tradurre → tradotto* |
+| *-cere* | *-tto, -nto* | *cuocere → cotto, vincere → vinto* |
 
 ### Глаголы-близнецы по форме {level=B2}
 
@@ -769,14 +770,14 @@ Gerundio соответствует и русскому деепричастию
 | *prendere / sorprendere / riprendere* | брать / удивлять / возобновлять |
 | *tenere / ottenere / mantenere* | держать / получать / поддерживать |
 
-Приставочные глаголы спрягаются как основные: *prendere → riprendere (ripreso), mettere → permettere (permesso), dire → predire (predetto).*
+Приставочные глаголы спрягаются как основные: *prendere → riprendere (ripreso)* — брать → взять снова, *mettere → permettere (permesso)* — класть → позволять, *dire → predire (predetto)* — говорить → предсказывать.
 
 ### Ударение и орфография в формах {level=B2}
 
 - *Noi parliamo, noi parlavamo* — ударение на предпоследнем слоге у большинства форм.
 - Формы 3 л. мн. презенса: ударение на третьем от конца: *parlano, vendono, dormono* — **pàrlano**.
 - Формы 3 л. мн. passato remoto: *parlarono* — ударение на *a*.
-- В *congiuntivo imperfetto* и *condizionale*: *parlassero, parlerebbero*.
+- В *congiuntivo imperfetto* и *condizionale*: ударение тоже на третьем слоге от конца: *parlassero, parlerebbero* — **parlàssero, parlerèbbero**.
 
 ## 6. Как выбирать времена прошедшего {#выбор-времён}
 
@@ -805,9 +806,9 @@ Passato remoto уместен, когда событие **отрезано** о
 - *Nel 1492 Colombo scoprì l'America.* — В 1492 Колумб открыл Америку.
 - *C'era una volta un re che ebbe tre figli.* — Жил-был король, у которого было три сына.
 
-Говорящий может выбрать форму ради эффекта: *Mussolini fu arrestato* — нейтрально, *Mussolini venne arrestato* — рассказ.
+Говорящий может выбрать форму ради эффекта: *Rossi ha segnato al novantesimo* — Росси забил на девяностой минуте (новость); *Rossi segnò al novantesimo* — то же, но звучит как хроника или воспоминание.
 
-Отличие от испанского: в Испании *pretérito perfecto* (*he comido*) относится к неоконченному периоду, а *indefinido* (*comí*) — к оконченному. В итальянском passato prossimo шире: оно легко используется для вчерашних и прошлогодних событий (*Ieri ho mangiato la pizza*). Поэтому испанцу нельзя механически переносить правило.
+Отличие от испанского: в Испании *pretérito perfecto* (*he comido*) относится к неоконченному периоду, а *indefinido* (*comí*) — к оконченному. В итальянском passato prossimo шире: оно легко используется для вчерашних и прошлогодних событий (*Ieri ho mangiato la pizza*). Поэтому нельзя механически переносить испанское правило.
 
 :::
 
@@ -868,9 +869,9 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ### Presente или futuro? {level=A2}
 
-Для запланированного будущего итальянец чаще использует presente: *Domani vado a Roma.* Futuro — для прогнозов, обещаний, предположений (*Domani pioverà. Sarà vero.*), а также в придаточных времени, если говорится о будущем действии: *Quando arriverò, ti telefonerò.*
+Для запланированного будущего итальянец чаще использует presente: *Domani vado a Roma.* — Завтра я еду в Рим. Futuro — для прогнозов, обещаний, предположений (*Domani pioverà. Sarà vero.* — Завтра будет дождь. Наверное, это правда.), а также в придаточных времени, если говорится о будущем действии: *Quando arriverò, ti telefonerò.* — Когда приеду, позвоню тебе.
 
-Русскому нужно запомнить: итальянское *presente* + *tra* («через») прекрасно работает как будущее: *Parto tra un'ora.*
+Русскому нужно запомнить: итальянское *presente* + *tra* («через») прекрасно работает как будущее: *Parto tra un'ora.* — Уезжаю через час.
 
 :::
 
@@ -880,9 +881,9 @@ Passato remoto уместен, когда событие **отрезано** о
 
 В живой речи imperfetto заменяет:
 
-- **condizionale** при просьбе: *Volevo un caffè* вместо *Vorrei*;
-- **будущее в прошедшем:** *Ha detto che veniva domani* вместо *sarebbe venuto*;
-- **congiuntivo trapassato и condizionale composto в условных предложениях:** *Se lo sapevo, non venivo* вместо *Se lo avessi saputo, non sarei venuto*. Это разговорный регистр; в письме и на экзамене применяйте стандартную форму.
+- **condizionale** при просьбе: *Volevo un caffè* вместо *Vorrei un caffè* (мне бы кофе);
+- **будущее в прошедшем:** *Ha detto che veniva domani* вместо *sarebbe venuto* (он сказал, что придёт завтра);
+- **congiuntivo trapassato и condizionale composto в условных предложениях:** *Se lo sapevo, non venivo* вместо *Se lo avessi saputo, non sarei venuto* (если бы я знал, не пришёл бы). Это разговорный регистр; в письме и на экзамене применяйте стандартную форму.
 
 См. разделы [10](#согласование-времён) и [11](#условные-предложения).
 
@@ -931,7 +932,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | *Ho avuto paura.* — Я испугался (вспышка). | *Avevo paura.* — Мне было страшно (состояние). |
 | *Ho letto il libro.* — Я прочитал книгу (целиком). | *Leggevo il libro.* — Я читал книгу (процесс). |
 | *Ho visto un film.* — Посмотрел фильм. | *Vedevo un film quando…* — Смотрел фильм, когда… |
-| *Fu un anno bellissimo* (рассказ) | *Era un anno bellissimo* (описание) |
+| *È stato un anno bellissimo.* — Это был прекрасный год (итог). | *Era un anno bellissimo.* — Шёл прекрасный год (фон). |
 
 **Ловушка с «был»:** русское «был» — это и *ero / era* (состояние), и *sono stato* (результат, факт). *Sono stato a Roma* — «я был в Риме (и вернулся)»; *Ero a Roma* — «я находился в Риме (когда…)».
 
@@ -946,16 +947,16 @@ Passato remoto уместен, когда событие **отрезано** о
 | *finalmente, subito, poi, dopo* | *da bambino, allora, a quel tempo* |
 | *ho già, ho appena, non ho ancora* | *stava per, era solito* |
 
-Подсказки не заменяют анализа: *Ogni giorno ho studiato per un mese* — passato prossimo, если месяц закрыт и важен как факт.
+Подсказки не заменяют анализа: *Per un mese ho studiato ogni giorno* (месяц я занимался каждый день) — passato prossimo, если месяц закрыт и важен как факт.
 
 ### Imperfetto для «будущего» и «вежливости» {level=B1}
 
 | Использование | Пример | Перевод |
 |---|---|---|
 | Вежливость | *Volevo chiederti una cosa.* | Я хотел бы спросить тебя кое о чём. |
-| Предположение в сторону | *Che cosa desiderava?* | Что вы желаете? (продавец) |
+| Вежливый вопрос продавца | *Che cosa desiderava?* | Что вы желаете? |
 | Эффект «плана» | *Domani avevo una riunione.* | У меня завтра было совещание (но, возможно, отменили). |
-| Ироническое «если б» | *Io intanto andavo.* | А я пока пошёл бы. |
+| Мягкое намерение | *Io intanto andavo.* | А я тогда, пожалуй, пойду. |
 
 ### Passato prossimo или passato remoto: региональная и стилевая картина {level=C1}
 
@@ -973,25 +974,25 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ### Типичные ошибки русскоязычных {level=B1}
 
-1. **Использовать только passato prossimo в описаниях:** *Era una bella giornata* (не *È stata*). Для фона нужен imperfetto.
-2. **Imperfetto для события:** *Ieri andavo al cinema* — звучит как «ходил», а не «сходил». Нужно *Ieri sono andato al cinema.*
-3. **Не использовать trapassato:** *Mi ha detto che ha finito* → *aveva finito.*
+1. **Использовать только passato prossimo в описаниях:** *Era una bella giornata e il sole splendeva.* — Был прекрасный день, светило солнце (не *è stata*). Для фона нужен imperfetto.
+2. **Imperfetto для события:** *Ieri andavo al cinema* — «вчера я шёл в кино (когда…)». Для «вчера я ходил в кино» нужно *Ieri sono andato al cinema.*
+3. **Не использовать trapassato:** *Mi ha detto che ha finito* → *Mi ha detto che aveva finito.* — Он сказал мне, что закончил.
 4. **Путать *sapevo* и *ho saputo*:** *Ho saputo* = «узнал».
-5. **Пропускать *già / ancora* с passato prossimo:** *Ho già mangiato; non ho ancora mangiato.* — это не ошибка, но естественнее, чем presente.
-6. **Ошибка в «был»:** *Sono stato a Roma*, а не *Sono stato in Roma*.
+5. **Ставить *già / ancora* не на место:** обычно они стоят между вспомогательным глаголом и причастием. *Ho già mangiato. Non ho ancora mangiato.* — Я уже поел. Я ещё не ел.
+6. **Ошибка в «был»:** *Sono stato a Roma* (я был в Риме), а не *Ero a Roma*, если вы туда съездили и вернулись.
 
 ### Таблица-сводка {level=B1}
 
 | Ситуация | Время | Пример |
 |---|---|---|
-| Разовое законченное событие | passato prossimo | *Ho comprato una macchina.* |
-| Привычка в прошлом | imperfetto | *Andavo al mare ogni estate.* |
-| Фон, описание | imperfetto | *Era buio e pioveva.* |
-| Одновременные процессы | imperfetto + imperfetto | *Lei cucinava mentre lui leggeva.* |
-| Процесс + прерывание | imperfetto + passato prossimo | *Leggevo quando è entrato.* |
-| Событие раньше другого прошлого | trapassato prossimo | *Era già uscito quando sono arrivato.* |
-| Далёкое закрытое прошлое (книга, история) | passato remoto | *Nacque nel 1265.* |
-| Результат важен сейчас | passato prossimo | *Ho perso le chiavi.* |
+| Разовое законченное событие | passato prossimo | *Ho comprato una macchina.* — Я купил машину. |
+| Привычка в прошлом | imperfetto | *Andavo al mare ogni estate.* — Я ездил на море каждое лето. |
+| Фон, описание | imperfetto | *Era buio e pioveva.* — Было темно, и шёл дождь. |
+| Одновременные процессы | imperfetto + imperfetto | *Lei cucinava mentre lui leggeva.* — Она готовила, а он читал. |
+| Процесс + прерывание | imperfetto + passato prossimo | *Leggevo quando è entrato.* — Я читал, когда он вошёл. |
+| Событие раньше другого прошлого | trapassato prossimo | *Era già uscito quando sono arrivato.* — Он уже ушёл, когда я пришёл. |
+| Далёкое закрытое прошлое (книга, история) | passato remoto | *Nacque nel 1265.* — Он родился в 1265 году. |
+| Результат важен сейчас | passato prossimo | *Ho perso le chiavi.* — Я потерял ключи. |
 
 ### Возраст и часы в прошлом {#возраст-и-часы level=A2}
 
@@ -1015,8 +1016,8 @@ Passato remoto уместен, когда событие **отрезано** о
 
 | Вспомогательный | Когда | Примеры |
 |---|---|---|
-| **avere** | все **переходные** глаголы (есть прямое дополнение); большинство непереходных | *ho mangiato una mela; ho dormito; ho riso; ho lavorato* |
-| **essere** | **возвратные** глаголы; **глаголы движения и изменения состояния**; безличные; пассив | *mi sono lavato; sono andato; è nato; è morto; si è detto* |
+| **avere** | все **переходные** глаголы (есть прямое дополнение); большинство непереходных | *ho mangiato una mela; ho dormito; ho riso; ho lavorato* — я съел яблоко; спал; смеялся; работал |
+| **essere** | **возвратные** глаголы; **глаголы движения и изменения состояния**; безличные; пассив | *mi sono lavato; sono andato; è nato; è morto; si è detto* — я помылся; пошёл; он родился; умер; было сказано |
 
 ### Глаголы, которые берут essere {level=A2}
 
@@ -1036,7 +1037,7 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ### Возвратные глаголы: всегда essere {level=A2}
 
-*Mi sono svegliato alle sette. Ci siamo incontrati ieri. Si è lavata le mani.* Даже когда в русском нет «себя»: *Mi sono mangiato la torta* — «я съел торт» (см. [раздел 14](#возвратные)).
+*Mi sono svegliato alle sette. Ci siamo incontrati ieri. Si è lavata le mani.* — Я проснулся в семь. Мы встретились вчера. Она помыла руки. Даже когда в русском нет «себя»: *Mi sono mangiato la torta* — «я съел торт» (см. [раздел 14](#возвратные)).
 
 ### Глаголы с двумя вспомогательными {level=B1}
 
@@ -1049,11 +1050,11 @@ Passato remoto уместен, когда событие **отрезано** о
 | **cominciare** | *Il film è cominciato.* — Фильм начался. | *Ho cominciato un film.* — Я начал фильм. |
 | **salire / scendere** | *Sono salito sul treno.* — Я сел в поезд. | *Ho salito le scale.* — Я поднялся по лестнице. |
 | **cambiare** | *Sei cambiato!* — Ты изменился! | *Ho cambiato casa.* — Я сменил жильё. |
-| **aumentare / diminuire** | *I prezzi sono aumentati.* | *Il governo ha aumentato le tasse.* |
+| **aumentare / diminuire** | *I prezzi sono aumentati.* — Цены выросли. | *Il governo ha aumentato le tasse.* — Правительство повысило налоги. |
 
 ### Погодные глаголы {level=B1}
 
-*Piovere, nevicare, grandinare* допускают оба: *È piovuto / Ha piovuto.* В современном языке чаще *ha piovuto*, но *è piovuto* всё ещё нормально. Для *essere* + *fare*: *Ha fatto freddo.*
+*Piovere, nevicare, grandinare* допускают оба: *È piovuto / Ha piovuto.* — Шёл дождь. В современном языке чаще *ha piovuto*, но *è piovuto* всё ещё нормально. С *fare* о погоде — только *avere*: *Ha fatto freddo.* — Было холодно.
 
 ### Модальные глаголы {level=B1}
 
@@ -1061,23 +1062,23 @@ Passato remoto уместен, когда событие **отрезано** о
 
 - *Ho dovuto lavorare.* — Мне пришлось работать (*lavorare* — avere).
 - *Sono dovuto andare.* — Мне пришлось уехать (*andare* — essere).
-- *Non ho potuto parlare.* / *Non sono potuto venire.*
-- *Mi sono dovuto alzare presto* / *Ho dovuto alzarmi presto.* (оба допустимы, если местоимение стоит перед модальным или после инфинитива).
+- *Non ho potuto parlare.* / *Non sono potuto venire.* — Я не смог поговорить. / Я не смог прийти.
+- *Mi sono dovuto alzare presto.* / *Ho dovuto alzarmi presto.* — Мне пришлось рано встать. У возвратных выбор зависит от места местоимения: перед модальным — *essere*, после инфинитива — *avere*.
 
 В разговоре иногда используют *avere* и с глаголами движения (*ho dovuto andare*), но *sono dovuto andare* считается правильным.
 
 ### Пассив и безличные {level=B2}
 
-- Пассив: *essere* + participio: *La casa è stata venduta.*
-- Безличные формы *si* всегда с *essere*: *Si è detto che… Si è stanchi dopo il lavoro.*
+- Пассив: *essere* + participio: *La casa è stata venduta.* — Дом продан.
+- Безличные формы с *si* в сложных временах всегда с *essere*: *Si è detto che… Si è mangiato bene.* — Говорилось, что… Хорошо поели.
 
 ### Согласование причастия {level=B1}
 
 | Вспомогательный | Согласуется причастие? | Пример |
 |---|---|---|
-| **essere** | Да, с подлежащим | *Anna è partita. I ragazzi sono partiti.* |
-| **avere** | Нет, **но** с прямым дополнением *lo, la, li, le, ne* | *Ho comprato le mele. Le ho comprate.* |
-| **avere** + *ne* количества | Да | *Quante mele hai mangiato? Ne ho mangiate tre.* |
+| **essere** | Да, с подлежащим | *Anna è partita. I ragazzi sono partiti.* — Анна уехала. Ребята уехали. |
+| **avere** | Нет, **но** с прямым дополнением *lo, la, li, le, ne* | *Ho comprato le mele. Le ho comprate.* — Я купил яблоки. Я их купил. |
+| **avere** + *ne* количества | Да | *Quante mele hai mangiato? Ne ho mangiate tre.* — Сколько яблок ты съел? Я съел три. |
 
 ### Памятка для русскоязычных {level=A2}
 
@@ -1090,24 +1091,24 @@ Passato remoto уместен, когда событие **отрезано** о
 
 | Глагол | Вспомогательный | Примечание |
 |---|---|---|
-| *correre* | **avere** (бегать) / **essere** (добежать до цели) | *Ho corso tutto il giorno. / Sono corso a casa.* |
-| *volare* | avere / essere | *Ho volato per dieci ore. / L'uccello è volato via.* |
-| *saltare* | avere / essere | *Ho saltato la cena. / Sono saltato giù.* |
-| *camminare, nuotare, viaggiare* | **avere** | *Ho camminato molto.* |
-| *dormire, ridere, piangere, parlare, telefonare* | **avere** | *Ho dormito bene.* |
-| *vivere* | avere / essere | *Ho vissuto a Roma. / Sono vissuto a Roma.* |
-| *durare* | essere / avere | *La lezione è durata due ore.* |
-| *crescere* | essere (расти) / avere (растить) | *Sono cresciuto a Roma. / Ho cresciuto due figli.* |
-| *scappare, fuggire* | essere | *Sono scappato.* |
-| *restare, rimanere, stare* | essere | *Sono rimasto a casa.* |
-| *servire, bastare, mancare* | essere | *Mi è servito. Mi è bastato.* |
-| *piacere, dispiacere* | essere | *Mi è piaciuto.* |
-| *esistere, mancare* | essere | *Non è mai esistito.* |
-| *sembrare, parere* | essere | *Mi è sembrato strano.* |
-| *costare, valere* | essere | *Quanto è costato?* |
-| *rispondere, chiedere, dire* | **avere** | *Ho risposto.* |
-| *incontrare, vedere, conoscere* | **avere** | *Ho incontrato Paolo.* |
-| *esserci* | essere | *C'è stato un incidente.* |
+| *correre* | **avere** (бегать) / **essere** (добежать до цели) | *Ho corso tutto il giorno. / Sono corso a casa.* — Я бегал весь день. / Я побежал домой. |
+| *volare* | avere / essere | *Ho volato per dieci ore. / L'uccello è volato via.* — Я летел десять часов. / Птица улетела. |
+| *saltare* | avere / essere | *Ho saltato la cena. / Sono saltato giù.* — Я пропустил ужин. / Я спрыгнул вниз. |
+| *camminare, nuotare, viaggiare* | **avere** | *Ho camminato molto.* — Я много ходил. |
+| *dormire, ridere, piangere, parlare, telefonare* | **avere** | *Ho dormito bene.* — Я хорошо спал. |
+| *vivere* | avere / essere | *Ho vissuto a Roma. / Sono vissuto a Roma.* — Я жил в Риме. |
+| *durare* | essere / avere | *La lezione è durata due ore.* — Урок длился два часа. |
+| *crescere* | essere (расти) / avere (растить) | *Sono cresciuto a Roma. / Ho cresciuto due figli.* — Я вырос в Риме. / Я вырастил двоих детей. |
+| *scappare, fuggire* | essere | *Sono scappato.* — Я убежал. |
+| *restare, rimanere, stare* | essere | *Sono rimasto a casa.* — Я остался дома. |
+| *servire, bastare, mancare* | essere | *Mi è servito. Mi è bastato.* — Мне это пригодилось. Мне хватило. |
+| *piacere, dispiacere* | essere | *Mi è piaciuto.* — Мне понравилось. |
+| *esistere, mancare* | essere | *Non è mai esistito.* — Его никогда не существовало. |
+| *sembrare, parere* | essere | *Mi è sembrato strano.* — Мне это показалось странным. |
+| *costare, valere* | essere | *Quanto è costato?* — Сколько это стоило? |
+| *rispondere, chiedere, dire* | **avere** | *Ho risposto.* — Я ответил. |
+| *incontrare, vedere, conoscere* | **avere** | *Ho incontrato Paolo.* — Я встретил Паоло. |
+| *esserci* | essere | *C'è stato un incidente.* — Произошла авария. |
 
 ### Опорный приём: «движение или изменение?» {level=A2}
 
@@ -1122,10 +1123,10 @@ Passato remoto уместен, когда событие **отрезано** о
 
 | Правильно (строго) | Допустимо в речи |
 |---|---|
-| *Sono dovuto partire.* | *Ho dovuto partire.* |
-| *Non sono potuto venire.* | *Non ho potuto venire.* |
-| *Sono voluto andare.* | *Ho voluto andare.* |
-| *Mi sono dovuto alzare.* | *Ho dovuto alzarmi.* |
+| *Sono dovuto partire.* — Мне пришлось уехать. | *Ho dovuto partire.* — Мне пришлось уехать. |
+| *Non sono potuto venire.* — Я не смог прийти. | *Non ho potuto venire.* |
+| *Sono voluto andare.* — Я захотел пойти. | *Ho voluto andare.* — Я захотел пойти. |
+| *Mi sono dovuto alzare.* — Мне пришлось встать. | *Ho dovuto alzarmi.* — Мне пришлось встать. |
 
 Правило для возвратных: если *si* стоит перед модальным — *essere* (*Mi sono dovuto alzare*); если присоединено к инфинитиву (*alzarmi*) — *avere* (*Ho dovuto alzarmi*).
 
@@ -1133,20 +1134,20 @@ Passato remoto уместен, когда событие **отрезано** о
 
 | Ситуация | Вспомогательный | Согласуется причастие? | Пример |
 |---|---|---|---|
-| Непереходный, не возвратный | essere | с подлежащим | *Anna è arrivata.* |
-| Переходный | avere | нет (с подлежащим) | *Anna ha mangiato.* |
-| Переходный + *lo, la, li, le* | avere | с дополнением | *L'ho vista.* |
-| Переходный + *ne* (количество) | avere | с количеством | *Ne ho comprate tre.* |
-| Возвратный | essere | с подлежащим | *Anna si è lavata.* |
-| Возвратный + прямое дополнение | essere | с подлежащим | *Anna si è lavata le mani.* |
-| Пассив | essere | с подлежащим | *Le case sono state vendute.* |
-| *Si* безличное | essere | во мн. числе | *Si è arrivati tardi.* |
+| Непереходный, не возвратный | essere | с подлежащим | *Anna è arrivata.* — Анна приехала. |
+| Переходный | avere | нет (с подлежащим) | *Anna ha mangiato.* — Анна поела. |
+| Переходный + *lo, la, li, le* | avere | с дополнением | *L'ho vista.* — Я её видел. |
+| Переходный + *ne* (количество) | avere | с количеством | *Ne ho comprate tre.* — Я купил три. |
+| Возвратный | essere | с подлежащим | *Anna si è lavata.* — Анна помылась. |
+| Возвратный + прямое дополнение | essere | с подлежащим | *Anna si è lavata le mani.* — Анна помыла руки. |
+| Пассив | essere | с подлежащим | *Le case sono state vendute.* — Дома проданы. |
+| *Si* безличное | essere | у глаголов с *essere* — мн. число; у глаголов с *avere* не меняется | *Si è arrivati tardi. Si è mangiato bene.* — Приехали поздно. Хорошо поели. |
 
 **Ловушка:** возвратный глагол + прямое дополнение: *Si è lavata le mani* — причастие *lavata* согласуется с подлежащим (*Anna*), не с *le mani*.
 
 ### Что учить в первую очередь
 
-Список ~20 глаголов с *essere*: *andare, venire, partire, arrivare, uscire, entrare, tornare, restare, rimanere, stare, essere, nascere, morire, diventare, cadere, salire, scendere, piacere, succedere, sembrare*. Все остальное — с *avere*, кроме возвратных.
+Список ~20 глаголов с *essere*: *andare, venire, partire, arrivare, uscire, entrare, tornare, restare, rimanere, stare, essere, nascere, morire, diventare, cadere, salire, scendere, piacere, succedere, sembrare*. Почти всё остальное — с *avere*, кроме возвратных.
 
 ## 8. Модальные глаголы: potere, volere, dovere, sapere {#модальные}
 
@@ -1186,11 +1187,11 @@ Passato remoto уместен, когда событие **отрезано** о
 
 ### Время в сочетании с инфинитивом {level=B1}
 
-Модальный глагол ставится в нужное время, а смысловой остаётся в инфинитиве: *Voglio andare / Volevo andare / Ho voluto andare / Vorrei andare.*
+Модальный глагол ставится в нужное время, а смысловой остаётся в инфинитиве: *Voglio andare / Volevo andare / Ho voluto andare / Vorrei andare.* — Хочу пойти / хотел пойти / захотел и пошёл / хотел бы пойти.
 
 ### Место местоимений {level=A2}
 
-Местоимения могут стоять **перед модальным** или **присоединяться к инфинитиву**: *Lo voglio fare = Voglio farlo.* — Я хочу это сделать. *Ti posso aiutare = Posso aiutarti.* В вопросе и отрицании то же: *Non lo posso dire = Non posso dirlo.*
+Местоимения могут стоять **перед модальным** или **присоединяться к инфинитиву**: *Lo voglio fare = Voglio farlo.* — Я хочу это сделать. *Ti posso aiutare = Posso aiutarti.* — Я могу тебе помочь. В вопросе и отрицании то же: *Non lo posso dire = Non posso dirlo.* — Я не могу этого сказать.
 
 ### Другие глаголы с инфинитивом {level=B1}
 
@@ -1221,11 +1222,11 @@ Passato remoto уместен, когда событие **отрезано** о
 
 | Значение | Пример |
 |---|---|
-| знать факт | *So che sei qui.* |
-| уметь | *So nuotare. Sai cucinare?* |
-| узнать (passato prossimo) | *Ho saputo che ti sposi.* |
+| знать факт | *So che sei qui.* — Я знаю, что ты здесь. |
+| уметь | *So nuotare. Sai cucinare?* — Я умею плавать. Ты умеешь готовить? |
+| узнать (passato prossimo) | *Ho saputo che ti sposi.* — Я узнал, что ты женишься. |
 | пахнуть, иметь вкус | *Sa di limone.* — Имеет вкус лимона. |
-| Знать, где, как | *So dove abiti.* |
+| Знать, где, как | *So dove abiti.* — Я знаю, где ты живёшь. |
 
 ### Dovere: различия {level=B1}
 
@@ -1242,27 +1243,27 @@ Passato remoto уместен, когда событие **отрезано** о
 | Форма | Пример | Тон |
 |---|---|---|
 | *voglio* | *Voglio un caffè.* | прямо, иногда грубо |
-| *vorrei* | *Vorrei un caffè.* | вежливо |
+| *vorrei* | *Vorrei un caffè.* — Я бы хотел кофе. | вежливо |
 | *volevo* | *Volevo un caffè.* | вежливо, разговорно |
 | *vuoi / vuole* + вопрос | *Vuoi un caffè?* | предложение |
-| *voler dire* | *Che cosa vuol dire?* | «значит» |
-| *volerci* | *Ci vuole tempo.* | «требуется» |
-| *voler bene* | *Ti voglio bene.* | «люблю» (не романтично) |
-| *volere + che + cong.* | *Voglio che tu venga.* | «хочу, чтобы» |
+| *voler dire* | *Che cosa vuol dire?* — Что это значит? | «значит» |
+| *volerci* | *Ci vuole tempo.* — Нужно время. | «требуется» |
+| *voler bene* | *Ti voglio bene.* — Я тебя люблю. | «люблю» (не романтично) |
+| *volere + che + cong.* | *Voglio che tu venga.* — Хочу, чтобы ты пришёл. | «хочу, чтобы» |
 
 ### Modali и местоимения: порядок {level=B1}
 
-*Lo voglio comprare = Voglio comprarlo.* Для возвратных: *Mi voglio alzare = Voglio alzarmi.* С *ci / ne*: *Ci posso andare = Posso andarci.* *Ne voglio due = Voglio prenderne due.*
+*Lo voglio comprare = Voglio comprarlo.* — Хочу это купить. Для возвратных: *Mi voglio alzare = Voglio alzarmi.* — Хочу встать. С *ci / ne*: *Ci posso andare = Posso andarci.* — Я могу туда пойти. *Ne voglio prendere due = Voglio prenderne due.* — Хочу взять две штуки.
 
 ### Perifrasi с modali в прошедших временах {level=B2}
 
 | Время | Пример | Нюанс |
 |---|---|---|
-| passato prossimo | *Ho dovuto lavorare.* | работал вынужденно |
-| imperfetto | *Dovevo lavorare.* | обязан был (возможно, не работал) |
-| trapassato | *Avevo dovuto pagare.* | пришлось заплатить (раньше) |
-| condizionale | *Dovrei lavorare.* | следует |
-| condizionale composto | *Avrei dovuto lavorare.* | надо было |
+| passato prossimo | *Ho dovuto lavorare.* — Мне пришлось работать. | работал вынужденно |
+| imperfetto | *Dovevo lavorare.* — Мне надо было работать. | обязан был (возможно, не работал) |
+| trapassato | *Avevo dovuto pagare.* — Мне тогда пришлось заплатить. | пришлось заплатить (раньше) |
+| condizionale | *Dovrei lavorare.* — Мне следовало бы поработать. | следует |
+| condizionale composto | *Avrei dovuto lavorare.* — Мне надо было поработать. | надо было |
 
 ### Ловушки {level=B1}
 
@@ -1288,7 +1289,7 @@ Passato remoto уместен, когда событие **отрезано** о
 | *voglio, desidero, spero, preferisco* | congiuntivo | *Spero che tu stia meglio.* — Надеюсь, тебе лучше. |
 | *è necessario, bisogna, è meglio, è possibile* | congiuntivo | *È meglio che tu parta.* — Тебе лучше уехать. |
 | *ho paura, temo, mi dispiace, sono contento* | congiuntivo | *Mi dispiace che tu sia malato.* — Мне жаль, что ты болен. |
-| *non so se, non sono sicuro che* | congiuntivo | *Non sono sicuro che sia vero.* |
+| *non so se, non sono sicuro che* | congiuntivo | *Non sono sicuro che sia vero.* — Я не уверен, что это правда. |
 | *è probabile, può darsi* | congiuntivo | *Può darsi che piova.* — Возможно, пойдёт дождь. |
 
 ### Союзы, требующие congiuntivo {level=B2}
@@ -1298,7 +1299,7 @@ Passato remoto уместен, когда событие **отрезано** о
 - *Benché sia stanco, lavora.* — Хотя он устал, он работает.
 - *Te lo dico affinché tu capisca.* — Говорю тебе, чтобы ты понял.
 - *Esco prima che piova.* — Выйду до того, как пойдёт дождь.
-- *Verrò, purché tu venga.* — Приду, если ты придёшь.
+- *Verrò, purché venga anche tu.* — Приду при условии, что придёшь и ты.
 
 ### Infinito: подлежащее одно и то же {level=B1}
 
@@ -1308,9 +1309,9 @@ Passato remoto уместен, когда событие **отрезано** о
 |---|---|
 | *Credo che tu abbia ragione.* — Думаю, что ты прав. | *Credo di avere ragione.* — Думаю, что я прав. |
 | *Voglio che tu venga.* — Хочу, чтобы ты пришёл. | *Voglio venire.* — Хочу прийти. |
-| *Spero che lui vinca.* | *Spero di vincere.* — Надеюсь выиграть. |
-| *Prima che tu parta, ci vediamo.* | *Prima di partire, ci vediamo.* — Перед отъездом увидимся. |
-| *Senza che tu lo sappia…* | *Senza saperlo…* |
+| *Spero che lui vinca.* — Надеюсь, он выиграет. | *Spero di vincere.* — Надеюсь выиграть. |
+| *Prima che tu parta, ci vediamo.* — Мы увидимся до твоего отъезда. | *Prima di partire, ci vediamo.* — Перед отъездом увидимся. |
+| *Senza che tu lo sappia…* — Без твоего ведома… | *Senza saperlo…* — Не зная этого… |
 
 ### Congiuntivo после относительных конструкций {level=B2}
 
@@ -1337,7 +1338,7 @@ Congiuntivo нужно в придаточном определительном,
 
 ### Что говорят в живой речи {level=B2}
 
-В повседневной речи congiuntivo часто заменяют indicativo:
+В повседневной речи вместо congiuntivo часто ставят indicativo:
 
 - *Penso che hai ragione* вместо *che tu abbia ragione*. Этого не стоит делать на экзамене, но услышите вы это постоянно.
 - *Credo che viene* — вместо *che venga*.
@@ -1370,27 +1371,27 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 
 | Глагол | Что значит | Пример |
 |---|---|---|
-| **sperare** | indicativo или congiuntivo | *Spero che viene / venga.* (оба; congiuntivo формальнее) |
-| **sembrare, parere** | congiuntivo; *mi sembra di* + инфинитив при одном подлежащем | *Mi sembra che sia tardi. Mi sembra di aver sbagliato.* |
-| **dire** | indicativo (сказать факт) / congiuntivo (приказать) | *Dico che vengo. Dico che tu venga.* |
-| **pensare** | congiuntivo (мнение) / *pensare di* (намерение) | *Penso che sia tardi. Penso di partire.* |
-| **credere** | congiuntivo (мнение) | *Credo che piova.* |
-| **sapere** | indicativo | *So che hai ragione.* |
-| **immaginare** | congiuntivo | *Immagino che sia vero.* |
-| **temere** | congiuntivo | *Temo che sia tardi.* |
-| **ricordare** | indicativo | *Ricordo che era bello.* |
-| **vedere, sentire** | indicativo; *vedere / sentire* + inf. | *Vedo che arrivi. Ti sento cantare.* |
-| **negare** | congiuntivo | *Nega che sia vero.* |
+| **sperare** | congiuntivo; *sperare di* + инфинитив при одном подлежащем | *Spero che venga.* — Надеюсь, он придёт. (в разговоре слышно и *spero che viene*) |
+| **sembrare, parere** | congiuntivo; *mi sembra di* + инфинитив при одном подлежащем | *Mi sembra che sia tardi. Mi sembra di aver sbagliato.* — Мне кажется, уже поздно. Мне кажется, я ошибся. |
+| **dire** | indicativo (сказать факт) / congiuntivo (приказать) | *Dice che vieni. Digli che venga.* — Он говорит, что ты придёшь. Скажи ему, чтобы пришёл. |
+| **pensare** | congiuntivo (мнение) / *pensare di* (намерение) | *Penso che sia tardi. Penso di partire.* — Думаю, уже поздно. Думаю уехать. |
+| **credere** | congiuntivo (мнение) | *Credo che piova.* — Думаю, идёт дождь. |
+| **sapere** | indicativo | *So che hai ragione.* — Я знаю, что ты прав. |
+| **immaginare** | congiuntivo | *Immagino che sia vero.* — Полагаю, это правда. |
+| **temere** | congiuntivo | *Temo che sia tardi.* — Боюсь, уже поздно. |
+| **ricordare** | indicativo | *Ricordo che era bello.* — Помню, что было красиво. |
+| **vedere, sentire** | indicativo; *vedere / sentire* + inf. | *Vedo che sei stanco. Ti sento cantare.* — Вижу, что ты устал. Слышу, как ты поёшь. |
+| **negare** | congiuntivo | *Nega che sia vero.* — Он отрицает, что это правда. |
 
 ### Пары «факт / предположение» {level=B2}
 
 | Факт (indicativo) | Предположение (congiuntivo) |
 |---|---|
-| *È vero che ha ragione.* | *Non è vero che abbia ragione.* |
-| *È ovvio che lo sa.* | *Non è ovvio che lo sappia.* |
-| *Credo che sia vero.* | *So che è vero.* |
-| *Sembra che sia malato.* | *Si vede che è malato.* |
-| *Il fatto che sia vero è chiaro.* | *Il fatto è che è vero.* |
+| *È vero che ha ragione.* — Это правда, что он прав. | *Non è vero che abbia ragione.* — Неправда, что он прав. |
+| *È ovvio che lo sa.* — Очевидно, что он это знает. | *Non è ovvio che lo sappia.* — Не очевидно, что он это знает. |
+| *So che è vero.* — Я знаю, что это правда. | *Credo che sia vero.* — Думаю, это правда. |
+| *Si vede che è malato.* — Видно, что он болен. | *Sembra che sia malato.* — Похоже, он болен. |
+| *Il fatto è che è vero.* — Дело в том, что это правда. | *Può darsi che sia vero.* — Возможно, это правда. |
 
 ### Две конструкции с «il fatto che» {level=C1}
 
@@ -1400,18 +1401,18 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 
 | Конструкция | Пример |
 |---|---|
-| **prima di + inf.** | *Prima di partire, chiamami.* |
-| **dopo + avere/essere + participio** | *Dopo aver mangiato, esco.* |
-| **senza + inf.** | *Esce senza salutare.* |
-| **per + inf.** | *Studio per imparare.* |
-| **invece di + inf.** | *Invece di dormire, legge.* |
-| **a + inf.** | *A sentirlo parlare, sembra giovane.* |
-| **da + inf.** | *Non c'è niente da mangiare.* |
-| **di + inf.** | *Penso di partire.* |
+| **prima di + inf.** | *Prima di partire, chiamami.* — Перед отъездом позвони мне. |
+| **dopo + avere/essere + participio** | *Dopo aver mangiato, esco.* — Поев, выхожу. |
+| **senza + inf.** | *Esce senza salutare.* — Он уходит не прощаясь. |
+| **per + inf.** | *Studio per imparare.* — Я учусь, чтобы научиться. |
+| **invece di + inf.** | *Invece di dormire, legge.* — Вместо того чтобы спать, он читает. |
+| **a + inf.** | *A sentirlo parlare, sembra giovane.* — Если послушать, как он говорит, он кажется молодым. |
+| **da + inf.** | *Non c'è niente da mangiare.* — Есть нечего. |
+| **di + inf.** | *Penso di partire.* — Думаю уехать. |
 
 ### Совпадение подлежащих и разговорное «che» {level=B2}
 
-Строго: *Spero di venire.* В речи иногда слышно: *Spero che vengo.* — но это разговорная ошибка, которую можно услышать, но лучше не воспроизводить.
+Строго: *Spero di venire.* — Надеюсь прийти. В речи иногда слышно: *Spero che vengo.* — но это разговорная ошибка, которую можно услышать, но лучше не воспроизводить.
 
 ### Упражнение-проверка {level=B2}
 
@@ -1430,11 +1431,11 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 
 | Конструкция | Итальянский | Испанский | Русский |
 |---|---|---|---|
-| *Думаю, что он прав* | *Penso che abbia ragione* | *Pienso que tiene razón* | обычное |
-| *Хочу, чтобы…* | *Voglio che + cong.* | *Quiero que + subj.* | «чтобы» + прош. |
-| *Хотя…* | *Benché + cong.* | *Aunque + subj. / ind.* | «хотя» |
-| *Если бы* | *Se + cong. imperf.* | *Si + subj. imperf.* | «если бы» |
-| *До того как* | *Prima che + cong.* | *Antes de que + subj.* | «до того как» |
+| Думаю, что он прав | *Penso che abbia ragione* | *Pienso que tiene razón* | обычное |
+| Хочу, чтобы… | *Voglio che + cong.* | *Quiero que + subj.* | «чтобы» + прош. |
+| Хотя… | *Benché + cong.* | *Aunque + subj. / ind.* | «хотя» |
+| Если бы… | *Se + cong. imperf.* | *Si + subj. imperf.* | «если бы» |
+| До того как… | *Prima che + cong.* | *Antes de que + subj.* | «до того как» |
 
 ## 10. Согласование времён и косвенная речь (Consecutio temporum) {#согласование-времён}
 
@@ -1475,7 +1476,7 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 |---|---|
 | *oggi* | *quel giorno* |
 | *domani* | *il giorno dopo, l'indomani* |
-| *ieri* | *il giorno prima, la vigilia* |
+| *ieri* | *il giorno prima, il giorno precedente* |
 | *ora, adesso* | *allora, in quel momento* |
 | *qui* | *lì, là* |
 | *questo* | *quello* |
@@ -1484,8 +1485,8 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 
 ### Вопросы и приказы в косвенной речи {level=B2}
 
-- Общий вопрос: **se** + indicativo (или congiuntivo в книжной речи): *Mi ha chiesto se venivo. — Он спросил, приду ли я.*
-- Вопрос с вопросительным словом: *Mi ha chiesto dove abitavo.*
+- Общий вопрос: **se** + indicativo (или congiuntivo в книжной речи): *Mi ha chiesto se venivo.* — Он спросил меня, приду ли я.
+- Вопрос с вопросительным словом: *Mi ha chiesto dove abitavo.* — Он спросил, где я живу.
 - Приказ: **di + infinito**: *Mi ha detto di venire.* — Он сказал мне прийти.
 - Просьба: *Mi ha chiesto di aiutarlo.* — Он попросил меня помочь ему.
 
@@ -1501,9 +1502,9 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 |---|---|---|---|
 | Presente | presente | *Penso che Anna studi.* | Думаю, Анна учится. |
 | Presente | passato | *Penso che Anna abbia studiato.* | Думаю, Анна училась. |
-| Presente | imperfetto (гипотеза) | *Penso che Anna studierebbe se potesse.* | Думаю, Анна бы училась, если бы могла. |
+| Presente | condizionale (гипотеза) | *Penso che Anna studierebbe se potesse.* | Думаю, Анна бы училась, если бы могла. |
 | Futuro | presente | *Spererò che tu venga.* | Буду надеяться, что ты придёшь. |
-| Imperativo | presente | *Pensa che io ti aiuti.* | Считай, что я тебе помогу. |
+| Imperativo | presente | *Non credere che io ti aiuti.* | Не думай, что я тебе помогу. |
 | Passato prossimo | imperfetto | *Ho pensato che Anna studiasse.* | Я подумал, что Анна учится. |
 | Passato prossimo | trapassato | *Ho pensato che Anna avesse studiato.* | Я подумал, что Анна училась. |
 | Imperfetto | imperfetto | *Pensavo che Anna studiasse.* | Думал, Анна учится. |
@@ -1517,7 +1518,7 @@ Congiuntivo остаётся устойчивым после *benché, affinché
 Если событие главного глагола **продолжается сейчас**, допустимо presente congiuntivo:
 
 - *Ho sempre pensato che sia una brava persona.* — Я всегда думал, что она хороший человек (и сейчас так думаю).
-- *Mi hanno detto che Anna è partita.* — Мне сказали, что Анна уехала (сообщается сейчас).
+- *Non ho mai creduto che sia colpa sua.* — Я никогда не верил, что это его вина (и сейчас не верю).
 
 ### «Будущее» в придаточном с congiuntivo {level=C1}
 
@@ -1532,40 +1533,40 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Прямая речь | Косвенная (главная в passato) |
 |---|---|
-| *«Sono stanco.»* | *Ha detto che era stanco.* |
-| *«Ho mangiato.»* | *Ha detto che aveva mangiato.* |
-| *«Parto domani.»* | *Ha detto che sarebbe partito il giorno dopo.* |
-| *«Verrò.»* | *Ha detto che sarebbe venuto.* |
-| *«Verrei volentieri.»* | *Ha detto che sarebbe venuto volentieri.* |
-| *«Vieni!»* | *Mi ha detto di venire.* |
-| *«Non venire!»* | *Mi ha detto di non venire.* |
-| *«Che cosa vuoi?»* | *Mi ha chiesto che cosa volevo.* |
-| *«Hai fame?»* | *Mi ha chiesto se avevo fame.* |
-| *«Dove vai?»* | *Mi ha chiesto dove andavo.* |
-| *«Credo che sia tardi.»* | *Ha detto che credeva che fosse tardi.* |
+| *«Sono stanco.»* — «Я устал.» | *Ha detto che era stanco.* |
+| *«Ho mangiato.»* — «Я поел.» | *Ha detto che aveva mangiato.* |
+| *«Parto domani.»* — «Я уезжаю завтра.» | *Ha detto che sarebbe partito il giorno dopo.* |
+| *«Verrò.»* — «Приду.» | *Ha detto che sarebbe venuto.* |
+| *«Verrei volentieri.»* — «Я бы с удовольствием пришёл.» | *Ha detto che sarebbe venuto volentieri.* — Он сказал, что с удовольствием пришёл бы. |
+| *«Vieni!»* — «Приходи!» | *Mi ha detto di venire.* |
+| *«Non venire!»* — «Не приходи!» | *Mi ha detto di non venire.* — Он сказал мне не приходить. |
+| *«Che cosa vuoi?»* — «Чего ты хочешь?» | *Mi ha chiesto che cosa volevo.* — Он спросил, чего я хочу. |
+| *«Hai fame?»* — «Ты голоден?» | *Mi ha chiesto se avevo fame.* — Он спросил, голоден ли я. |
+| *«Dove vai?»* — «Куда ты идёшь?» | *Mi ha chiesto dove andavo.* — Он спросил, куда я иду. |
+| *«Credo che sia tardi.»* — «Думаю, уже поздно.» | *Ha detto che credeva che fosse tardi.* — Он сказал, что, по его мнению, уже поздно. |
 
 ### Главная часть в presente: ничего не меняется {level=B1}
 
-*Dice che è stanco. Dice che ha mangiato. Dice che partirà domani. Dice di venire.* Времена в косвенной речи **не сдвигаются**, но меняются слова времени и местоимения, если нужно (*Dice che verrà qui*).
+*Dice che è stanco. Dice che ha mangiato. Dice che partirà domani. Dice di venire.* — Он говорит, что устал. Говорит, что поел. Говорит, что уедет завтра. Говорит, чтобы мы пришли. Времена в косвенной речи **не сдвигаются**, но меняются слова времени и местоимения, если нужно (*«Vengo da te»* → *Dice che viene da me* — «Приду к тебе» → Он говорит, что придёт ко мне).
 
 ### Замена местоимений и притяжательных {level=B2}
 
 | Прямая речь | Косвенная |
 |---|---|
-| *«Io ti amo.»* | *Ha detto che mi amava.* |
-| *«Il mio libro.»* | *Ha detto che era il suo libro.* |
-| *«Voglio venire con voi.»* | *Ha detto che voleva venire con noi.* |
-| *«Dammi il tuo numero.»* | *Mi ha chiesto di dargli il mio numero.* |
+| *«Io ti amo.»* — «Я тебя люблю.» | *Ha detto che mi amava.* — Он сказал, что любит меня. |
+| *«Il mio libro.»* — «Моя книга.» | *Ha detto che era il suo libro.* — Он сказал, что это его книга. |
+| *«Voglio venire con voi.»* — «Хочу пойти с вами.» | *Ha detto che voleva venire con noi.* — Он сказал, что хочет пойти с нами. |
+| *«Dammi il tuo numero.»* — «Дай мне свой номер.» | *Mi ha chiesto di dargli il mio numero.* — Он попросил меня дать ему мой номер. |
 
 ### Приказы, просьбы, советы {level=B2}
 
 | Прямая речь | Косвенная |
 |---|---|
-| *«Stai zitto!»* | *Mi ha detto di stare zitto.* |
-| *«Non toccare!»* | *Mi ha detto di non toccare.* |
-| *«Per favore, aiutami.»* | *Mi ha chiesto di aiutarlo.* |
-| *«Ti consiglio di partire.»* | *Mi ha consigliato di partire.* |
-| *«Ti prego, resta.»* | *Mi ha pregato di restare.* |
+| *«Stai zitto!»* — «Замолчи!» | *Mi ha detto di stare zitto.* — Он велел мне молчать. |
+| *«Non toccare!»* — «Не трогай!» | *Mi ha detto di non toccare.* — Он велел мне не трогать. |
+| *«Per favore, aiutami.»* — «Пожалуйста, помоги мне.» | *Mi ha chiesto di aiutarlo.* — Он попросил меня помочь ему. |
+| *«Ti consiglio di partire.»* — «Советую тебе уехать.» | *Mi ha consigliato di partire.* — Он посоветовал мне уехать. |
+| *«Ti prego, resta.»* — «Прошу тебя, останься.» | *Mi ha pregato di restare.* — Он попросил меня остаться. |
 
 ### Типичные ошибки русскоязычных {level=B2}
 
@@ -1575,7 +1576,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 4. **Прямой вопрос в косвенной речи:** *Mi ha chiesto: dove vai?* → *Mi ha chiesto dove andavo.*
 5. **Приказ через *che*:** *Ha detto che vengo* → *Mi ha detto di venire.*
 
-### Alla consecutio в письме {level=C1}
+### Согласование времён в письме {level=C1}
 
 В официальном тексте и на экзамене соблюдайте таблицу строго; в живой речи разрешены упрощения (см. [раздел 46](#неостандарт)).
 
@@ -1597,7 +1598,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Реальный тип {level=B1}
 
-Следствие может быть в presente, futuro или imperativo: *Se piove, resto a casa. Se verrai, ti vedrò. Se hai fame, mangia.* После *se* в реальном условии обычно стоит presente (*Se domani piove, resto a casa*); futuro допустимо, если нужно подчеркнуть будущее действие: *Se verrai, ti vedrò.* Русский («если придёшь») ведёт себя так же.
+Следствие может быть в presente, futuro или imperativo: *Se piove, resto a casa. Se verrai, ti vedrò. Se hai fame, mangia.* — Если идёт дождь, я остаюсь дома. Если придёшь, увидимся. Если хочешь есть, ешь. После *se* в реальном условии обычно стоит presente (*Se domani piove, resto a casa* — если завтра будет дождь, я останусь дома); futuro (*se verrai*) подчёркивает, что действие будущее. В русском здесь будущее время («если придёшь»), поэтому к итальянскому presente нужно привыкнуть.
 
 ### se + imperfetto в живой речи {level=B2}
 
@@ -1616,7 +1617,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *purché, a patto che, a condizione che* | при условии, что | congiuntivo |
 | *qualora, nel caso che* | в случае если | congiuntivo |
 | *a meno che non* | если только не | congiuntivo |
-| *nel caso in cui* | если вдруг | condizionale |
+| *nel caso in cui* | если вдруг | congiuntivo; встречается и condizionale |
 | *come se* | как будто | congiuntivo imperfetto / trapassato |
 
 *Mi parla come se mi conoscesse.* — Он говорит со мной, будто знает меня. *Si comporta come se fosse a casa sua.* — Он ведёт себя, как будто у себя дома.
@@ -1640,32 +1641,32 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Следствие | Пример |
 |---|---|
-| presente | *Se hai fame, mangi.* |
-| futuro | *Se verrai, sarò contento.* |
-| imperativo | *Se hai tempo, vieni.* |
-| passato prossimo | *Se hai finito, puoi uscire.* |
+| presente | *Se mangio tardi, dormo male.* — Если я ем поздно, я плохо сплю. |
+| futuro | *Se verrai, sarò contento.* — Если придёшь, я буду рад. |
+| imperativo | *Se hai tempo, vieni.* — Если есть время, приходи. |
+| условие в passato prossimo | *Se hai finito, puoi uscire.* — Если ты закончил, можешь выйти. |
 
 ### Присоединительные союзы с congiuntivo {level=C1}
 
 | Союз | Значение | Пример |
 |---|---|---|
-| **qualora** | в случае если | *Qualora tu venga, avvisami.* |
-| **nel caso che / in caso** | в случае, если | *Nel caso piova, resto a casa.* |
-| **a patto che** | при условии | *A patto che tu venga.* |
-| **purché** | лишь бы, при условии | *Vengo purché tu venga.* |
-| **a condizione che** | при условии | *A condizione che paghi.* |
-| **a meno che non** | если только не | *Vengo, a meno che non piova.* |
-| **posto che, ammesso che** | допустим, что | *Ammesso che sia vero…* |
-| **supponendo che** | предположив | *Supponendo che venga…* |
-| **come se** | как будто | *Come se non sapesse nulla.* |
-| **magari** | если бы | *Magari venisse!* |
+| **qualora** | в случае если | *Qualora tu venga, avvisami.* — Если вдруг придёшь, предупреди меня. |
+| **nel caso che / in caso** | в случае, если | *Nel caso piova, resto a casa.* — Если пойдёт дождь, останусь дома. |
+| **a patto che** | при условии | *A patto che tu venga.* — При условии, что ты придёшь. |
+| **purché** | лишь бы, при условии | *Vengo purché tu venga.* — Приду, если придёшь ты. |
+| **a condizione che** | при условии | *A condizione che paghi.* — При условии, что он заплатит. |
+| **a meno che non** | если только не | *Vengo, a meno che non piova.* — Приду, если только не будет дождя. |
+| **posto che, ammesso che** | допустим, что | *Ammesso che sia vero…* — Допустим, что это правда… |
+| **supponendo che** | предположив | *Supponendo che venga…* — Если предположить, что он придёт… |
+| **come se** | как будто | *Come se non sapesse nulla.* — Как будто он ничего не знает. |
+| **magari** | если бы | *Magari venisse!* — Вот бы он пришёл! |
 
 ### Se vs. quando: реальный тип {level=B1}
 
 | | Значение | Пример |
 |---|---|---|
-| **se** | неизвестно, будет ли | *Se verrà, sarò felice.* |
-| **quando** | известно, что будет | *Quando verrà, sarò felice.* |
+| **se** | неизвестно, будет ли | *Se verrà, sarò felice.* — Если он придёт, я буду счастлив. |
+| **quando** | известно, что будет | *Quando verrà, sarò felice.* — Когда он придёт, я буду счастлив. |
 
 ### Периоды без *se* {level=C1}
 
@@ -1673,17 +1674,17 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | Gerundio | *Volendo, potresti venire.* | Если бы хотел, мог бы прийти. |
 | *A + infinito* | *A saperlo, non venivo.* | Знай я, не пришёл бы. |
-| Imperfetto в разговоре | *Se potevo, venivo.* | Если б мог, пришёл бы. |
-| Инверсия | *Avessi saputo, non sarei venuto.* | Знай я (книжн.). |
-| *Nel caso* | *Nel caso non venissi…* | |
+| Инверсия, настоящее | *Fossi in te, accetterei.* | На твоём месте я бы согласился. |
+| Инверсия, прошлое | *Avessi saputo, non sarei venuto.* | Знай я, не пришёл бы. |
+| *Nel caso* | *Nel caso non venissi, avvisami.* | Если вдруг не придёшь, предупреди меня. |
 
 ### Ловушки {level=B2}
 
 1. **Condizionale после *se*:** *Se verrei* → *Se venissi.*
 2. **Смешение двух частей:** *Se avessi tempo, sarei venuto* — допустимо только как смешанный тип.
 3. **Забыть trapassato:** *Se studiassi, avrei passato* — несогласованно.
-4. **Русское «если бы»:** одна форма (*бы*) → итальянский нужен *congiuntivo*.
-5. **Ставить запятую:** *Se piove, resto* — запятая после *se*-части обязательна.
+4. **Русское «если бы»:** в обеих частях стоит «бы», а в итальянском формы разные: после *se* — *congiuntivo*, в следствии — *condizionale*.
+5. **Запятая:** если *se*-часть стоит первой, после неё обычно ставят запятую: *Se piove, resto a casa*; если второй — запятая не нужна: *Resto a casa se piove* (если идёт дождь, я остаюсь дома).
 
 ## 12. Глагольные перифразы: карта по значению {#перифразы}
 
@@ -1701,10 +1702,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Начать внезапно | **mettersi a** + inf. | *Si è messo a ridere.* — Он засмеялся (вдруг). |
 | Начать (с участием) | **prendere a** (книжн.) | *Prese a parlare.* — Он начал говорить. |
 | Продолжать | **continuare a** | *Continua a lavorare.* — Он продолжает работать. |
-| Продолжать (разг.) | **stare + gerundio** | *Sto lavorando.* — Работаю (сейчас). |
+| Быть в процессе | **stare + gerundio** | *Sto lavorando.* — Работаю (сейчас). |
 | Заканчивать | **finire di** | *Ho finito di leggere.* — Я закончил читать. |
 | Бросить | **smettere di** | *Smetti di fumare.* — Брось курить. |
-| Закончить неудачно | **finire per** + inf. | *Ho finito per pagare io.* — Всё закончилось тем, что заплатил я. |
+| Кончиться тем, что | **finire per** + inf. | *Ho finito per pagare io.* — Всё закончилось тем, что заплатил я. |
 
 ### Будущее и близость {level=A2}
 
@@ -1712,7 +1713,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | Вот-вот | **stare per** + inf. | *Sto per uscire.* — Я вот-вот выйду. |
 | Намерение | **avere intenzione di**, **pensare di** | *Penso di partire domani.* — Думаю уехать завтра. |
-| Собираюсь | **andare a** + inf. | *Vado a mangiare.* — Иду поесть. |
+| Пойти, чтобы | **andare a** + inf. | *Vado a mangiare.* — Иду поесть. |
 | Прийти, чтобы | **venire a** | *Vieni a prendermi.* — Приезжай за мной. |
 
 ### Возможность, умение, необходимость {level=B1}
@@ -1757,7 +1758,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Только что | *appena* + passato prossimo | *Sono appena arrivato.* | Я только что приехал |
 | Собираться | *essere sul punto di* | *Sono sul punto di uscire.* | Я вот-вот выйду |
 | Надо, нужно | *bisogna, occorre* + inf. | *Bisogna partire.* | Надо ехать |
-| Положено | *avere da* + inf. | *Ho molto da fare.* | У меня много дел |
+| Есть что (делать) | *avere da* + inf. | *Ho molto da fare.* | У меня много дел |
 | Заставить | *fare* + inf. | *Mi ha fatto ridere.* | Он меня рассмешил |
 | Дать сделать | *lasciare* + inf. | *Lasciami finire.* | Дай мне закончить |
 | Видеть, как | *vedere* + inf. | *Lo vedo arrivare.* | Вижу, как он приходит |
@@ -1781,8 +1782,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | fare + inf. (причина) | *Mi fa piangere.* | Он заставляет меня плакать. |
 | fare + inf. + объект | *Faccio lavare la macchina.* | Я велю помыть машину. |
-| fare + inf. + агент (*a*) | *Faccio mangiare il bambino.* | Кормлю ребёнка. |
-| fare + inf. + дополнение | *Gli faccio fare i compiti.* | Заставляю его делать уроки. |
+| fare + непереходный inf. + кто (без *a*) | *Faccio mangiare il bambino.* | Кормлю ребёнка. |
+| fare + inf. + что + кому (*a*, *gli*) | *Gli faccio fare i compiti.* | Заставляю его делать уроки. |
 | farsi + inf. | *Mi faccio tagliare i capelli.* | Мне стригут волосы (я стригусь). |
 | farsi + inf. (вариант) | *Mi sono fatto fare un vestito.* | Мне сшили платье. |
 | far + inf. (с местоимением) | *Fammi vedere. Fammelo sapere.* | Дай посмотреть. Дай знать. |
@@ -1792,7 +1793,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Пример | Перевод |
 |---|---|
 | *Lascialo parlare.* | Дай ему говорить. |
-| *Lasciami in pace.* | Оставь меня в покое. |
+| *Lascialo dormire.* | Дай ему поспать. |
 | *Lasciamo perdere.* | Забудем. |
 | *Mi lascia stare.* | Он оставляет меня в покое. |
 
@@ -1801,14 +1802,14 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Конструкция | Пример | Значение |
 |---|---|---|
 | *vedere + inf.* | *Lo vedo arrivare.* | вижу процесс |
-| *vedere che + ind.* | *Vedo che arriva.* | вижу, что (факт) |
-| *sentire + inf.* | *Lo sento cantare.* | слышу процесс |
-| *sentire che + ind.* | *Sento che canta.* | чувствую, что |
-| *sentire dire* | *Ho sentito dire che…* | слышал, что |
+| *vedere che + ind.* | *Vedo che arriva.* — Вижу, что он идёт. | вижу, что (факт) |
+| *sentire + inf.* | *Lo sento cantare.* — Слышу, как он поёт. | слышу процесс |
+| *sentire che + ind.* | *Sento che canta.* — Слышу, что он поёт. | чувствую, что |
+| *sentire dire* | *Ho sentito dire che…* — Я слышал, что… | слышал, что |
 
 ### Перифразы со временем {level=B1}
 
-В passato prossimo глагол-помощник ставится в то же время: *Ho cominciato a studiare. Ho finito di lavorare. Ho smesso di fumare.* Вспомогательный — *avere* для *cominciare, finire, continuare*, если за ними идёт инфинитив с *avere*. Для *andare a, venire a, tornare a, stare per* — *essere*: *Sono andato a mangiare. Sono venuto a vedere.*
+В passato prossimo глагол-помощник ставится в то же время: *Ho cominciato a studiare. Ho finito di lavorare. Ho smesso di fumare.* — Я начал учиться. Я закончил работать. Я бросил курить. С *cominciare, finire, continuare, smettere* + инфинитив вспомогательный — *avere*. Для *andare a, venire a, tornare a* — *essere*: *Sono andato a mangiare. Sono venuto a vedere.* — Я пошёл поесть. Я пришёл посмотреть. *Stare per* в passato prossimo не ставят: *Stavo per uscire.* — Я как раз собирался выходить.
 
 ### Устойчивые обороты {level=B2}
 
@@ -1821,7 +1822,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Essere in grado di* | быть в состоянии |
 | *Essere solito* | обычно делать |
 | *Fare a meno di* | обойтись без |
-| *Essere sul punto di* | быть готовым к |
+| *Essere sul punto di* | вот-вот сделать, быть на грани |
 | *Mettersi a* | приняться |
 
 ## 13. Глаголы-«перевёртыши»: piacere, mancare, servire, bastare {#пьячере}
@@ -1842,9 +1843,9 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *non mi piace* | *Non mi piace il freddo.* — Не люблю холод. |
 | *ti piace?* | *Ti piace Roma?* — Тебе нравится Рим? |
 
-**Passato prossimo с essere** (согласуется с тем, что нравится): *Il film mi è piaciuto. I film mi sono piaciuti. La pizza mi è piaciuta.*
+**Passato prossimo с essere** (согласуется с тем, что нравится): *Il film mi è piaciuto. I film mi sono piaciuti. La pizza mi è piaciuta.* — Фильм мне понравился. Фильмы мне понравились. Пицца мне понравилась.
 
-Чтобы сказать «я нравлюсь ему»: *Gli piaccio.* Для «люблю человека»: *Amo Maria / Voglio bene a Maria / Mi piace Maria* (последнее — «симпатична»). О любви к людям лучше *voler bene* и *amare*, чем *piacere*.
+«Я ему нравлюсь» — *Gli piaccio.* «Люблю человека» — *Amo Maria* (люблю Марию, романтически), *Voglio bene a Maria* (люблю как родного человека или друга), *Mi piace Maria* (Мария мне нравится). О любви к людям лучше *voler bene* и *amare*, чем *piacere*.
 
 ### Глаголы той же модели {level=A2}
 
@@ -1853,18 +1854,18 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **mancare** | *mi manca X* | *Mi manchi.* — Я скучаю по тебе. *Mi manca il tempo.* — Мне не хватает времени. |
 | **servire** | *mi serve X* | *Mi serve una penna.* — Мне нужна ручка. |
 | **bastare** | *mi basta X* | *Mi basta un euro.* — Мне хватит евро. |
-| **occorrere, bisognare** | *mi occorre X* | *Mi occorre una firma.* — Мне нужна подпись. |
+| **occorrere** | *mi occorre X* | *Mi occorre una firma.* — Мне нужна подпись. |
 | **sembrare, parere** | *mi sembra che…* | *Mi sembra strano.* — Мне кажется странным. |
-| **capitare, succedere** | *mi è capitato* | *Mi è capitato di perdere le chiavi.* — Со мной случилось потерять ключи. |
+| **capitare, succedere** | *mi è capitato* | *Mi è capitato di perdere le chiavi.* — Мне случалось терять ключи. |
 | **dispiacere** | *mi dispiace* | *Mi dispiace.* — Мне жаль. |
 | **interessare** | *mi interessa* | *Mi interessa l'arte.* — Меня интересует искусство. |
 | **importare** | *non mi importa* | *Non mi importa.* — Мне всё равно. |
 | **restare, rimanere** | *mi resta X* | *Mi restano due euro.* — У меня остаётся два евро. |
-| **andare** (с приложением) | *mi va* | *Ti va un caffè?* — Хочешь кофе? |
+| **andare** (хотеться) | *mi va* | *Ti va un caffè?* — Хочешь кофе? |
 
 ### Какие местоимения ставить {level=A2}
 
-Косвенное дополнение: *mi, ti, gli (ему), le (ей), ci, vi, gli (им)*. Ударные формы — *a me, a te, a lui, a lei, a noi, a voi, a loro* — ставятся для контраста или в начале: *A me piace, a te no.*
+Косвенное дополнение: *mi, ti, gli (ему), le (ей), ci, vi, gli (им)*. Ударные формы — *a me, a te, a lui, a lei, a noi, a voi, a loro* — ставятся для контраста или в начале: *A me piace, a te no.* — Мне нравится, а тебе нет.
 
 - *Gli piace il mare.* — Ему нравится море.
 - *Le piacciono i fiori.* — Ей нравятся цветы.
@@ -1873,13 +1874,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Двойные местоимения {level=B1}
 
-*Mi piace* + *mi* = ударное и безударное: *A me mi piace* — в разговорной речи встречается как усиление, но в стандарте избыточно.
+Ударное и безударное местоимение вместе — *A me mi piace* («мне-то нравится») — встречается в разговоре как усиление, но в стандартном языке избыточно.
 
 ### Ловушки {level=B1}
 
 - Русскоязычные говорят *Io piaccio il caffè* — неправильно. Правильно: *Mi piace il caffè.*
-- *Mi manchi* значит «мне тебя не хватает» (скучаю по тебе), а не «ты мне не хватаешь» в смысле «тебя не хватило».
-- *Mancare* + *a*: *Manco a te?* — Ты скучаешь по мне? *Mi manca la mamma.* — Я скучаю по маме.
+- *Mi manchi* — «я скучаю по тебе» (буквально «ты мне недостаёшь»). Подлежащее — тот, по кому скучают.
+- *Mancare* + *a*: *Ti manco?* — Ты скучаешь по мне? *Mi manca la mamma.* — Я скучаю по маме.
 
 ### Сравнение
 
@@ -1887,7 +1888,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | *mi piace* | me gusta | I like |
 | *mi manca* | me falta / echo de menos | I miss |
-| *mi serve* | me sirve / necesito | I need |
+| *mi serve* | me hace falta / necesito | I need |
 | *mi basta* | me basta | it is enough for me |
 
 Испанская модель *gustar* совпадает, но **mancare** значит «скучать» и «не хватать», а в испанском это два разных выражения (*echar de menos* и *faltar*).
@@ -1919,13 +1920,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Время | Пример |
 |---|---|
-| presente | *Mi piace. Mi piacciono.* |
-| passato prossimo | *Mi è piaciuto. Mi sono piaciuti.* |
-| imperfetto | *Mi piaceva.* |
-| futuro | *Mi piacerà.* |
+| presente | *Mi piace. Mi piacciono.* — Мне нравится (одно). Мне нравятся (многие). |
+| passato prossimo | *Mi è piaciuto. Mi sono piaciuti.* — Мне понравился. Мне понравились. |
+| imperfetto | *Mi piaceva.* — Мне нравилось. |
+| futuro | *Mi piacerà.* — Мне понравится. |
 | condizionale | *Mi piacerebbe.* — Мне бы понравилось / хотелось бы. |
-| congiuntivo | *Penso che ti piaccia.* |
-| imperativo | *Piaccia o no.* — Нравится или нет. |
+| congiuntivo | *Penso che ti piaccia.* — Думаю, тебе нравится. |
+| congiuntivo в обороте | *Ti piaccia o no.* — Нравится тебе это или нет. |
 
 ### Piacere с инфинитивом и существительным {level=A2}
 
@@ -1955,7 +1956,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 1. **Ошибка согласования:** *Mi piace i libri* → *Mi piacciono i libri.*
 2. **Использование *io* как подлежащего:** *Io piaccio il caffè* → *Mi piace il caffè.*
 3. **Забыть *a* в ударной форме:** *Me piace* → *A me piace.*
-4. **Путаница *piacere* / *piacere* (существительное):** *Piacere!* — «приятно познакомиться».
+4. **Глагол и существительное совпадают:** *il piacere* — удовольствие, *Piacere!* — «приятно познакомиться».
 5. **Использование *essere* в passato:** *Mi ha piaciuto* → *Mi è piaciuto.*
 
 ## 14. Возвратные, взаимные и «добавочные» глаголы {#возвратные}
@@ -1977,9 +1978,9 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | voi | **vi** lavate | вы моетесь |
 | loro | **si** lavano | они моются |
 
-В сложных временах всегда **essere**: *Mi sono lavato. Si è alzata tardi. Ci siamo visti.* Причастие согласуется с подлежащим.
+В сложных временах всегда **essere**: *Mi sono lavato. Si è alzata tardi. Ci siamo visti.* — Я помылся. Она встала поздно. Мы увиделись. Причастие согласуется с подлежащим.
 
-### Три типа si {level=B2}
+### Четыре типа si {level=B2}
 
 | Тип | Значение | Пример |
 |---|---|---|
@@ -2022,18 +2023,18 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *ricordarsi, dimenticarsi* | помнить, забывать |
 | *fermarsi, sedersi, avvicinarsi* | остановиться, сесть, приблизиться |
 
-### «Добавочные» возвратные местоимения (си для вкуса) {level=B2}
+### «Добавочные» возвратные местоимения (*si* «для себя») {level=B2}
 
 Многие глаголы получают лишнее *si* — «для себя». Оно ничего не меняет в смысле, но придаёт разговорный оттенок, подчёркивая **интерес, удовольствие, полный охват**.
 
 | Без *si* | С *si* | Оттенок |
 |---|---|---|
-| *Ho mangiato una pizza.* | *Mi sono mangiato una pizza.* | съел целую, с удовольствием |
-| *Ho bevuto un caffè.* | *Mi sono bevuto un caffè.* | выпил с удовольствием |
-| *Ho fatto una passeggiata.* | *Mi sono fatto una passeggiata.* | прогулялся в своё удовольствие |
-| *Ho letto un libro.* | *Mi sono letto un libro.* | прочитал от начала до конца |
-| *Ho comprato un'auto.* | *Mi sono comprato un'auto.* | купил себе |
-| *Ho preso un caffè.* | *Mi sono preso un caffè.* | взял себе кофе |
+| *Ho mangiato una pizza.* — Я съел пиццу. | *Mi sono mangiato una pizza.* — Я съел целую пиццу. | съел целую, с удовольствием |
+| *Ho bevuto un caffè.* — Я выпил кофе. | *Mi sono bevuto un caffè.* — Я выпил себе кофе. | выпил с удовольствием |
+| *Ho fatto una passeggiata.* — Я прогулялся. | *Mi sono fatto una passeggiata.* — Я прогулялся в своё удовольствие. | прогулялся в своё удовольствие |
+| *Ho letto un libro.* — Я прочитал книгу. | *Mi sono letto un libro.* — Я прочёл целую книгу. | прочитал от начала до конца |
+| *Ho comprato un'auto.* — Я купил машину. | *Mi sono comprato un'auto.* — Я купил себе машину. | купил себе |
+| *Ho preso un caffè.* — Я взял кофе. | *Mi sono preso un caffè.* — Я взял себе кофе. | взял себе кофе |
 
 Такое *si* возможно только с **прямым дополнением**: *Mi sono mangiato la torta* — норма; *Mi sono mangiato* без дополнения — нет. Само *mi* — дательный падеж «для себя». В русском похожее есть в «съел-таки», «себе» (*купил себе*).
 
@@ -2046,13 +2047,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *trovare* — находить | *trovarsi* — находиться |
 | *chiamare* — звать | *chiamarsi* — называться |
 | *fermare* — остановить | *fermarsi* — остановиться |
-| *accorgere* | *accorgersi* — заметить |
+| — (без *si* нет) | *accorgersi* — заметить |
 | *andare* — идти | *andarsene* — уходить |
-| *cavare* | *cavarsela* — справиться |
+| *cavare* — вынимать | *cavarsela* — справиться |
 
 ### Глаголы типа andarsene {level=B1}
 
-Сочетания с *ne*: *andarsene* — уйти; *starsene* — оставаться; *infischiarsene* — наплевать; *fregarsene* — наплевать (вульг.); *cavarsela* — выпутаться.
+Сочетания с *ne* и *la*: *andarsene* — уйти; *starsene* — оставаться, сидеть себе; *infischiarsene* — наплевать; *fregarsene* — плевать хотеть (грубо); *cavarsela* — выпутаться.
 
 - *Me ne vado.* — Я ухожу.
 - *Vattene!* — Уходи!
@@ -2061,7 +2062,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Порядок слов {level=B1}
 
-Местоимение стоит **перед спрягаемым глаголом** или **присоединяется к инфинитиву, герундию, причастию и императиву**: *Mi lavo. Devo lavarmi = Mi devo lavare. Lavandomi… Lavati!*
+Местоимение стоит **перед спрягаемым глаголом** или **присоединяется к инфинитиву, герундию, причастию и императиву**: *Mi lavo. Devo lavarmi = Mi devo lavare. Lavandomi… Lavati!* — Я моюсь. Мне надо помыться. Моясь… Помойся!
 
 ### Passato prossimo возвратных глаголов {level=A2}
 
@@ -2074,14 +2075,14 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Форма | Пример |
 |---|---|
-| presente | *Mi lavo. Ti lavi. Si lava.* |
-| passato prossimo | *Mi sono lavato. Ti sei lavato.* |
-| imperfetto | *Mi lavavo.* |
-| futuro | *Mi laverò.* |
-| imperativo | *Lavati! Si lavi! Laviamoci! Lavatevi!* |
-| infinito | *Devo lavarmi. Mi devo lavare.* |
-| gerundio | *Lavandomi, ho cantato.* |
-| congiuntivo | *Penso che si lavi.* |
+| presente | *Mi lavo. Ti lavi. Si lava.* — Я моюсь. Ты моешься. Он моется. |
+| passato prossimo | *Mi sono lavato. Ti sei lavato.* — Я помылся. Ты помылся. |
+| imperfetto | *Mi lavavo.* — Я мылся. |
+| futuro | *Mi laverò.* — Я помоюсь. |
+| imperativo | *Lavati! Si lavi! Laviamoci! Lavatevi!* — Помойся! Помойтесь (Вы)! Давайте помоемся! Помойтесь (вы)! |
+| infinito | *Devo lavarmi. Mi devo lavare.* — Мне надо помыться. |
+| gerundio | *Lavandomi, ho cantato.* — Моясь, я пел. |
+| congiuntivo | *Penso che si lavi.* — Думаю, он моется. |
 
 ### Возвратные глаголы: списки по темам {level=A2}
 
@@ -2113,18 +2114,18 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *addormentare* — усыпить | *addormentarsi* — заснуть |
 | *alzare* — поднять | *alzarsi* — встать |
 | *annoiare* — наскучить | *annoiarsi* — скучать |
-| *arrabbiare* | *arrabbiarsi* — рассердиться |
+| *far arrabbiare* — рассердить | *arrabbiarsi* — рассердиться |
 | *chiamare* — звать | *chiamarsi* — называться |
 | *dimenticare* — забыть | *dimenticarsi di* — забыть |
 | *divertire* — развлекать | *divertirsi* — веселиться |
 | *fermare* — остановить | *fermarsi* — остановиться |
 | *girare* — повернуть | *girarsi* — обернуться |
 | *incontrare* — встретить | *incontrarsi* — встретиться |
-| *innamorare* | *innamorarsi di* — влюбиться |
+| *far innamorare* — влюбить в себя | *innamorarsi di* — влюбиться |
 | *mettere* — положить | *mettersi* — надеть / приняться |
 | *ricordare* — напомнить | *ricordarsi di* — вспомнить |
 | *sentire* — слышать | *sentirsi* — чувствовать себя |
-| *sposare* — жениться на | *sposarsi* — пожениться |
+| *sposare* — жениться на, выйти замуж за | *sposarsi* — пожениться |
 | *svegliare* — разбудить | *svegliarsi* — проснуться |
 | *trovare* — найти | *trovarsi* — оказаться, находиться |
 | *vestire* — одеть | *vestirsi* — одеваться |
@@ -2133,8 +2134,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 1. Только с **прямым дополнением**: *Mi sono mangiato una pizza* (✓), *Mi sono mangiato* (✗).
 2. Только в **разговорной речи**, не в деловом письме.
-3. Вспомогательный — **essere**, причастие согласуется с подлежащим: *Maria si è mangiata una pizza.*
-4. Допустимо с глаголами потребления (*mangiare, bere, fumare, leggere*), покупки (*comprare, prendere*), нахождения (*godersi*), приобретения (*farsi*).
+3. Вспомогательный — **essere**, причастие согласуется с подлежащим: *Maria si è mangiata una pizza.* — Мария съела целую пиццу.
+4. Допустимо с глаголами потребления (*mangiare, bere, fumare, leggere*), покупки (*comprare, prendere*), удовольствия (*godersi*), а также *fare* (*farsi una doccia* — принять душ).
 
 | Фраза | Перевод |
 |---|---|
@@ -2151,7 +2152,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 2. **Использовать *avere*:** *Ho lavato* (кого-то) vs *Mi sono lavato* (сам).
 3. **Не согласовать причастие:** *Maria si è alzato* → *alzata.*
 4. **Путаница возвратного и взаимного:** *Ci vediamo* — «увидимся» / «видим друг друга».
-5. **Местоимение в императиве:** *Alzati! / Si alzi!*
+5. **Местоимение в императиве:** *Alzati! / Si alzi!* — Встань! / Встаньте!
 
 ## 15. «Стать»: diventare, farsi, venire, rimanere, andare {#стать}
 
@@ -2165,14 +2166,14 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | **diventare** | общий нейтральный «стать» (профессия, качество, состояние) | *È diventato medico.* — Он стал врачом. *Sono diventato triste.* — Мне стало грустно. |
 | **divenire** | книжный синоним | *Divenne re.* — Он стал королём. |
-| **farsi** | постепенно, по своей воле, часто о возрасте и характере | *Si è fatto tardi.* — Стало поздно. *Si è fatto grande.* — Он вырос. *Si è fatta bella.* — Она стала красивой. |
-| **venire** | в пассиве вместо essere | *La casa viene venduta.* — Дом продаётся. |
+| **farsi** | постепенно, по своей воле, часто о возрасте и характере | *Si è fatto tardi.* — Стало поздно. *Si è fatto grande.* — Он вырос. *Si è fatta bella.* — Она принарядилась. |
+| **venire** | в пассиве вместо essere | *La casa viene venduta.* — Дом продают. |
 | **andare** | в пассиве с оттенком долженствования | *Va fatto.* — Это нужно сделать. |
 | **rimanere / restare** | остаться в состоянии, «оказаться» | *Sono rimasto sorpreso.* — Я удивился. *Rimase vedova.* — Она осталась вдовой. |
 | **finire** | «оказаться» (неожиданно) | *Sono finito in ospedale.* — Я оказался в больнице. |
 | **ridursi** | «дойти до» | *Si è ridotto male.* — Он дошёл до плачевного состояния. |
 | **mettersi** | «приниматься» | *Mi sono messo a studiare.* — Я принялся учиться. |
-| **riuscire** | «получиться, оказаться» | *È riuscito simpatico.* — Он оказался симпатичным. |
+| **riuscire** | «получиться, оказаться» | *È riuscito simpatico a tutti.* — Он всем пришёлся по душе. |
 | **risultare** | «оказаться» (официально) | *Risulta che…* — Выходит, что… |
 | **tornare** | «снова стать» | *Sono tornato giovane.* — Я снова стал молодым. |
 
@@ -2213,7 +2214,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *si* безличное (человека подразумеваем) | единственное число | *Si mangia bene qui.* — Здесь хорошо едят. |
 | с прилагательным | мн. число | *Quando si è stanchi…* — Когда человек устал… |
 
-В **сложных временах** с si безличным — **essere** и мн. причастие: *Si è mangiato bene.* — Хорошо поели. *Si è arrivati tardi.* — Приехали поздно.
+В **сложных временах** с si безличным — всегда **essere**. Причастие: у глаголов, которые сами берут *avere*, оно не меняется (*Si è mangiato bene.* — Хорошо поели.); у глаголов с *essere* стоит во мн. числе (*Si è arrivati tardi.* — Приехали поздно.).
 
 ### Безличные глаголы {level=A2}
 
@@ -2229,7 +2230,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 **Потренироваться:** собрать фразу из слов — [drills.f-y.name/it/ordinare](https://drills.f-y.name/it/ordinare).
 :::
 
-Нейтральный порядок — SVO: *Anna mangia la mela.* В разговоре часто переставляют для выделения.
+Нейтральный порядок — SVO (подлежащее — глагол — дополнение): *Anna mangia la mela.* — Анна ест яблоко. В разговоре часто переставляют для выделения.
 
 **Дислокация (dislocazione)**: вынесение дополнения вперёд или назад с дублирующим местоимением.
 
@@ -2259,10 +2260,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Глагол | Когда | Пример |
 |---|---|---|
-| **essere** | личность, происхождение, профессия, свойство, время, цена | *Sono russo. È tardi. È facile.* |
-| **stare** | состояние здоровья, положение в процессе, местонахождение (временное) | *Come stai? Sto bene. Sta a casa. Sto leggendo.* |
+| **essere** | личность, происхождение, профессия, свойство, время, цена | *Sono russo. È tardi. È facile.* — Я русский. Поздно. Это легко. |
+| **stare** | состояние здоровья, положение в процессе, местонахождение (временное) | *Come stai? Sto bene. Sta a casa. Sto leggendo.* — Как дела? Хорошо. Он дома. Я читаю. |
 
-*Stare* не используется как «быть» в общем смысле; для места постоянного чаще *essere*: *Roma è in Italia.* Но *Come sta Anna? — Sta bene.* — Как Анна? — Хорошо.
+*Stare* не используется как «быть» в общем смысле; для места постоянного чаще *essere*: *Roma è in Italia.* — Рим находится в Италии. Но *Come sta Anna? — Sta bene.* — Как Анна? — Хорошо.
 
 ### Passive: примеры по временам {level=B2}
 
@@ -2273,25 +2274,25 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | imperfetto | *La casa era costruita.* | Дом был построен (состояние). |
 | futuro | *La casa sarà costruita.* | Дом будет построен. |
 | condizionale | *La casa sarebbe costruita.* | Дом бы построили. |
-| congiuntivo | *Penso che sia venduta.* | Думаю, продан. |
+| congiuntivo | *Penso che sia venduta.* | Думаю, он продан. |
 
 ### Venire и andare в пассиве {level=B2}
 
 | Конструкция | Значение | Пример |
 |---|---|---|
-| **venire + participio** | действие, процесс | *La porta viene chiusa alle otto.* |
+| **venire + participio** | действие, процесс | *La porta viene chiusa alle otto.* — Дверь закрывают в восемь. |
 | **andare + participio** | необходимость | *La lettera va spedita.* — Письмо нужно отправить. |
-| **andare** + потеря | потерян | *Il libro è andato perduto.* |
+| **andare** + потеря | потерян | *Il libro è andato perduto.* — Книга потерялась. |
 
 ### Si passivante и si impersonale: различия {level=B2}
 
 | Тип | Структура | Пример | Согласование |
 |---|---|---|---|
-| **si passivante** | si + 3 л. + существительное | *Si vendono case.* | глагол согласуется с существительным |
-| **si impersonale** | si + 3 л. ед. | *Si mangia bene.* | глагол в ед. числе |
-| **si impersonale + прил.** | si + essere + прил. мн. | *Si è stanchi.* | прилагательное мн. |
-| **si impersonale + сложное время** | si + essere + part. мн. | *Si è mangiato.* | essere + мн. причастие |
-| **si passivante + сложное** | si + è / sono + part. | *Si sono vendute le case.* | согласуется с сущ. |
+| **si passivante** | si + 3 л. + существительное | *Si vendono case.* — Продаются дома. | глагол согласуется с существительным |
+| **si impersonale** | si + 3 л. ед. | *Si mangia bene.* — Здесь хорошо едят. | глагол в ед. числе |
+| **si impersonale + прил.** | si + essere + прил. мн. | *Si è stanchi.* — Чувствуешь усталость. | прилагательное мн. |
+| **si impersonale + сложное время** | si + è + part. | *Si è mangiato bene. Si è partiti presto.* — Хорошо поели. Выехали рано. | глаголы с *avere* — причастие на *-o*; глаголы с *essere* — мн. число |
+| **si passivante + сложное** | si + è / sono + part. | *Si sono vendute le case.* — Дома продали. | согласуется с сущ. |
 
 ### Безличные формы с si и местоимениями {level=B2}
 
@@ -2311,8 +2312,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Левая | *Объект, местоимение + глагол* | *Il libro, l'ho letto.* | Книгу я прочитал. |
 | Левая (косв.) | *A + сущ., gli / le + глагол* | *A Maria le ho scritto.* | Марии я написал. |
 | Правая | *Местоимение + глагол, объект* | *L'ho letto, il libro.* | Я его прочитал, эту книгу. |
-| С *ne* | *Di vino, ne bevo tanto.* | Вина я пью много. |
-| С *ci* | *A Roma, ci vado domani.* | В Рим я еду завтра. |
+| С *ne* | *Di + сущ., ne + глагол* | *Di vino, ne bevo tanto.* | Вина я пью много. |
+| С *ci* | *A + место, ci + глагол* | *A Roma, ci vado domani.* | В Рим я еду завтра. |
 
 Дислокация — норма разговорной речи. Русскому порядок слов знаком («Книгу я прочитал»), поэтому такие фразы легко строить по аналогии.
 
@@ -2322,23 +2323,23 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | *È… che* | *È Maria che ha chiamato.* | Это Мария позвонила. |
 | *Sono io che…* | *Sono io che pago.* | Это я плачу. |
-| *È con te che voglio parlare.* | | Именно с тобой я хочу поговорить. |
-| *Quello che* | *Quello che voglio è pace.* | Чего я хочу — это покоя. |
+| *È* + предлог… *che* | *È con te che voglio parlare.* | Именно с тобой я хочу поговорить. |
+| *Quello che* | *Quello che voglio è un po' di pace.* | Чего я хочу — так это немного покоя. |
 
 ### Порядок слов в вопросе и отрицании {level=A2}
 
-- Вопрос: порядок прямой, меняется интонация: *Vieni domani?*
-- Отрицание: *non* перед глаголом: *Non vengo.* В сложных временах — *non ho mangiato.* *Non* перед местоимением: *Non lo vedo.*
-- Усиление: *Non ho mai visto.* *Non ho visto nessuno.* *Non… niente.*
+- Вопрос: порядок прямой, меняется интонация: *Vieni domani?* — Придёшь завтра?
+- Отрицание: *non* перед глаголом: *Non vengo.* — Я не приду. В сложных временах — перед вспомогательным: *Non ho mangiato.* — Я не ел. *Non* перед местоимением: *Non lo vedo.* — Я его не вижу.
+- Двойное отрицание: *Non l'ho mai visto.* — Я никогда его не видел. *Non ho visto nessuno.* — Я никого не видел. *Non capisco niente.* — Ничего не понимаю.
 
 ### Положение наречий {level=B1}
 
 | Наречие | Положение | Пример |
 |---|---|---|
-| *già, mai, sempre, ancora* | между вспомогательным и причастием | *Ho già mangiato. Non ho mai visto.* |
-| *bene, male* | после причастия | *Ho dormito bene.* |
-| *molto, poco* | перед прилагательным | *È molto bello.* |
-| *forse, certo* | в начале | *Forse viene.* |
+| *già, mai, sempre, ancora* | между вспомогательным и причастием | *Ho già mangiato. Non l'ho mai visto.* — Я уже поел. Я никогда его не видел. |
+| *bene, male* | после причастия | *Ho dormito bene.* — Я хорошо спал. |
+| *molto, poco* | перед прилагательным | *È molto bello.* — Это очень красиво. |
+| *forse, certo* | в начале | *Forse viene.* — Может быть, он придёт. |
 
 ## 17. Похожие глаголы (1): движение и встречи {#похожие-глаголы}
 
@@ -2361,8 +2362,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | **portare** | нести, принести, носить, везти | *Porto il libro.* — Я несу книгу. *Porta gli occhiali.* — Он носит очки. |
 | **prendere** | взять, брать | *Prendo il treno.* — Еду на поезде. *Prendo un caffè.* — Выпью кофе. |
-| **portare via** | унести | *Hanno portato via la macchina.* |
-| **riportare** | вернуть | *Riporto il libro domani.* |
+| **portare via** | унести | *Hanno portato via la macchina.* — Машину увезли. |
+| **riportare** | вернуть | *Riporto il libro domani.* — Верну книгу завтра. |
 
 ### Uscire, partire, lasciare {level=A2}
 
@@ -2373,7 +2374,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **lasciare** | оставить | *Ho lasciato le chiavi.* — Я оставил ключи. *Lasciami in pace!* — Оставь меня в покое. |
 | **andarsene** | уходить | *Me ne vado.* — Я ухожу. |
 
-### Tornare, ritornare, rientrare, ritornare {level=A2}
+### Tornare, ritornare, rientrare, restituire {level=A2}
 
 *Tornare* — вернуться (общий). *Ritornare* — вернуться (оттенок более формальный). *Rientrare* — вернуться внутрь или домой. *Restituire / rendere* — возвращать вещь.
 
@@ -2388,7 +2389,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **restare / rimanere** | оставаться | *Resto a casa.* — Остаюсь дома. |
 | **stare** | находиться, состояние | *Sto a Milano.* — Я живу / нахожусь в Милане. |
 | **abitare, vivere** | жить | *Abito a Roma.* — Живу в Риме. |
-| **soggiornare** | проживать временно | *Soggiornano in albergo.* |
+| **soggiornare** | проживать временно | *Soggiornano in albergo.* — Они живут в гостинице. |
 
 ### Incontrare, trovare, conoscere, vedere {level=B1}
 
@@ -2403,36 +2404,36 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Entrare, arrivare, raggiungere {level=B1}
 
-*Entrare in / a*, *arrivare a / in*, *raggiungere* (достичь). *Entro in casa. Arrivo a Roma. Raggiungo la meta.*
+*Entrare in / a*, *arrivare a / in*, *raggiungere* (достичь). *Entro in casa. Arrivo a Roma. Raggiungo la meta.* — Вхожу в дом. Приезжаю в Рим. Достигаю цели.
 
 ### Больше пар {level=B1}
 
 | Пара | Различие | Пример |
 |---|---|---|
-| **andare / venire** | от / к говорящему | *Vado da Maria. / Vieni da me.* |
-| **portare / prendere** | принести / взять | *Porta il libro. / Prendi il libro.* |
-| **portare / accompagnare** | нести / сопровождать | *Ti accompagno a casa.* |
-| **uscire / partire** | выходить / уезжать | *Esco di casa. / Parto per Roma.* |
-| **arrivare / giungere** | приходить / прибывать (книжн.) | *Arrivo alle otto.* |
-| **entrare / salire** | войти / подняться | *Entro in casa. / Salgo in treno.* |
-| **scendere / cadere** | сойти / упасть | *Scendo dal treno.* |
-| **seguire / inseguire** | следовать / преследовать | *Seguo il corso.* |
-| **trovare / cercare** | найти / искать | *Cerco le chiavi. / Le ho trovate.* |
-| **perdere / smarrire** | потерять | *Ho perso le chiavi.* |
-| **dimenticare / dimenticarsi** | забыть | *Ho dimenticato il libro. / Mi sono dimenticato di chiamare.* |
-| **lasciare / lasciarsi** | оставить / расстаться | *Ho lasciato le chiavi. / Si sono lasciati.* |
-| **muoversi / spostarsi** | двигаться / перемещаться | *Mi muovo.* |
+| **andare / venire** | от / к говорящему | *Vado da Maria. / Vieni da me.* — Иду к Марии. / Приходи ко мне. |
+| **portare / prendere** | принести / взять | *Porta il libro. / Prendi il libro.* — Принеси книгу. / Возьми книгу. |
+| **portare / accompagnare** | нести / сопровождать | *Ti accompagno a casa.* — Я провожу тебя домой. |
+| **uscire / partire** | выходить / уезжать | *Esco di casa. / Parto per Roma.* — Выхожу из дома. / Уезжаю в Рим. |
+| **arrivare / giungere** | приходить / прибывать (книжн.) | *Arrivo alle otto.* — Приеду в восемь. |
+| **entrare / salire** | войти / подняться | *Entro in casa. / Salgo in treno.* — Вхожу в дом. / Сажусь в поезд. |
+| **scendere / cadere** | сойти / упасть | *Scendo dal treno.* — Схожу с поезда. |
+| **seguire / inseguire** | следовать / преследовать | *Seguo il corso.* — Я хожу на курс. |
+| **trovare / cercare** | найти / искать | *Cerco le chiavi. / Le ho trovate.* — Ищу ключи. / Я их нашёл. |
+| **perdere / smarrire** | потерять | *Ho perso le chiavi.* — Я потерял ключи. |
+| **dimenticare / dimenticarsi** | забыть | *Ho dimenticato il libro. / Mi sono dimenticato di chiamare.* — Я забыл книгу. / Я забыл позвонить. |
+| **lasciare / lasciarsi** | оставить / расстаться | *Ho lasciato le chiavi. / Si sono lasciati.* — Я оставил ключи. / Они расстались. |
+| **muoversi / spostarsi** | двигаться / перемещаться | *Mi muovo.* — Я двигаюсь. |
 
 ### Время и место: *stare, essere, trovarsi* {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
-| **essere** | находиться (общее) | *Sono a Roma.* |
-| **stare** | пребывать, жить временно | *Sto a Roma per due mesi.* |
-| **trovarsi** | оказаться, находиться | *Mi trovo a Roma.* |
-| **abitare** | жить (постоянно) | *Abito a Roma.* |
-| **vivere** | жить | *Vivo a Roma.* |
-| **risiedere** | проживать (официально) | *Risiedo a Roma.* |
+| **essere** | находиться (общее) | *Sono a Roma.* — Я в Риме. |
+| **stare** | пребывать, жить временно | *Sto a Roma per due mesi.* — Я в Риме на два месяца. |
+| **trovarsi** | оказаться, находиться | *Mi trovo a Roma.* — Я нахожусь в Риме. |
+| **abitare** | жить (постоянно) | *Abito a Roma.* — Я живу в Риме. |
+| **vivere** | жить | *Vivo a Roma.* — Я живу в Риме. |
+| **risiedere** | проживать (официально) | *Risiedo a Roma.* — Я проживаю в Риме. |
 
 ### Идти и ехать {level=A2}
 
@@ -2451,7 +2452,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Заходить, заглядывать {level=B1}
 
-*Passare da* — зайти к: *Passo da te domani.* *Fare un salto* — заскочить. *Fare un giro* — прогуляться. *Venire a trovare* — навестить: *Vieni a trovarmi.*
+*Passare da* — зайти к: *Passo da te domani.* — Зайду к тебе завтра. *Fare un salto* — заскочить. *Fare un giro* — прогуляться. *Venire a trovare* — навестить: *Vieni a trovarmi.* — Приходи ко мне в гости.
 
 ## 18. Похожие глаголы (2): речь, знание, восприятие {#похожие-глаголы-2}
 
@@ -2489,7 +2490,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Сохранить.** *risparmiare acqua* — экономить воду. *salvare una vita* — спасти жизнь. *salvare un file* — сохранить файл.
 
-**Нехватка и избыток.** *Manca una sedia.* — не хватает одного стула. *C’è una sedia di troppo.* — один стул лишний.
+**Нехватка и избыток.** *Manca una sedia.* — Не хватает одного стула. *C’è una sedia di troppo.* — Один стул лишний.
 
 ### Dire, parlare, raccontare {level=A2}
 
@@ -2507,7 +2508,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Глагол | Значение | Пример |
 |---|---|---|
 | **sapere** | знать факт, уметь | *So che è tardi. So nuotare.* — Я знаю, что поздно. Умею плавать. |
-| **conoscere** | знать человека, место, быть знакомым | *Conosco Marco. Conosco Roma.* |
+| **conoscere** | знать человека, место, быть знакомым | *Conosco Marco. Conosco Roma.* — Я знаком с Марко. Я знаю Рим. |
 
 Правило: **sapere + что / как**; **conoscere + кого / что (объект)**.
 
@@ -2517,33 +2518,33 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | **guardare** | смотреть (намеренно) | *Guardo la TV.* — Смотрю телевизор. |
 | **vedere** | видеть | *Vedo una luce.* — Вижу свет. |
-| **osservare** | наблюдать | *Osserva le stelle.* |
+| **osservare** | наблюдать | *Osserva le stelle.* — Он наблюдает за звёздами. |
 
 ### Ascoltare, sentire {level=A2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
 | **ascoltare** | слушать (намеренно) | *Ascolto la musica.* — Слушаю музыку. |
-| **sentire** | слышать, чувствовать | *Sento un rumore. Sento freddo.* |
+| **sentire** | слышать, чувствовать | *Sento un rumore. Sento freddo.* — Я слышу шум. Мне холодно. |
 
 ### Pensare, credere {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
 | **pensare a** | думать о | *Penso a te.* — Думаю о тебе. |
-| **pensare di** | собираться | *Penso di partire.* |
-| **pensare che** | полагать | *Penso che sia vero.* |
-| **credere a / in** | верить | *Credo a Maria. Credo in Dio.* |
-| **credere che** | полагать | *Credo che sia tardi.* |
+| **pensare di** | собираться | *Penso di partire.* — Думаю уехать. |
+| **pensare che** | полагать | *Penso che sia vero.* — Думаю, это правда. |
+| **credere a / in** | верить | *Credo a Maria. Credo in Dio.* — Я верю Марии. Я верю в Бога. |
+| **credere che** | полагать | *Credo che sia tardi.* — Думаю, уже поздно. |
 
 ### Mettere, porre, posare {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
-| **mettere** | класть, надевать | *Metto il libro sul tavolo. Metto il cappotto.* |
-| **porre** | помещать (книжно), ставить (вопрос) | *Pongo una domanda.* |
-| **posare** | класть бережно | *Posa il bicchiere.* |
-| **mettersi** | надеть | *Mi metto la giacca.* |
+| **mettere** | класть, надевать | *Metto il libro sul tavolo. Metto il cappotto.* — Кладу книгу на стол. Надеваю пальто. |
+| **porre** | помещать (книжно), ставить (вопрос) | *Pongo una domanda.* — Задаю вопрос. |
+| **posare** | класть бережно | *Posa il bicchiere.* — Поставь стакан. |
+| **mettersi** | надеть | *Mi metto la giacca.* — Надеваю куртку. |
 
 ### Lasciare, abbandonare {level=B2}
 
@@ -2551,41 +2552,41 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Chiedere, domandare {level=B1}
 
-*Chiedere* и *domandare* синонимы для «спросить»; **chiedere** также значит «просить»: *Chiedo un favore.* *Domandare* только «спросить»: *Domando perché.*
+*Chiedere* и *domandare* синонимы для «спросить»; **chiedere** также значит «просить»: *Chiedo un favore.* — Прошу об одолжении. *Domandare* — обычно только «спросить»: *Domando perché.* — Я спрашиваю почему.
 
 ### Больше пар по речи и знанию {level=B1}
 
 | Пара | Различие | Пример |
 |---|---|---|
-| **dire / raccontare** | сказать / рассказать | *Dimmi la verità. Raccontami una storia.* |
-| **parlare / discutere** | говорить / обсуждать | *Parliamo del lavoro. Discutiamo il piano.* |
-| **chiedere / pregare** | спросить, попросить / умолять | *Chiedo un favore. Ti prego.* |
-| **rispondere / replicare** | ответить / возразить | *Rispondo al telefono.* |
-| **spiegare / illustrare** | объяснить / проиллюстрировать | *Ti spiego.* |
-| **ripetere / ridire** | повторить | *Ripeti, per favore.* |
-| **sapere / conoscere** | знать факт / быть знакомым | *So che… Conosco Anna.* |
-| **capire / comprendere** | понимать | *Capisco.* |
-| **imparare / studiare** | научиться / учить | *Imparo l'italiano. Studio.* |
-| **insegnare / imparare** | преподавать / учиться | *Insegno italiano. Imparo l'italiano.* |
-| **ricordare / ricordarsi** | напоминать, помнить / вспомнить | *Ricordo bene. Mi ricordo di te.* |
-| **pensare / riflettere** | думать / размышлять | *Penso a te. Rifletto.* |
-| **credere / ritenere** | верить, полагать | *Credo che… Ritengo che…* |
-| **aspettare / attendere** | ждать | *Aspetto il treno.* |
+| **dire / raccontare** | сказать / рассказать | *Dimmi la verità. Raccontami una storia.* — Скажи мне правду. Расскажи мне историю. |
+| **parlare / discutere** | говорить / обсуждать | *Parliamo del lavoro. Discutiamo il piano.* — Говорим о работе. Обсуждаем план. |
+| **chiedere / pregare** | спросить, попросить / умолять | *Chiedo un favore. Ti prego.* — Прошу об одолжении. Умоляю тебя. |
+| **rispondere / replicare** | ответить / возразить | *Rispondo al telefono.* — Отвечаю на звонок. |
+| **spiegare / illustrare** | объяснить / проиллюстрировать | *Ti spiego.* — Я тебе объясню. |
+| **ripetere / ridire** | повторить | *Ripeti, per favore.* — Повтори, пожалуйста. |
+| **sapere / conoscere** | знать факт / быть знакомым | *So che… Conosco Anna.* — Я знаю, что… Я знаю Анну. |
+| **capire / comprendere** | понимать | *Capisco.* — Понимаю. |
+| **imparare / studiare** | научиться / учить | *Imparo l'italiano. Studio.* — Учу итальянский. Занимаюсь. |
+| **insegnare / imparare** | преподавать / учиться | *Insegno italiano. Imparo l'italiano.* — Преподаю итальянский. Учу итальянский. |
+| **ricordare / ricordarsi** | напоминать, помнить / вспомнить | *Ricordo bene. Mi ricordo di te.* — Хорошо помню. Я помню о тебе. |
+| **pensare / riflettere** | думать / размышлять | *Penso a te. Rifletto.* — Думаю о тебе. Размышляю. |
+| **credere / ritenere** | верить, полагать | *Credo che… Ritengo che…* — Думаю, что… Полагаю, что… |
+| **aspettare / attendere** | ждать | *Aspetto il treno.* — Жду поезд. |
 
 ### Восприятие {level=B1}
 
 | Глагол | Значение | Пример |
 |---|---|---|
-| **guardare** | смотреть (намеренно) | *Guardo la TV.* |
-| **vedere** | видеть | *Non vedo niente.* |
-| **osservare** | наблюдать | *Osservo gli uccelli.* |
-| **ascoltare** | слушать | *Ascolto la radio.* |
-| **sentire** | слышать, чувствовать | *Sento un rumore. Sento freddo.* |
-| **udire** | слышать (книжн.) | *Udii un suono.* |
-| **toccare** | трогать | *Non toccare!* |
-| **assaggiare** | пробовать на вкус | *Assaggia!* |
-| **annusare** | нюхать | *Annusa i fiori.* |
-| **sembrare, parere** | казаться | *Mi sembra bello.* |
+| **guardare** | смотреть (намеренно) | *Guardo la TV.* — Смотрю телевизор. |
+| **vedere** | видеть | *Non vedo niente.* — Ничего не вижу. |
+| **osservare** | наблюдать | *Osservo gli uccelli.* — Наблюдаю за птицами. |
+| **ascoltare** | слушать | *Ascolto la radio.* — Слушаю радио. |
+| **sentire** | слышать, чувствовать | *Sento un rumore. Sento freddo.* — Я слышу шум. Мне холодно. |
+| **udire** | слышать (книжн.) | *Udii un suono.* — Я услышал звук. |
+| **toccare** | трогать | *Non toccare!* — Не трогай! |
+| **assaggiare** | пробовать на вкус | *Assaggia!* — Попробуй! |
+| **annusare** | нюхать | *Annusa i fiori.* — Он нюхает цветы. |
+| **sembrare, parere** | казаться | *Mi sembra bello.* — По-моему, красиво. |
 
 ### Предметы и действия {level=B1}
 
@@ -2637,10 +2638,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **-o** | мужской | *libro, gatto, ragazzo* |
 | **-a** | женский | *casa, ragazza, penna* |
 | **-e** | и тот и другой, запоминается | *il padre, la madre, il fiore, la notte, il mare, la chiave* |
-| **-ista, -cida, -ita** | оба рода (по полу) | *il / la turista, l'artista, il collega* |
+| **-ista, -cida** и некоторые другие на **-a** | оба рода (по полу) | *il / la turista, l'artista, il / la collega* |
 | Греческие на **-ma** | мужской | *il problema, il sistema, il programma, il tema* |
 
-**Нет совпадения с русским:** *il sole* (м.) — «солнце» (ср.); *la luna* (ж.) — «луна» (ж.); *il mare* (м.) — «море» (ср.); *la mano* (ж.) — «рука» (ж.); *il latte* (м.) — «молоко» (ср.); *la sera* (ж.) — «вечер» (м.); *il giorno* (м.) — «день» (м.); *l'albero* (м.) — «дерево» (ср.); *la finestra* (ж.) — «окно» (ср.).
+**Нет совпадения с русским:** *il sole* (м.) — «солнце» (ср.); *il mare* (м.) — «море» (ср.); *il latte* (м.) — «молоко» (ср.); *la sera* (ж.) — «вечер» (м.); *l'albero* (м.) — «дерево» (ср.); *la finestra* (ж.) — «окно» (ср.).
 
 ### Женский род профессий {level=A2}
 
@@ -2670,7 +2671,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Правило | Пример |
 |---|---|
-| **-co → -chi**, если ударение на предпоследнем слоге | *il gioco → i giochi; il fuoco → i fuochi; il lago → i laghi* |
+| **-co → -chi**, **-go → -ghi**, если ударение на предпоследнем слоге | *il gioco → i giochi; il fuoco → i fuochi; il lago → i laghi* |
 | **-co → -ci**, если ударение на третьем от конца | *il medico → i medici; il simpatico → i simpatici* |
 | Исключения | *amico → amici; nemico → nemici; greco → greci* |
 | **-ca → -che**, **-ga → -ghe** | *amica → amiche; riga → righe* |
@@ -2689,8 +2690,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Особенность | Примеры |
 |---|---|
-| Только мн. число | *le forbici* (ножницы), *i pantaloni* (брюки), *gli occhiali* (очки), *le vacanze* (каникулы), *gli spaghetti* |
-| Только ед. число | *il latte, la fame, la gente, il sangue, la pasta* |
+| Обычно только мн. число | *le forbici* (ножницы), *i pantaloni* (брюки), *gli occhiali* (очки), *le ferie* (отпуск), *gli spaghetti* (спагетти) |
+| Обычно только ед. число | *il latte, la fame, la sete, la gente, il sangue* — молоко, голод, жажда, люди, кровь |
 | Слова иного происхождения без изменения | *lo sport → gli sport; il computer → i computer; il bar → i bar* |
 | Сокращённые | *la foto → le foto; la moto → le moto; l'auto → le auto; il cinema → i cinema* |
 
@@ -2704,11 +2705,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | на **-e** | grande | grande | grandi | grandi |
 | на **-ista** | ottimista | ottimista | ottimisti | ottimiste |
 
-*Un ragazzo alto, una ragazza alta, ragazzi alti, ragazze alte; una casa grande, case grandi.*
+*Un ragazzo alto, una ragazza alta, ragazzi alti, ragazze alte; una casa grande, case grandi.* — Высокий парень, высокая девушка, высокие парни, высокие девушки; большой дом, большие дома.
 
-Если прилагательное относится к существительным разного рода, оно ставится в мужском роде мн. числа: *Anna e Paolo sono stanchi.*
+Если прилагательное относится к существительным разного рода, оно ставится в мужском роде мн. числа: *Anna e Paolo sono stanchi.* — Анна и Паоло устали.
 
-Цвета, которые не изменяются: *rosa, viola, blu, beige, marrone* (иногда *marroni*): *gonne rosa, giacche blu.*
+Цвета, которые не изменяются: *rosa, viola, blu, beige, marrone* (иногда *marroni*): *gonne rosa, giacche blu* — розовые юбки, синие куртки.
 
 ### Сравнение
 
@@ -2718,7 +2719,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Тема | Правило | Пример |
 |---|---|---|
-| Профессии на *-sore* | *-ssa* | *professore → professoressa* |
+| Профессии на *-sore* | *-essa* | *professore → professoressa* |
 | Профессии на *-tore* | *-trice* | *attore → attrice, scrittore → scrittrice* |
 | Профессии на *-e* | меняют артикль | *il cantante / la cantante* |
 | Профессии на *-o* | *-a* | *il maestro → la maestra* |
@@ -2726,8 +2727,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Названия деревьев | чаще м.р., плоды — ж.р. | *il melo / la mela, il pero / la pera* |
 | Названия языков | м.р. | *l'italiano, il russo* |
 | Названия дней | м.р. (кроме *domenica*) | *il lunedì, la domenica* |
-| Названия месяцев | м.р. | *il maggio* |
-| Аббревиатуры | по основному слову | *la RAI (la radio), il PIL (prodotto)* |
+| Названия месяцев | м.р.; обычно без артикля | *un maggio piovoso* — дождливый май |
+| Аббревиатуры | по основному слову | *la RAI (la radiotelevisione), il PIL (il prodotto interno lordo)* — итальянская телерадиокомпания, ВВП |
 
 ### Слова с разным значением в м.р. и ж.р. {level=B1}
 
@@ -2750,15 +2751,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *il sale* (м.) | соль (ж.) |
 | *il latte* (м.) | молоко (ср.) |
 | *il mare* (м.) | море (ср.) |
-| *il fiore* (м.) | цветок (м.) |
 | *la sera* (ж.) | вечер (м.) |
-| *la sete* (ж.) | жажда (ж.) |
 | *il sangue* (м.) | кровь (ж.) |
-| *il fuoco* (м.) | огонь (м.) |
 | *il cuore* (м.) | сердце (ср.) |
 | *il problema* (м.) | проблема (ж.) |
 | *il nome* (м.) | имя (ср.) |
-| *la notte* (ж.) | ночь (ж.) |
 | *la fine* (ж.) | конец (м.) |
 
 ### Множественное число: сложные случаи {level=B1}
@@ -2779,7 +2776,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **сокращённые** | не меняются | *la foto → le foto, la moto → le moto* |
 | **окончание ударное** | не меняются | *la città → le città, il caffè → i caffè* |
 | **-i** и **-ie** | не меняются | *la crisi → le crisi, la specie → le specie* |
-| **составные** | меняется второе слово | *il capostazione → i capistazione, la ferrovia → le ferrovie* |
+| **составные** | по-разному, проверяйте по словарю | *il capostazione → i capistazione* (первая часть), *la ferrovia → le ferrovie* (вторая) |
 
 ### Неправильные множественные {level=B1}
 
@@ -2803,7 +2800,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **-e / -i** | *grande, grandi* |
 | **-ista** | *ottimista, ottimisti, ottimiste* |
 | **-co / -chi / -ci** | *ricco, ricchi, simpatico, simpatici* |
-| **-io / -ii** | *vario, vari* |
+| **-io / -i** | *vario, vari* |
 | **неизменяемые** | *blu, rosa, viola, beige, marrone, pari, dispari* |
 | **составные цвета** | *verde chiaro, blu scuro* — не меняются |
 | **-ore / -trice** | *lavoratore / lavoratrice* |
@@ -2811,10 +2808,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 ### Ловушки {level=B1}
 
 1. **Род по окончанию:** *il problema, il sistema* (м.р. на *-a*).
-2. **Забыть плюрал на -a:** *le braccia, le uova, le dita.*
+2. **Забыть множественное число на *-a*:** *le braccia, le uova, le dita.* — руки, яйца, пальцы.
 3. **Согласование прилагательного:** *una ragazza bello* → *bella.*
-4. **Ошибка с *-co, -go*:** *amici, ma* *medici, laghi.*
-5. **Использовать *i* для женского:** *le case, не le casi.*
+4. **Ошибка с *-co, -go*:** *amici, medici* (друзья, врачи), но *fuochi, laghi* (огни, озёра).
+5. **Ставить *-i* вместо *-e* в женском роде:** *le casi* → *le case.*
 
 ## 20. Артикли: il / lo / la / l' / un / uno или без артикля? {#артикли}
 
@@ -2828,7 +2825,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|---|---|
 | Согласная | **il** libro | **i** libri | **la** casa | **le** case |
 | Гласная | **l'**amico | **gli** amici | **l'**amica | **le** amiche |
-| *s* + согласная, *z*, *gn*, *ps*, *pn*, *x*, *y*, *i* + гласная | **lo** studente | **gli** studenti | — | — |
+| *s* + согласная, *z*, *gn*, *ps*, *pn*, *x*, *y*, *i* + гласная | **lo** studente | **gli** studenti | **la** studentessa | **le** studentesse |
 
 - *il ragazzo, i ragazzi, lo zaino, gli zaini, l'uomo, gli uomini*
 - *la ragazza, le ragazze, l'amica, le amiche*
@@ -2839,7 +2836,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | Согласная | **un** libro | **una** casa |
 | Гласная | **un** amico | **un'**amica |
-| *s* + согласная, *z*, *gn*, *ps*, *pn*, *x*, *y* | **uno** studente | — |
+| *s* + согласная, *z*, *gn*, *ps*, *pn*, *x*, *y* | **uno** studente | **una** studentessa |
 
 Множественного числа у неопределённого артикля нет; вместо него используют **партитив** (*dei libri*) или не ставят ничего.
 
@@ -2849,13 +2846,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | Обобщение | определённый | *L'amore è bello.* — Любовь прекрасна. *I gatti dormono molto.* — Кошки много спят. |
 | Страна, река, гора | определённый | *l'Italia, la Russia, il Po, le Alpi* |
-| Язык | определённый после *il*, без после *parlare* | *Studio l'italiano. Parlo italiano.* |
+| Язык | определённый; после *parlare* обычно без артикля | *Studio l'italiano. Parlo italiano.* — Я учу итальянский. Я говорю по-итальянски. |
 | Время дня, дни недели (привычка) | определённый | *Il lunedì vado in palestra.* — По понедельникам хожу в зал. |
 | Дата | определённый | *Il 5 maggio.* — Пятого мая. |
-| Части тела, одежда | определённый | *Mi lavo le mani. Ho mal di testa.* |
+| Части тела, одежда | определённый | *Mi lavo le mani. Ho mal di testa.* — Мою руки. У меня болит голова. |
 | Притяжательные с неродственным именем | определённый | *Il mio libro, la tua casa* |
 | Названия с титулами | определённый | *il dottor Rossi, la professoressa Bianchi* |
-| Фамилии (разг.) | определённый | *La Bianchi è venuta.* |
+| Фамилии (разг.) | определённый | *La Bianchi è venuta.* — Бьянки (она) пришла. |
 
 ### Когда артикля нет {level=A2}
 
@@ -2864,11 +2861,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Имена людей | *Maria, Paolo* (но *la Maria* — разг. диалект) |
 | Города | *Roma, Milano* |
 | Родственники в ед. числе с притяжательными | *mia madre, mio padre, mio fratello* (но *il mio fratellino*, *le mie sorelle*) |
-| После *essere* в профессии и национальности | *Sono medico. È italiano.* |
+| После *essere* в профессии и национальности | *Sono medico. È italiano.* — Я врач. Он итальянец. |
 | Предлоги *in, a, da* в устойчивых фразах | *in casa, in macchina, a scuola, a letto, in banca* |
-| Количество в общем смысле | *Ho fame. Ho sete.* |
-| После *di* в значении «из»: | *una tazza di tè* |
-| Заголовки, объявления, этикетки | *Vendesi casa.* |
+| Количество в общем смысле | *Ho fame. Ho sete.* — Я хочу есть. Я хочу пить. |
+| После *di* в выражениях меры | *una tazza di tè* — чашка чая |
+| Заголовки, объявления, этикетки | *Vendesi casa.* — Продаётся дом. |
 
 ### Артикль с притяжательными {level=A2}
 
@@ -2895,17 +2892,17 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Ho incontrato degli amici.* — Я встретил друзей.
 - *Vuoi dell'acqua?* — Хочешь воды?
 
-**Альтернативы:** *un po' di* (немного), *alcuni / alcune* («некоторые»), *qualche* + ед. ч. («несколько»): *qualche libro = alcuni libri = dei libri*; *un po' di pane = del pane*.
+**Альтернативы:** *un po' di* (немного), *alcuni / alcune* («некоторые»), *qualche* + ед. ч. («несколько»): *qualche libro = alcuni libri = dei libri* — несколько книг; *un po' di pane = del pane* — немного хлеба.
 
-**Когда партитива нет:** в отрицании (*Non ho pane / Non ho comprato pane*), после *senza* и *molto, poco, troppo, tanto, abbastanza* (*molto pane, poca acqua*).
+**Когда партитива нет:** в отрицании (*Non ho pane / Non ho comprato pane* — у меня нет хлеба / я не купил хлеба), после *senza* и *molto, poco, troppo, tanto, abbastanza* (*molto pane, poca acqua* — много хлеба, мало воды).
 
 ### Артикль vs «без артикля»: сравнение с русским
 
 Русский артиклей не имеет, поэтому русскоязычный:
 
-1. **забывает** ставить артикль (*Ho preso macchina*) → нужно *la macchina / una macchina*;
-2. **ставит** артикль там, где его нет (*Sono un medico* → *Sono medico*);
-3. **путает** определённый и неопределённый (*Ho visto un film* vs *Ho visto il film*).
+1. **забывает** ставить артикль (*Ho preso macchina*) → нужно *Ho preso la macchina* (я взял машину);
+2. **ставит** артикль там, где он обычно не нужен (*Sono un medico* → чаще *Sono medico* — я врач);
+3. **путает** определённый и неопределённый (*Ho visto un film* — я посмотрел какой-то фильм; *Ho visto il film* — я посмотрел тот самый фильм).
 
 ### Сравнение с испанским
 
@@ -2914,10 +2911,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | определённый | il, lo, la, l', i, gli, le | el, la, los, las |
 | неопределённый | un, uno, una, un' | un, una |
 | с притяжательными | *il mio libro* (обязательно) | *mi libro* (без артикля) |
-| партитив | *del pane* | — (*pan* без артикля) |
+| партитив | *del pane* — (немного) хлеба | — (*pan* без артикля) |
 | с названиями стран | *l'Italia, la Spagna* | *Italia, España* |
 
-Самая заметная разница: **артикль с притяжательными** — *la mia casa*, а не *mia casa*; и **партитив**.
+Самая заметная разница: **артикль с притяжательными** — *la mia casa* (мой дом), а не *mia casa*; и **партитив**.
 
 ### Выбор формы определённого артикля: подробно {level=A2}
 
@@ -2936,7 +2933,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Начало слова | М. | Ж. |
 |---|---|---|
-| согласная | un amico → **un** ragazzo | **una** ragazza |
+| согласная | **un** ragazzo | **una** ragazza |
 | гласная | **un** amico | **un'**amica |
 | *s* + согласная, *z*, *gn*, *ps* | **uno** studente, **uno** zio | **una** studentessa, **una** zia |
 
@@ -2949,8 +2946,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Известно, о чём речь | *Ho letto il libro che mi hai dato.* — Я прочитал книгу, которую ты мне дал. | |
 | Новое, неопределённое | | *Ho letto un libro bellissimo.* — Я прочитал прекрасную книгу. |
 | Единственное в своём роде | *il sole, la luna, il papa, il presidente* | |
-| Класс предметов | *Il gatto è un animale.* — Кошка — животное. | *Un gatto è un animale.* |
-| Профессия (после *essere*) | | *Sono un medico.* (с оценкой, уточнением: *Sono un bravo medico.*) |
+| Класс предметов | *Il gatto è un animale.* — Кошка — животное. | *Un gatto dorme molto.* — Кошка (любая) много спит. |
+| Профессия (после *essere*) | | С определением артикль нужен: *Sono un bravo medico.* — Я хороший врач. |
 | Профессия (без прилагательного) | | *Sono medico.* — **без артикля** |
 
 ### Артикль с географическими названиями {level=B1}
@@ -2966,19 +2963,19 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Острова | по-разному | *la Sicilia, la Sardegna; Capri, Malta, Cuba* |
 | Регионы | нужен | *la Toscana, il Lazio, la Lombardia* |
 
-**С предлогом:** *Vado in Italia* (без артикля); *Vado nell'Italia del Nord* (с определением — с артиклем); *Vivo negli Stati Uniti* (мн. число — артикль нужен).
+**С предлогом:** *Vado in Italia* — еду в Италию (без артикля); *Vado nell'Italia del Nord* — еду в Северную Италию (с определением — с артиклем); *Vivo negli Stati Uniti* — живу в США (мн. число — артикль нужен).
 
 ### Артикль с днями и временем {level=A2}
 
 | Выражение | Значение | Пример |
 |---|---|---|
-| *il lunedì* | по понедельникам (регулярно) | *Il lunedì vado in piscina.* |
-| *lunedì* | в понедельник (один раз) | *Lunedì vado dal medico.* |
-| *la mattina* | по утрам | *La mattina mi alzo alle sette.* |
-| *di mattina* | утром (вообще) | *Di mattina fa fresco.* |
-| *la domenica* | по воскресеньям | *La domenica dormo molto.* |
-| *il* + дата | числа | *Il 5 maggio.* |
-| *alle* + число | в … часов | *Alle otto.* |
+| *il lunedì* | по понедельникам (регулярно) | *Il lunedì vado in piscina.* — По понедельникам хожу в бассейн. |
+| *lunedì* | в понедельник (один раз) | *Lunedì vado dal medico.* — В понедельник иду к врачу. |
+| *la mattina* | по утрам | *La mattina mi alzo alle sette.* — По утрам встаю в семь. |
+| *di mattina* | утром (вообще) | *Di mattina fa fresco.* — Утром прохладно. |
+| *la domenica* | по воскресеньям | *La domenica dormo molto.* — По воскресеньям я много сплю. |
+| *il* + дата | числа | *Il 5 maggio.* — Пятого мая. |
+| *alle* + число | в … часов | *Alle otto.* — В восемь. |
 
 ### Артикль с притяжательными: полный перечень {level=A2}
 
@@ -2990,12 +2987,12 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Родственник с определением | **да** | *il mio caro fratello, la mia sorella maggiore* |
 | Уменьшительные | **да** | *il mio fratellino, la mia nonnina* |
 | *loro* | **всегда да** | *la loro madre, il loro fratello* |
-| *mamma, papà, nonno, nonna* | **да (по обычаю)** | *la mia mamma, il mio papà* (в Тоскане допустимо без артикля) |
+| *mamma, papà* | **чаще да** | *la mia mamma, il mio papà* (слышно и *mia mamma, mio papà*); но *mio nonno, mia nonna* — без артикля |
 | Устойчивые формулы | **нет** | *a casa mia, a mio parere, in mia presenza, mio malgrado* |
 
 ### Артикль с частями тела и одеждой {level=A2}
 
-В итальянском (как в русском и в отличие от английского) часть тела обычно с **определённым артиклем**, без притяжательного: *Mi lavo le mani. Ho mal di testa. Alzo la mano. Si è rotto la gamba.* Притяжательное нужно, чтобы избежать неясности: *Ho perso la mia borsa.*
+В итальянском (как в русском и в отличие от английского) часть тела обычно с **определённым артиклем**, без притяжательного: *Mi lavo le mani. Alzo la mano. Si è rotto la gamba.* — Мою руки. Поднимаю руку. Он сломал ногу. То же с одеждой: *Mi tolgo la giacca.* — Снимаю куртку. Притяжательное нужно, чтобы избежать неясности: *Ho messo la tua giacca.* — Я надел твою куртку.
 
 ### Артикль в обобщении {level=B1}
 
@@ -3004,29 +3001,29 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Класс | *Gli italiani amano il caffè.* | Итальянцы любят кофе. |
 | Абстрактное | *La vita è bella. L'amore è cieco.* | Жизнь прекрасна. Любовь слепа. |
 | Вещество | *L'acqua bolle a cento gradi.* | Вода кипит при ста градусах. |
-| Но в негативе или после *di* | *Non ho tempo. Voglio un po' d'acqua.* | |
+| Но в отрицании или после *di* | *Non ho tempo. Voglio un po' d'acqua.* | У меня нет времени. Хочу немного воды. |
 
 ### Когда артикль опускается {level=B1}
 
 | Позиция | Пример |
 |---|---|
-| Перед именем собственным в обращении | *Maria, vieni!* |
+| Перед именем собственным в обращении | *Maria, vieni!* — Мария, иди сюда! |
 | В устойчивых предложных выражениях | *a casa, a scuola, in ufficio, in banca, per strada, a letto, in tasca, a tavola* |
-| Перед *essere* + профессия, национальность, религия | *È ingegnere. È russo. È cattolico.* |
-| В перечислениях, пословицах | *Cane non mangia cane.* |
-| После *con* в значении «с» (качество) | *Una ragazza con occhi azzurri.* |
-| В заголовках, афишах, надписях | *Vendesi appartamento. Cerco casa.* |
-| В обращении к званию | *Signor Rossi, dottor Bianchi* |
-| После *come, da, in qualità di* | *Lavoro come insegnante.* |
+| Перед *essere* + профессия, национальность, религия | *È ingegnere. È russo. È cattolico.* — Он инженер. Он русский. Он католик. |
+| В перечислениях, пословицах | *Cane non mangia cane.* — Собака собаку не ест (≈ ворон ворону глаз не выклюет). |
+| После *con* в значении «с» (качество) | *Una ragazza con occhi azzurri.* — Девушка с голубыми глазами. |
+| В заголовках, афишах, надписях | *Vendesi appartamento. Cerco casa.* — Продаётся квартира. Ищу жильё. |
+| В обращении к званию | *Signor Rossi, dottor Bianchi* — Синьор Росси, доктор Бьянки |
+| После *come, da, in qualità di* | *Lavoro come insegnante.* — Работаю учителем. |
 
 ### Тонкие различия {level=B1}
 
 | Фраза | Значение |
 |---|---|
 | *Vado in banca* | иду в банк (по делам) |
-| *Vado alla banca di Roma* | иду в определённый банк |
+| *Vado alla banca di piazza Verdi* | иду в определённый банк — на площади Верди |
 | *Ho fame* | я голоден (без артикля) |
-| *Ho la fame del lupo* | я голоден, как волк (с определением) |
+| *Ho una fame da lupo* | я голоден как волк (с определением — с артиклем) |
 | *Prendo il treno* | еду на поезде |
 | *In treno* | в поезде (общее) |
 | *Parlo italiano* | говорю по-итальянски |
@@ -3036,13 +3033,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Ловушки для русскоязычных {level=A2}
 
-1. **Забывать артикль:** *Ho comprato libro* → *un libro / il libro*.
-2. **Ставить артикль перед профессией:** *Sono un medico* → *Sono medico.*
+1. **Забывать артикль:** *Ho comprato libro* → *Ho comprato un libro* (я купил книгу).
+2. **Ставить артикль перед профессией без определения:** *Sono un medico* → чаще *Sono medico* (я врач).
 3. **Опускать артикль перед притяжательным:** *mio libro* → *il mio libro.*
 4. **Ставить артикль перед именами родственников в ед. числе:** *la mia madre* → *mia madre.*
 5. **Ошибки в выборе формы:** *il studente* → *lo studente*; *un'amico* → *un amico*; *un studente* → *uno studente*.
 6. **Не сливать предлог:** *di il libro* → *del libro*; *a il cinema* → *al cinema*.
-7. **Партитив в отрицании:** *Non ho dei libri* → *Non ho libri.*
+7. **Партитив в отрицании:** *Non ho dei libri* → *Non ho libri* (у меня нет книг).
 
 ### Партитив: подробнее {level=B1}
 
@@ -3054,15 +3051,15 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Исчисляемое мн. | *Ho dei libri.* | У меня есть (несколько) книг. |
 | В вопросе | *Hai del tempo?* | Есть время? |
 | Выбор | *Vuoi del caffè?* | Хочешь кофе? |
-| Нужен в «определённом количестве» | *Compro delle mele.* | Покупаю яблоки (несколько). |
+| Неопределённое количество | *Compro delle mele.* | Покупаю яблоки (несколько). |
 
 Партитив **не используется**:
-- в отрицании: *Non ho pane.*
-- после *molto, poco, troppo, tanto, abbastanza, più, meno*: *molto pane.*
-- после количественных слов, чисел, *un po' di* (в нём *di* без артикля): *un po' di pane.*
-- когда нужно подчеркнуть класс, а не количество: *Mangio pane* (вообще).
+- в отрицании: *Non ho pane* — у меня нет хлеба;
+- после *molto, poco, troppo, tanto, abbastanza, più, meno*: *molto pane* — много хлеба;
+- после количественных слов, чисел, *un po' di* (в нём *di* без артикля): *un po' di pane* — немного хлеба;
+- когда нужно подчеркнуть класс, а не количество: *Mangio pane* — я ем хлеб (вообще).
 
-Заменители партитива: *qualche* (+ ед. число): *qualche libro*; *alcuni / alcune*: *alcuni libri*; *un po' di*: *un po' di pane*.
+Заменители партитива: *qualche* (+ ед. число): *qualche libro*; *alcuni / alcune*: *alcuni libri* (несколько книг); *un po' di*: *un po' di pane* (немного хлеба).
 
 ### Сравнение
 
@@ -3123,9 +3120,9 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 **Три правила, на которых чаще всего ошибаются:**
 
-1. **Апостроф только в единственном числе.** *dell'amico*, но *degli amici*; *all'amica*, но *alle amiche*. *Gli* и *le* в современном языке не сокращают: *agli occhi, delle ore.*
+1. **Апостроф только в единственном числе.** *dell'amico*, но *degli amici*; *all'amica*, но *alle amiche*. *Gli* и *le* в современном языке не сокращают: *agli occhi, delle ore* — глазам, часов.
 2. **Смотрят на слово сразу после артикля**, а не на существительное: *dello studente*, но *del bravo studente*; *degli amici*, но *dei vecchi amici*; *all'ultima fermata*, но *alla prossima fermata*.
-3. **Мужское слово на *s* + согласная или *z* — это *lo / gli*,** значит *dello, allo, nello; degli, agli, negli*: *dello zucchero, negli Stati Uniti, agli zii.*
+3. **Мужское слово на *s* + согласная или *z* — это *lo / gli*,** значит *dello, allo, nello; degli, agli, negli*: *dello zucchero, negli Stati Uniti, agli zii* — сахара, в Соединённых Штатах, дядям.
 
 | Ошибка | Правильно | Почему |
 |---|---|---|
@@ -3141,17 +3138,17 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 - *Vado al cinema.* — Иду в кино.
 - *Il libro è sul tavolo.* — Книга на столе.
 - *Vengo dal mercato.* — Иду с рынка.
-- *Ho mangiato nel ristorante.* — Я ел в ресторане.
-- *Il libro della professoressa.* — Книга профессора.
+- *Ho mangiato nel ristorante di Paolo.* — Я поел в ресторане Паоло.
+- *Il libro della professoressa.* — Книга преподавательницы.
 
-**Не сливаются**, если нет артикля: *in casa, a scuola, da Maria, di sera, per strada.*
+**Не сливаются**, если нет артикля: *in casa, a scuola, da Maria, di sera* — в доме, в школе, у Марии, вечером. *Per* не сливается никогда: *per strada, per la strada* — на улице (по пути), по дороге.
 
 ### Предлоги с названиями мест {level=A2}
 
 | Тип места | Предлог | Пример |
 |---|---|---|
-| Город | **a** | *Abito a Roma. Vado a Milano.* |
-| Страна, регион (ж.) | **in** | *Vivo in Italia. Vado in Russia.* |
+| Город | **a** | *Abito a Roma. Vado a Milano.* — Живу в Риме. Еду в Милан. |
+| Страна, регион (ж.) | **in** | *Vivo in Italia. Vado in Russia.* — Живу в Италии. Еду в Россию. |
 | Страна с артиклем во множ. | **negli, nei** | *negli Stati Uniti, nei Paesi Bassi* |
 | Остров малый | **a** | *a Capri, a Malta* |
 | Остров большой | **in** | *in Sicilia, in Sardegna* |
@@ -3186,7 +3183,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Da: «к, у, от, с» {level=B1}
 
-*Da* + человек = «к, у»: *Vado dal medico. Sono dalla nonna.* *Da* + место = «из, от»: *Vengo da Roma. Da qui a lì.* Также *da* = «с (времени)», «в качестве» и «для, чтобы».
+*Da* + человек = «к, у»: *Vado dal medico. Sono dalla nonna.* — Иду к врачу. Я у бабушки. *Da* + место = «из, от»: *Vengo da Roma. Da qui a lì.* — Я еду из Рима. Отсюда дотуда. Также *da* = «с (времени)», «в качестве» и «для, чтобы»: *da lunedì, da bambino, qualcosa da bere* — с понедельника, в детстве, что-нибудь попить.
 
 ### Di: принадлежность и происхождение {level=A2}
 
@@ -3198,8 +3195,9 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### In: «в, на» {level=A2}
 
-- *In Italia, in macchina, in treno, in bicicletta* — средства передвижения: *in*, но *a piedi, a cavallo*.
-- *In inverno, in estate* — времена года (*in primavera, in autunno*).
+- *In Italia* — в Италии.
+- *In macchina, in treno, in bicicletta* — на машине, на поезде, на велосипеде; но *a piedi, a cavallo* — пешком, верхом.
+- *In inverno, in estate, in primavera, in autunno* — зимой, летом, весной, осенью.
 - *Nel 2020* — в 2020 году.
 
 ### Su: «на, о» {level=B1}
@@ -3212,9 +3210,9 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Без артикля | С артиклем |
 |---|---|
-| *a casa, a scuola, a letto* | *al cinema, al ristorante, al mare, in montagna* |
-| *in banca, in ufficio* | *nel negozio, nell'ufficio del direttore* |
-| *per strada, in città* | *nella città di Roma* |
+| *a casa, a scuola, a letto* — дома, в школе, в постели | *al cinema, al ristorante, al mare* — в кино, в ресторане, на море |
+| *in banca, in ufficio, in montagna* — в банке, в офисе, в горах | *nel negozio, nell'ufficio del direttore* — в магазине, в кабинете директора |
+| *per strada, in città* — на улице, в городе | *nella città di Roma* — в городе Риме |
 
 *Vado a scuola* — иду в школу (учиться); *Vado alla scuola di Maria* — иду в школу Марии (определённую).
 
@@ -3251,13 +3249,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **a + lo → allo** | *Vado allo stadio.* | Иду на стадион. |
 | **a + la → alla** | *Vado alla stazione.* | Иду на вокзал. |
 | **a + l' → all'** | *Vado all'ospedale.* | Иду в больницу. |
-| **a + i → ai** | *Parlo ai ragazzi.* | Говорю с ребятами. |
+| **a + i → ai** | *Parlo ai ragazzi.* | Говорю ребятам. |
 | **a + gli → agli** | *Scrivo agli amici.* | Пишу друзьям. |
 | **a + le → alle** | *Telefono alle ragazze.* | Звоню девушкам. |
 | **da + il → dal** | *Vengo dal lavoro.* | Прихожу с работы. |
 | **da + la → dalla** | *Esco dalla scuola.* | Выхожу из школы. |
 | **di + il → del** | *Il libro del professore.* | Книга преподавателя. |
-| **di + lo → dello** | *Il libro dello studente.* | |
+| **di + lo → dello** | *Il libro dello studente.* | Книга студента. |
 | **in + il → nel** | *Nel parco.* | В парке. |
 | **in + la → nella** | *Nella stanza.* | В комнате. |
 | **su + il → sul** | *Sul tavolo.* | На столе. |
@@ -3280,37 +3278,37 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Ошибка | Правильно |
 |---|---|
-| *Vado in Roma* | *Vado a Roma* |
-| *Sono in casa mia* | *Sono a casa mia* |
-| *Vivo a Italia* | *Vivo in Italia* |
-| *Vengo da la scuola* | *Vengo dalla scuola* |
-| *Il libro di Maria è su il tavolo* | *…sul tavolo* |
-| *Parlo di italiano* | *Parlo italiano / Parlo dell'italiano* |
-| *Sono in macchina* | норма (*in macchina*) |
-| *Vado con macchina* | *Vado in macchina* |
-| *Aspetto per te* | *Ti aspetto* |
-| *Dopo di cena* | *Dopo cena* |
-| *In mia camera* | *Nella mia camera / In camera mia* |
-| *Ti amo così molto* | *Ti amo così tanto* |
+| *Vado in Roma* | *Vado a Roma* — еду в Рим |
+| *Sono in casa mia* | *Sono a casa mia* — я у себя дома |
+| *Vivo a Italia* | *Vivo in Italia* — живу в Италии |
+| *Vengo da la scuola* | *Vengo dalla scuola* — иду из школы |
+| *Il libro di Maria è su il tavolo* | *Il libro di Maria è sul tavolo* — книга Марии на столе |
+| *Parlo di italiano* | *Parlo italiano* — говорю по-итальянски / *Parlo dell'italiano* — говорю об итальянском |
+| *Vado a piede* | *Vado a piedi* — иду пешком |
+| *Vado con macchina* | *Vado in macchina* — еду на машине |
+| *Aspetto per te* | *Ti aspetto* — жду тебя |
+| *Dopo di cena* | *Dopo cena* — после ужина |
+| *In mia camera* | *Nella mia camera / In camera mia* — в моей комнате |
+| *Ti amo così molto* | *Ti amo così tanto* — я так тебя люблю |
 
 ### A + инфинитив и di + инфинитив {level=B1}
 
 | Глагол | Предлог | Пример |
 |---|---|---|
-| *cominciare* | a | *Comincio a capire.* |
-| *finire* | di | *Finisco di lavorare.* |
-| *continuare* | a | *Continuo a leggere.* |
-| *smettere* | di | *Smetto di fumare.* |
-| *provare* | a | *Provo a dormire.* |
-| *cercare* | di | *Cerco di capire.* |
-| *riuscire* | a | *Riesco a vedere.* |
-| *sperare* | di | *Spero di venire.* |
-| *decidere* | di | *Ho deciso di partire.* |
-| *imparare* | a | *Imparo a guidare.* |
-| *aiutare* | a | *Ti aiuto a studiare.* |
-| *pensare* | di | *Penso di andare.* |
-| *dimenticare* | di | *Ho dimenticato di chiamare.* |
-| *ricordarsi* | di | *Mi ricordo di aver chiuso.* |
+| *cominciare* | a | *Comincio a capire.* — Начинаю понимать. |
+| *finire* | di | *Finisco di lavorare.* — Заканчиваю работать. |
+| *continuare* | a | *Continuo a leggere.* — Продолжаю читать. |
+| *smettere* | di | *Smetto di fumare.* — Бросаю курить. |
+| *provare* | a | *Provo a dormire.* — Пробую уснуть. |
+| *cercare* | di | *Cerco di capire.* — Стараюсь понять. |
+| *riuscire* | a | *Riesco a vedere.* — Мне удаётся увидеть. |
+| *sperare* | di | *Spero di venire.* — Надеюсь прийти. |
+| *decidere* | di | *Ho deciso di partire.* — Я решил уехать. |
+| *imparare* | a | *Imparo a guidare.* — Учусь водить. |
+| *aiutare* | a | *Ti aiuto a studiare.* — Помогаю тебе учиться. |
+| *pensare* | di | *Penso di andare.* — Думаю пойти. |
+| *dimenticare* | di | *Ho dimenticato di chiamare.* — Я забыл позвонить. |
+| *ricordarsi* | di | *Mi ricordo di aver chiuso.* — Я помню, что закрыл. |
 
 ## 22. Местоимения: прямые, косвенные, ударные {#местоимения}
 
@@ -3332,34 +3330,34 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | 3 мн. м. | loro | **li** | **gli** (loro) | loro |
 | 3 мн. ж. | loro | **le** | **gli** (loro) | loro |
 
-Безударные формы ставятся **перед глаголом**: *Lo vedo.* (Вижу его), *Le ho scritto.* (Я ей написал). С инфинитивом, герундием, императивом и причастием они присоединяются к концу: *Vederlo, vedendolo, vedilo*.
+Безударные формы ставятся **перед глаголом**: *Lo vedo.* (Вижу его), *Le ho scritto.* (Я ей написал). С инфинитивом, герундием, императивом и причастием они присоединяются к концу: *vederlo, vedendolo, vedilo* — видеть его, видя его, посмотри на него.
 
 ### Прямое дополнение {level=A2}
 
 - *Hai visto Maria? — Sì, la vedo spesso.* — Ты видел Марию? — Да, часто её вижу.
-- *Compro il libro. → Lo compro.*
-- *Compro le mele. → Le compro.*
+- *Compro il libro. → Lo compro.* — Покупаю книгу. → Покупаю её.
+- *Compro le mele. → Le compro.* — Покупаю яблоки. → Покупаю их.
 
-**Elisione:** *lo, la* теряют гласную перед гласной: *l'ho visto, l'ho vista.* Но *li, le* не теряют: *li ho visti.*
+**Elisione:** *lo, la* теряют гласную перед гласной: *l'ho visto, l'ho vista* — я его видел, я её видел. Но *li, le* не теряют: *li ho visti* — я их видел.
 
 ### Согласование причастия с lo, la, li, le {level=B1}
 
 Если в сложном времени прямое дополнение выражено местоимением *lo, la, li, le*, причастие согласуется с ним:
 
-- *Ho comprato il libro. → L'ho comprato.*
-- *Ho comprato la mela. → L'ho comprata.*
-- *Ho comprato i libri. → Li ho comprati.*
-- *Ho comprato le mele. → Le ho comprate.*
+- *Ho comprato il libro. → L'ho comprato.* — Я купил книгу. → Я её купил.
+- *Ho comprato la mela. → L'ho comprata.* — Я купил яблоко. → Я его купил.
+- *Ho comprato i libri. → Li ho comprati.* — Я купил книги. → Я их купил.
+- *Ho comprato le mele. → Le ho comprate.* — Я купил яблоки. → Я их купил.
 
-С *mi, ti, ci, vi* согласование необязательно: *Maria mi ha visto(a).*
+С *mi, ti, ci, vi* согласование необязательно: *Maria mi ha visto(a).* — Мария меня видела.
 
 ### Косвенное дополнение {level=A2}
 
-- *Scrivo a Maria. → Le scrivo.*
-- *Do il libro a Paolo. → Gli do il libro.*
-- *Telefono ai miei genitori. → Gli telefono.* (вместо книжного *telefono loro*)
+- *Scrivo a Maria. → Le scrivo.* — Пишу Марии. → Пишу ей.
+- *Do il libro a Paolo. → Gli do il libro.* — Даю книгу Паоло. → Даю ему книгу.
+- *Telefono ai miei genitori. → Gli telefono.* — Звоню родителям. → Звоню им. (вместо книжного *telefono loro*)
 
-*Loro* ставится **после** глагола: *Scrivo loro.* В разговоре его заменяют на *gli*.
+*Loro* ставится **после** глагола: *Scrivo loro.* — Я им пишу. В разговоре его заменяют на *gli*.
 
 ### Сочетание местоимений {level=B1}
 
@@ -3375,21 +3373,21 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 - *Mi dai il libro? — Sì, te lo do.* — Дашь мне книгу? — Да, дам тебе её.
 - *Hai detto la verità a Maria? — Gliel'ho detta.* — Ты сказал Марии правду? — Сказал ей.
-- *Compro i fiori per te. → Te li compro.*
+- *Compro i fiori per te. → Te li compro.* — Покупаю цветы для тебя. → Покупаю их тебе.
 
-Обратите внимание: *gli, le* + *lo* = *glielo* (оба рода, ед. и мн. дополнение слитно).
+Обратите внимание: *gli, le* + *lo* = *glielo*: одна форма для «ему», «ей» и «им», пишется слитно.
 
 ### Место с модальными глаголами и инфинитивом {level=B1}
 
-*Lo voglio fare = Voglio farlo.* *Te lo posso dare = Posso dartelo.* Оба варианта верны.
+*Lo voglio fare = Voglio farlo.* — Я хочу это сделать. *Te lo posso dare = Posso dartelo.* — Я могу тебе это дать. Оба варианта верны.
 
 ### Ударные формы {level=A2}
 
-Используются после предлога, для контраста, в ответе: *Vengo con te. Lo dico a te, non a lui. Chi è? — Io!* Для усиления: *Parlo di me. Piace a me, non a te.*
+Используются после предлога, для контраста, в ответе: *Vengo con te. Lo dico a te, non a lui. Chi è? — Io!* — Я иду с тобой. Я говорю это тебе, а не ему. Кто там? — Я! Для усиления: *Parlo di me. Piace a me, non a te.* — Я говорю о себе. Это нравится мне, а не тебе.
 
 ### Усиление и дублирование {level=B1}
 
-В разговоре безударное местоимение дублирует ударное: *A me mi piace.* (допустимо, избыточно), *A Maria le piace il caffè* — *gli* вместо *le* (*Maria gli piace il caffè* — разг., нестандартно).
+В разговоре безударное местоимение дублирует ударное: *A me mi piace.* — Мне-то нравится. *A Maria le piace il caffè.* — Марии нравится кофе. В стандартном письме это считают избыточным. Употребление *gli* вместо *le* о женщине (*A Maria gli piace il caffè*) нестандартно.
 
 ### Сравнение с испанским и русским
 
@@ -3405,16 +3403,16 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Форма глагола | Место местоимения | Пример |
 |---|---|---|
-| Спрягаемая форма | **перед** глаголом | *Lo vedo. Gli parlo.* |
-| Инфинитив | **после** (слитно), отбрасывая *-e* | *Voglio vederlo.* |
-| Модальный + инфинитив | перед модальным **или** после инфинитива | *Lo voglio vedere = Voglio vederlo.* |
-| Герундий | после, слитно | *Vedendolo, ho riso.* |
-| Причастие | после, слитно | *Fattolo, è uscito.* |
-| Утвердительный императив (*tu, noi, voi*) | после, слитно | *Dimmelo! Facciamolo! Prendetelo!* |
-| Отрицательный императив *tu* (non + inf.) | перед или после | *Non lo fare! = Non farlo!* |
-| Императив вежливый *Lei* | перед | *Lo faccia! Mi dica!* |
-| Сложные времена | перед вспомогательным | *L'ho visto. Gli ho parlato.* |
-| *Ecco* | после, слитно | *Eccolo! Eccomi!* |
+| Спрягаемая форма | **перед** глаголом | *Lo vedo. Gli parlo.* — Я его вижу. Я с ним говорю. |
+| Инфинитив | **после** (слитно), отбрасывая *-e* | *Voglio vederlo.* — Хочу его увидеть. |
+| Модальный + инфинитив | перед модальным **или** после инфинитива | *Lo voglio vedere = Voglio vederlo.* — Хочу его увидеть. |
+| Герундий | после, слитно | *Vedendolo, ho riso.* — Увидев его, я рассмеялся. |
+| Причастие | после, слитно | *Fattolo, è uscito.* — Сделав это, он вышел. |
+| Утвердительный императив (*tu, noi, voi*) | после, слитно | *Dimmelo! Facciamolo! Prendetelo!* — Скажи мне это! Давайте это сделаем! Возьмите это! |
+| Отрицательный императив *tu* (non + inf.) | перед или после | *Non lo fare! = Non farlo!* — Не делай этого! |
+| Императив вежливый *Lei* | перед | *Lo faccia! Mi dica!* — Сделайте это! Скажите мне! |
+| Сложные времена | перед вспомогательным | *L'ho visto. Gli ho parlato.* — Я его видел. Я с ним говорил. |
+| *Ecco* | после, слитно | *Eccolo! Eccomi!* — Вот он! Вот и я! |
 
 ### Прямое дополнение: подробнее {level=A2}
 
@@ -3422,42 +3420,42 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Вопрос | Ответ |
 |---|---|
-| *Hai visto Marco?* | *Sì, l'ho visto.* |
-| *Hai comprato il pane?* | *Sì, l'ho comprato.* |
-| *Hai preso le chiavi?* | *Sì, le ho prese.* |
-| *Leggi i giornali?* | *Sì, li leggo.* |
-| *Mi vedi?* | *Sì, ti vedo.* |
-| *Ci vedi?* | *Sì, vi vedo.* |
+| *Hai visto Marco?* — Ты видел Марко? | *Sì, l'ho visto.* — Да, видел. |
+| *Hai comprato il pane?* — Ты купил хлеб? | *Sì, l'ho comprato.* — Да, купил. |
+| *Hai preso le chiavi?* — Ты взял ключи? | *Sì, le ho prese.* — Да, взял. |
+| *Leggi i giornali?* — Ты читаешь газеты? | *Sì, li leggo.* — Да, читаю. |
+| *Mi vedi?* — Ты меня видишь? | *Sì, ti vedo.* — Да, вижу тебя. |
+| *Ci vedi?* — Ты нас видишь? | *Sì, vi vedo.* — Да, вижу вас. |
 
 **Lo** как нейтральное («это»):
 
 - *Lo so.* — Я это знаю. *Non lo so.* — Не знаю.
 - *Lo dico io.* — Это говорю я.
 - *Sei stanca? — Sì, lo sono.* — Ты устала? — Да (устала).
-- *Che bello! Lo credo.* — Как хорошо! Верю.
+- *Verrà? — Lo spero.* — Он придёт? — Надеюсь.
 
 ### Косвенное дополнение: подробнее {level=A2}
 
 | Вопрос | Ответ |
 |---|---|
-| *Telefoni a Maria?* | *Sì, le telefono.* |
-| *Scrivi a Paolo?* | *Sì, gli scrivo.* |
-| *Parli ai ragazzi?* | *Sì, gli parlo.* / *parlo loro* (книжн.) |
-| *Mi dai il libro?* | *Sì, ti do il libro.* |
-| *Ci scrivi?* | *Sì, vi scrivo.* |
+| *Telefoni a Maria?* — Ты звонишь Марии? | *Sì, le telefono.* — Да, я ей звоню. |
+| *Scrivi a Paolo?* — Ты пишешь Паоло? | *Sì, gli scrivo.* — Да, я ему пишу. |
+| *Parli ai ragazzi?* — Ты говоришь с ребятами? | *Sì, gli parlo.* — Да, я с ними говорю. / *parlo loro* (книжн.) |
+| *Mi dai il libro?* — Дашь мне книгу? | *Sì, ti do il libro.* — Да, дам тебе книгу. |
+| *Ci scrivi?* — Ты нам пишешь? | *Sì, vi scrivo.* — Да, я вам пишу. |
 
-### Глаголы, которые берут косвенное дополнение (в итальянском, не в русском) {level=B1}
+### Глаголы с косвенным и с прямым дополнением {level=B1}
 
 | Глагол | Конструкция | Пример |
 |---|---|---|
-| *telefonare* | *a* | *Le telefono.* (не *La telefono*) |
-| *rispondere* | *a* | *Gli rispondo.* |
-| *scrivere* | *a* | *Gli scrivo.* |
+| *telefonare* | *a* | *Le telefono.* — Я ей звоню. (не *La telefono*) |
+| *rispondere* | *a* | *Gli rispondo.* — Я ему отвечаю. |
+| *scrivere* | *a* | *Gli scrivo.* — Я ему пишу. |
 | *piacere* | *a* | *Mi piace.* |
-| *chiedere, dire, dare, regalare, mandare, portare* | *a* | *Gli dico la verità.* |
-| *aiutare* | прямое! | *Lo aiuto.* (*Ti aiuto*, не *Ti aiuto a*) |
-| *ringraziare* | прямое | *Lo ringrazio.* |
-| *conoscere, incontrare, vedere, chiamare* | прямое | *Lo chiamo.* |
+| *chiedere, dire, dare, regalare, mandare, portare* | *a* | *Gli dico la verità.* — Я говорю ему правду. |
+| *aiutare* | прямое! | *Lo aiuto.* — Я ему помогаю. (не *Gli aiuto*) |
+| *ringraziare* | прямое | *Lo ringrazio.* — Я его благодарю. |
+| *conoscere, incontrare, vedere, chiamare* | прямое | *Lo chiamo.* — Я его зову. |
 
 **Ловушка:** в русском «позвонить, ответить, помочь» требуют дательного падежа. В итальянском *telefonare* и *rispondere* тоже берут косвенное дополнение (*Gli telefono*), а вот *aiutare* — **прямое** (*Lo aiuto*). Такие глаголы нужно учить по одному.
 
@@ -3465,12 +3463,12 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Дополнение | Согласование | Пример |
 |---|---|---|
-| *lo, la, li, le* | **обязательно** | *Li ho visti. L'ho vista.* |
-| *ne* (количество) | **обязательно** | *Ne ho comprate due.* |
-| *mi, ti, ci, vi* | **факультативно** | *Mi ha visto / vista.* |
-| косвенное дополнение | **нет** | *Gli ho scritto. Le ho parlato.* |
-| *si* возвратное | с подлежащим | *Si è lavata.* |
-| *ne* неисчисляемое | нет | *Ne ho mangiato.* |
+| *lo, la, li, le* | **обязательно** | *Li ho visti. L'ho vista.* — Я их видел. Я её видел. |
+| *ne* (количество) | **обязательно** | *Ne ho comprate due.* — Я купил две. |
+| *mi, ti, ci, vi* | **факультативно** | *Mi ha visto / vista.* — Он меня видел. |
+| косвенное дополнение | **нет** | *Gli ho scritto. Le ho parlato.* — Я ему написал. Я с ней поговорил. |
+| *si* возвратное | с подлежащим | *Si è lavata.* — Она помылась. |
+| *ne* = «об этом, оттуда» | нет | *Ne ho parlato.* — Я об этом говорил. |
 
 ### Комбинации: примеры в разговоре {level=B1}
 
@@ -3483,40 +3481,40 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Ve lo spiego.* | Объясню вам это. |
 | *Non me lo ricordo.* | Не помню. |
 | *Dammelo.* | Дай мне это. |
-| *Dagliela.* | Дай ей это. |
+| *Dagliela.* | Дай её ему / ей (о предмете женского рода). |
 | *Compratecelo.* | Купите нам это. |
 | *Me ne vado.* | Я ухожу. |
 | *Te ne do due.* | Я дам тебе две штуки. |
 
 ### Особые выражения с «la» {level=B2}
 
-*La* в роли нейтрального «это» в идиомах: *farla finita* (покончить), *cavarsela* (выпутаться), *smetterla* (прекратить), *prendersela* (обижаться), *passarla liscia* (отделаться), *dirla tutta* (говоря честно), *farla franca* (избежать наказания), *vedersela brutta* (оказаться в беде).
+*La* в роли нейтрального «это» в идиомах: *farla finita* (покончить), *cavarsela* (выпутаться), *smetterla* (прекратить), *prendersela* (обижаться), *passarla liscia* (дёшево отделаться), *a dirla tutta* (говоря честно), *farla franca* (избежать наказания), *vedersela brutta* (оказаться в беде).
 
 - *Smettila!* — Перестань!
 - *Non te la prendere.* — Не обижайся.
 - *Me la cavo.* — Справляюсь.
-- *Dirla tutta, non mi piace.* — Честно говоря, мне не нравится.
+- *A dirla tutta, non mi piace.* — Честно говоря, мне не нравится.
 
 ### Усиление: ударные формы {level=B1}
 
 | Контекст | Пример |
 |---|---|
-| Контраст | *Lo dico a te, non a lui.* |
-| После предлога | *Penso a te. Vengo con lui. Questo è per voi.* |
-| В ответе | *Chi è? — Io!* |
-| После *come, quanto* | *Sono alto come te.* |
-| *Eccolo, eccomi* | *Eccomi!* |
-| *Egli, essa, essi* (книжн.) | в литературе; в речи — *lui, lei, loro* |
+| Контраст | *Lo dico a te, non a lui.* — Я говорю это тебе, а не ему. |
+| После предлога | *Penso a te. Vengo con lui. Questo è per voi.* — Думаю о тебе. Иду с ним. Это для вас. |
+| В ответе | *Chi è? — Io!* — Кто там? — Я! |
+| После *come, quanto* | *Sono alto come te.* — Я такого же роста, как ты. |
+| *Eccolo, eccomi* | *Eccomi!* — Вот и я! |
+| *Egli, essa, essi* (книжн.) | только в книжном стиле; в речи — *lui, lei, loro* (он, она, они) |
 
 ### Типичные ошибки русскоязычных {level=B1}
 
-1. **Забывать местоимение:** *Ho visto* (кого?) → *L'ho visto.*
+1. **Забывать местоимение:** *Ho visto* (кого?) → *L'ho visto* (я его видел).
 2. **Неправильное место:** *Voglio lo vedere* → *Voglio vederlo / Lo voglio vedere.*
 3. **Несогласование причастия:** *Le ho comprato* → *Le ho comprate.*
 4. **Путаница lo / gli:** *Lo telefono* → *Gli telefono.*
-5. **Пропуск *ne*:** *Ho tre* → *Ne ho tre.*
+5. **Пропуск *ne*:** *Ho tre* → *Ne ho tre* (у меня три).
 6. **Ошибка *glielo*:** *Gli lo do* → *Glielo do.*
-7. **Для вежливого «Вы»:** *La ringrazio* (с заглавной), *Le scrivo.*
+7. **Для вежливого «Вы»:** *La ringrazio, Le scrivo* — благодарю Вас, пишу Вам; в письмах часто с заглавной.
 
 ## 23. Ci и ne: слова без прямого русского аналога {#ci-и-ne}
 
@@ -3535,7 +3533,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Нам, нас, мы** (1 л. мн.) | *Ci vedono. Ci hanno detto.* | Они нас видят. Они нам сказали. |
 | **Друг друга, нас (возвратное)** | *Ci amiamo. Ci laviamo.* | Мы любим друг друга. Мы моемся. |
 | **Наличие**: *c'è, ci sono* | *C'è un libro.* | Есть книга. |
-| **Безличное усиление** | *Ci vedo bene.* — Я хорошо вижу. *Non ci sento.* — Я не слышу. | |
+| **Безличное усиление** | *Ci vedo bene. Non ci sento.* | Я хорошо вижу. Я не слышу. |
 
 ### Ne {level=B1}
 
@@ -3546,7 +3544,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Из него / из них** (часть) | *Quante mele hai? — Ne ho tre.* | Сколько у тебя яблок? — У меня три (из них). |
 | **О нём / об этом** (di + нечто) | *Parli di Maria? — Ne parlo spesso.* | Говоришь о Марии? — Часто о ней говорю. |
 | **Оттуда** (откуда) | *Vieni da Roma? — Ne vengo adesso.* | Ты из Рима? — Только что оттуда. |
-| **Об этом (после глаголов мысли)** | *Che ne pensi?* — Что ты об этом думаешь? | |
+| **Об этом (после глаголов мысли)** | *Che ne pensi?* | Что ты об этом думаешь? |
 
 ### Ci и ne в живой речи {level=B1}
 
@@ -3578,20 +3576,20 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Вопрос | Ответ | Почему |
 |---|---|---|
-| *Pensi al viaggio?* | *Ci penso.* | *pensare a* → ci |
-| *Parli del viaggio?* | *Ne parlo.* | *parlare di* → ne |
-| *Vedi il viaggio?* | *Lo vedo.* | прямое дополнение → lo |
-| *Quanti libri hai?* | *Ne ho dieci.* | количество → ne |
-| *Vai a Roma?* | *Ci vado.* | место → ci |
+| *Pensi al viaggio?* — Ты думаешь о поездке? | *Ci penso.* — Думаю о ней. | *pensare a* → ci |
+| *Parli del viaggio?* — Ты говоришь о поездке? | *Ne parlo.* | *parlare di* → ne |
+| *Vedi il viaggio?* — Ты видишь эту поездку? | *Lo vedo.* | прямое дополнение → lo |
+| *Quanti libri hai?* — Сколько у тебя книг? | *Ne ho dieci.* — Десять. | количество → ne |
+| *Vai a Roma?* — Ты едешь в Рим? | *Ci vado.* | место → ci |
 
 ### Согласование причастия с ne {level=B2}
 
-С *ne* причастие согласуется в количестве: *Ho mangiato tre mele → Ne ho mangiate tre.* Без количества: *Ne ho mangiato un po'.*
+С *ne* причастие согласуется в количестве: *Ho mangiato tre mele → Ne ho mangiate tre.* — Я съел три яблока → Я съел три. С *un po'* не меняется: *Ne ho mangiato un po'.* — Я немного поел.
 
 ### Сочетания: ce ne, ci si {level=B2}
 
 - *Ce ne sono tre.* — Их три (*ci* + *ne* = *ce ne*).
-- *Ci si diverte.* — Здесь веселятся (*ci* + *si*).
+- *Ci si diverte.* — Веселятся, бывает весело (*ci* + *si*).
 
 ### Сравнение
 
@@ -3608,46 +3606,46 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Конструкция | Что заменяет | Пример |
 |---|---|---|
-| **a + нечто** (глагол + *a*) | *a questo, a quello* | *Penso al viaggio → Ci penso.* |
-| **in + нечто** | *in questo* | *Credo in lui → Ci credo.* |
-| **su + нечто** | *su di lui* | *Conto su di te → Ci conto.* |
-| **a / in + место** | *там, туда* | *Vado a Roma → Ci vado.* |
-| **con + нечто** | *с этим* (редко) | *Ci esco con lui → ci esco.* |
-| **Дублёр** *ci* | с *avere* | *Ce l'ho.* |
+| **a + нечто** (глагол + *a*) | *a questo, a quello* | *Penso al viaggio → Ci penso.* — Думаю о поездке → Думаю о ней. |
+| **in + нечто** | *in questo* | *Credo nei sogni → Ci credo.* — Верю в мечты → Верю в них. |
+| **su + нечто** | *su questo* | *Conto sul tuo aiuto → Ci conto.* — Рассчитываю на твою помощь → Рассчитываю на неё. |
+| **a / in + место** | там, туда | *Vado a Roma → Ci vado.* — Еду в Рим → Еду туда. |
+| **con + кто-то, что-то** | с ним, с этим (разг.) | *Esco con lui → Ci esco.* — Встречаюсь с ним. |
+| **Дублёр** *ci* | с *avere* | *Ce l'ho.* — У меня есть. |
 | **Глагол + *ci*** | значение | *volerci, metterci, entrarci, starci, tenerci, vederci, sentirci* |
 
 ### Глаголы с ci: значение {level=B2}
 
 | Глагол | Значение | Пример |
 |---|---|---|
-| **volerci** | требоваться (время, вещи) | *Ci vuole un'ora. Ci vogliono due uova.* |
-| **metterci** | тратить (время) | *Ci metto dieci minuti.* |
-| **entrarci** | иметь отношение | *Non c'entra niente.* |
-| **starci** | быть согласным | *Ci stai? — Ci sto.* |
-| **tenerci** | дорожить | *Ci tengo molto.* |
-| **vederci** | видеть (о зрении) | *Non ci vedo senza occhiali.* |
-| **sentirci** | слышать | *Non ci sento.* |
-| **crederci** | верить в это | *Non ci credo.* |
-| **arrivarci** | дойти (в смысле «понять») | *Ci sono arrivato.* |
-| **contarci** | рассчитывать на это | *Ci conto.* |
-| **farci** | справляться | *Non ci faccio.* |
-| **riuscirci** | получиться | *Ci sono riuscito.* |
+| **volerci** | требоваться (время, вещи) | *Ci vuole un'ora. Ci vogliono due uova.* — Нужен час. Нужны два яйца. |
+| **metterci** | тратить (время) | *Ci metto dieci minuti.* — У меня это занимает десять минут. |
+| **entrarci** | иметь отношение | *Non c'entra niente.* — Это тут ни при чём. |
+| **starci** | быть согласным | *Ci stai? — Ci sto.* — Согласен? — Согласен. |
+| **tenerci** | дорожить | *Ci tengo molto.* — Мне это очень важно. |
+| **vederci** | видеть (о зрении) | *Non ci vedo senza occhiali.* — Я не вижу без очков. |
+| **sentirci** | слышать | *Non ci sento.* — Я не слышу. |
+| **crederci** | верить в это | *Non ci credo.* — Я в это не верю. |
+| **arrivarci** | дойти (в смысле «понять») | *Ci sono arrivato.* — До меня дошло. |
+| **contarci** | рассчитывать на это | *Ci conto.* — Рассчитываю на это. |
+| **farci** | поделать с этим | *Non ci posso fare niente.* — Ничего не могу с этим поделать. |
+| **riuscirci** | получиться | *Ci sono riuscito.* — У меня получилось. |
 | **pensarci** | подумать об этом | *Ci penso io.* — Я займусь. |
-| **esserci** | быть, иметься | *C'è, ci sono.* |
+| **esserci** | быть, иметься | *C'è, ci sono.* — Есть (одно), есть (несколько). |
 
-**Volerci или volere?** *Volere* — желать (*Voglio un caffè*); *volerci* — «требоваться» (*Ci vuole un caffè*, *Ci vogliono due ore*). Глагол согласуется с тем, что нужно: *ci vuole* + ед. число, *ci vogliono* + мн. число.
+**Volerci или volere?** *Volere* — желать (*Voglio un caffè* — хочу кофе); *volerci* — «требоваться» (*Ci vuole un caffè* — тут нужен кофе, *Ci vogliono due ore* — нужно два часа). Глагол согласуется с тем, что нужно: *ci vuole* + ед. число, *ci vogliono* + мн. число.
 
-**Metterci и volerci:** *Quanto tempo ci vuole? — Ci vogliono due ore* (объективно). *Quanto ci metti? — Ci metto due ore* (я лично).
+**Metterci и volerci:** *Quanto tempo ci vuole? — Ci vogliono due ore.* — Сколько нужно времени? — Два часа (вообще). *Quanto ci metti? — Ci metto due ore.* — Сколько времени это у тебя занимает? — Два часа (у меня лично).
 
 ### Ne: ключевые схемы {level=B1}
 
 | Конструкция | Что заменяет | Пример |
 |---|---|---|
-| **di + нечто** | *di questo, di lui* | *Parlo di Maria → Ne parlo.* |
-| **Часть целого** (количество) | *di questi / di quelli* | *Hai libri? — Ne ho tre.* |
-| **Место: оттуда** | *da lì* | *Vengo da Roma → Ne vengo.* |
-| **Причина** | *per questo* | *Ne soffro.* |
-| **Глагол + *ne*** | | *andarsene, starsene, infischiarsene, fregarsene, pentirsene, accorgersene* |
+| **di + нечто** | *di questo, di lui* | *Parlo di Maria → Ne parlo.* — Говорю о Марии → Говорю о ней. |
+| **Часть целого** (количество) | *di questi / di quelli* | *Hai libri? — Ne ho tre.* — У тебя есть книги? — Есть три. |
+| **Место: оттуда** | *da lì* | *Vengo da Roma → Ne vengo.* — Еду из Рима → Еду оттуда. |
+| **Причина** | *per questo* | *Ne soffro.* — Я от этого страдаю. |
+| **Глагол + *ne*** | часть глагола или «об этом» | *andarsene, starsene, infischiarsene, fregarsene, pentirsene, accorgersene* — уйти, сидеть себе, наплевать, плевать хотеть, раскаяться в этом, заметить это |
 
 ### Ne с количеством {level=B1}
 
@@ -3686,20 +3684,20 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Quanti ce ne sono?* | Сколько их? |
 | *Ce n'è ancora.* | Ещё есть. |
 | *Non ce n'è più.* | Больше нет. |
-| *Ce ne vuole.* | Много нужно (чтоб…). |
+| *Ce ne vuole.* | На это нужно немало (сил, времени). |
 
 ### Ci или ne? Мини-тест {level=B1}
 
 | Фраза | Ответ | Почему |
 |---|---|---|
-| *Pensi al lavoro?* | *Ci penso.* | pensare **a** |
-| *Parli del lavoro?* | *Ne parlo.* | parlare **di** |
-| *Credi nei fantasmi?* | *Ci credo.* | credere **in** |
-| *Hai bisogno di soldi?* | *Ne ho bisogno.* | bisogno **di** |
-| *Vai al cinema?* | *Ci vado.* | место |
-| *Esci dal cinema?* | *Ne esco.* | место: откуда |
-| *Prendi del vino?* | *Ne prendo.* | часть целого |
-| *Hai due figli?* | *Ne ho due.* | количество |
+| *Pensi al lavoro?* — Ты думаешь о работе? | *Ci penso.* — Думаю о ней. | pensare **a** |
+| *Parli del lavoro?* — Ты говоришь о работе? | *Ne parlo.* | parlare **di** |
+| *Credi nei fantasmi?* — Ты веришь в привидения? | *Ci credo.* — Верю. | credere **in** |
+| *Hai bisogno di soldi?* — Тебе нужны деньги? | *Ne ho bisogno.* — Нужны. | bisogno **di** |
+| *Vai al cinema?* — Ты идёшь в кино? | *Ci vado.* | место |
+| *Esci dal cinema?* — Ты выходишь из кино? | *Ne esco.* — Выхожу оттуда. | место: откуда |
+| *Prendi del vino?* — Возьмёшь вина? | *Ne prendo.* — Возьму. | часть целого |
+| *Hai due figli?* — У тебя двое детей? | *Ne ho due.* — Двое. | количество |
 
 ### Ci и ne в сравнении с другими языками
 
@@ -3717,12 +3715,12 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Типичные ошибки {level=B1}
 
-1. **Пропуск:** *Penso* (о чём?) → *Ci penso.*
-2. **Путаница ci / ne:** *Ne penso* → *Ci penso*; *Ci parlo* → *Ne parlo.*
-3. **Забыть ne при количестве:** *Ho comprato tre* → *Ne ho comprati tre.* (*Ne ho comprate tre* для женского рода).
-4. **Путаница volere / volerci:** *Voglio un'ora* → *Ci vuole un'ora.*
-5. **Ошибка порядка:** *Ne ci sono* → *Ce ne sono.*
-6. **Лишнее *ci* при *avere*:** *Ce l'ho* — разговорная форма; в формальном письме *Lo ho / L'ho*.
+1. **Пропуск:** *Penso* (о чём?) → *Ci penso* (я об этом думаю).
+2. **Путаница ci / ne:** *Ne penso* → *Ci penso* (думаю об этом); *Ci parlo* → *Ne parlo* (говорю об этом).
+3. **Забыть ne при количестве:** *Ho comprato tre* → *Ne ho comprati tre* (я купил три); для женского рода — *Ne ho comprate tre*.
+4. **Путаница volere / volerci:** *Voglio un'ora* → *Ci vuole un'ora* (нужен час).
+5. **Ошибка порядка:** *Ne ci sono* → *Ce ne sono* (они есть).
+6. ***Ce l'ho* или *l'ho*:** в разговоре «у меня это есть» — *ce l'ho*; *ci* здесь норма, а не ошибка. В официальном письме пишут *l'ho* или повторяют существительное.
 
 ## 24. Притяжательные и указательные {#притяжательные-и-указательные}
 
@@ -3739,11 +3737,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Притяжательное **согласуется с обладаемым предметом**, а не с владельцем: *il suo libro* может быть «его книга» или «её книга» (из контекста). Артикль нужен: *il mio libro*, *la mia casa* (см. [раздел 20](#артикли)).
 
-**Loro** не изменяется: *il loro libro, la loro casa, i loro amici.* Всегда с артиклем, даже у родственников: *il loro fratello*.
+**Loro** не изменяется: *il loro libro, la loro casa, i loro amici* — их книга, их дом, их друзья. Всегда с артиклем, даже у родственников: *il loro fratello* — их брат.
 
 ### Proprio {level=B1}
 
-*Proprio* — «собственный»: *Ognuno ha il proprio stile.* — У каждого свой стиль. Подчёркивает, что владелец — подлежащее: *Maria ha perso il proprio libro* (свой) vs *il suo libro* (может быть чужой).
+*Proprio* — «собственный»: *Ognuno ha il proprio stile.* — У каждого свой стиль. Подчёркивает, что владелец — подлежащее: *Maria ha perso il proprio libro* — Мария потеряла свою книгу; *il suo libro* может быть и её книгой, и чужой.
 
 ### Указательные {level=A2}
 
@@ -3761,16 +3759,16 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | М. ед. | М. мн. | Ж. ед. | Ж. мн. |
 |---|---|---|---|
 | **quel** libro | **quei** libri | **quella** casa | **quelle** case |
-| **quell'**amico | **quegli** amici | **quell'**amica | |
-| **quello** studente | **quegli** studenti | | |
+| **quell'**amico | **quegli** amici | **quell'**amica | **quelle** amiche |
+| **quello** studente | **quegli** studenti | **quella** studentessa | **quelle** studentesse |
 
-*Bello* ведёт себя так же: *un bel libro, dei bei libri, un bell'amico, dei begli amici, una bella casa.*
+*Bello* ведёт себя так же: *un bel libro, dei bei libri, un bell'albero, dei begli alberi, una bella casa* — красивая книга, красивые книги, красивое дерево, красивые деревья, красивый дом.
 
 ### Stesso, medesimo, ciò {level=B1}
 
-- **stesso** — «тот же самый»: *Abbiamo lo stesso libro.*
+- **stesso** — «тот же самый»: *Abbiamo lo stesso libro.* — У нас одна и та же книга.
 - **medesimo** — книжный синоним.
-- **ciò** — «то, что» (книжно): *Ciò che dici è vero.* В разговоре — *quello che*.
+- **ciò** — «то, что» (книжно): *Ciò che dici è vero.* — То, что ты говоришь, правда. В разговоре — *quello che*.
 
 ### Questo vs quello в разговоре {level=A2}
 
@@ -3784,7 +3782,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Без артикля: родственник ед. | *mio padre, tua sorella* | мой отец, твоя сестра |
 | С артиклем: мн. | *i miei genitori* | мои родители |
 | *Loro* — всегда с артиклем | *la loro casa, il loro padre* | их дом, их отец |
-| Постпозиция: обращение | *Amico mio! Mamma mia!* | друг мой, мама |
+| Постпозиция: обращение | *Amico mio! Mamma mia!* | Друг мой! Мама дорогая! |
 | Постпозиция: выделение | *Un amico mio.* | один мой друг |
 | Предикатив | *Questo libro è mio.* | Эта книга моя. |
 | Без существительного | *Il mio è rosso, il tuo è blu.* | Мой красный, твой синий. |
@@ -3792,19 +3790,19 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Suo: чей? {level=B1}
 
-*Suo* — «его / её / Ваш», определяется по контексту. Для ясности: *il libro di lui, il libro di lei* или *il suo libro*. Для «своего» (подлежащее): *proprio* или *suo*: *Maria ama il proprio lavoro.*
+*Suo* — «его / её / Ваш», определяется по контексту. Для ясности: *il libro di lui, il libro di lei* или *il suo libro*. Для «своего» (подлежащее): *proprio* или *suo*: *Maria ama il proprio lavoro.* — Мария любит свою работу.
 
 ### Указательные: употребление {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **questo** | этот (рядом) | *Questo libro è mio.* |
-| **quello** | тот (далеко) | *Quel libro è tuo.* |
-| **codesto** | этот (у собеседника, тоск.) | *Codesto libro.* |
-| **costui, costei, costoro** | он, она, они (пренебр., книжн.) | *Costui chi è?* |
-| **colui che, colei che, coloro che** | тот, кто | *Colui che ha parlato.* |
-| **ciò** | это (книжн.) | *Ciò che dici.* |
-| **tale, tali** | такой, некий | *Un tale mi ha detto.* |
+| **questo** | этот (рядом) | *Questo libro è mio.* — Эта книга моя. |
+| **quello** | тот (далеко) | *Quel libro è tuo.* — Та книга твоя. |
+| **codesto** | этот (у собеседника, тоск.) | *Codesto libro.* — Эта книга (у тебя). |
+| **costui, costei, costoro** | он, она, они (пренебр., книжн.) | *Costui chi è?* — Это ещё кто такой? |
+| **colui che, colei che, coloro che** | тот, кто | *Colui che ha parlato.* — Тот, кто говорил. |
+| **ciò** | это (книжн.) | *Ciò che dici.* — То, что ты говоришь. |
+| **tale, tali** | такой, некий | *Un tale mi ha detto.* — Один человек мне сказал. |
 
 ### Quello и bello: формы {level=B1}
 
@@ -3869,42 +3867,42 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Quello che, ciò che {level=B1}
 
-**Quello che** (*ciò che*) — «то, что»: *Quello che dici è vero. Ciò che conta è l'amore.*
+**Quello che** (*ciò che*) — «то, что»: *Quello che dici è vero. Ciò che conta è l'amore.* — То, что ты говоришь, правда. Важна только любовь.
 
 ### Dove {level=B1}
 
-**Dove** — «где, куда»: *La città dove abito. Il posto dove vado.* В разговоре *dove* часто заменяет *in cui*.
+**Dove** — «где, куда»: *La città dove abito. Il posto dove vado.* — Город, где я живу. Место, куда я иду. В разговоре *dove* часто заменяет *in cui*.
 
 ### Congiuntivo в относительных {level=B2}
 
-См. [раздел 9](#выбор-наклонения). *Cerco una casa che sia grande.*
+См. [раздел 9](#выбор-наклонения). *Cerco una casa che sia grande.* — Ищу дом, который был бы большим.
 
 ### Сравнение с русским
 
-Русские «который, какой, чей» разделяются на итальянские *che, cui, il cui, il quale*. Главное правило: после предлога всегда **cui** (не *che*): *la ragazza con cui*, не *con che*.
+Русские «который, какой, чей» разделяются на итальянские *che, cui, il cui, il quale*. Главное правило: после предлога всегда **cui** (не *che*): *la ragazza con cui parlo* (девушка, с которой я говорю), не *con che*.
 
 ### Che в разговоре {level=B1}
 
-В живой речи **che** выполняет множество функций (вместо *in cui, a cui, quando*): *Il giorno che sono arrivato* (вместо *in cui*). *La ragazza che ti ho parlato* (нестандартно, вместо *di cui*). См. [раздел 46](#неостандарт).
+В живой речи **che** выполняет множество функций (вместо *in cui, a cui, quando*): *Il giorno che sono arrivato* — день, когда я приехал (вместо *in cui*). *La ragazza che ti ho parlato* — девушка, о которой я тебе говорил (нестандартно, вместо *di cui*). См. [раздел 46](#неостандарт).
 
 ### Выбор: che или cui {level=B1}
 
 | Что заменяет | Слово | Пример |
 |---|---|---|
-| Подлежащее | **che** | *La ragazza che parla.* |
-| Прямое дополнение | **che** | *Il libro che leggo.* |
-| С предлогом | **cui** (с предлогом) | *Il libro di cui parlo.* |
-| «Чей» | **il cui / la cui** | *La donna il cui marito è medico.* |
-| «Где» | **in cui, dove** | *La città in cui abito.* |
-| «Когда» | **in cui, che** | *Il giorno in cui sono nato.* |
-| «Почему» | **per cui** | *La ragione per cui sono qui.* |
+| Подлежащее | **che** | *La ragazza che parla.* — Девушка, которая говорит. |
+| Прямое дополнение | **che** | *Il libro che leggo.* — Книга, которую я читаю. |
+| С предлогом | **cui** (с предлогом) | *Il libro di cui parlo.* — Книга, о которой я говорю. |
+| «Чей» | **il cui / la cui** | *La donna il cui marito è medico.* — Женщина, муж которой врач. |
+| «Где» | **in cui, dove** | *La città in cui abito.* — Город, в котором я живу. |
+| «Когда» | **in cui, che** | *Il giorno in cui sono nato.* — День, когда я родился. |
+| «Почему» | **per cui** | *La ragione per cui sono qui.* — Причина, по которой я здесь. |
 
 ### Il quale — когда нужен {level=B2}
 
 *Il quale, la quale, i quali, le quali* изменяются, поэтому устраняют неясность:
 
-- *Ho parlato con il fratello di Anna, il quale (брат) abita a Roma.* — Я говорил с братом Анны, который живёт в Риме.
-- *Ho parlato con il fratello di Anna, la quale (Анна) abita a Roma.* — …с братом Анны, которая живёт в Риме.
+- *Ho parlato con il fratello di Anna, il quale abita a Roma.* — Я говорил с братом Анны, который живёт в Риме (в Риме живёт брат).
+- *Ho parlato con il fratello di Anna, la quale abita a Roma.* — Я говорил с братом Анны, которая живёт в Риме (в Риме живёт Анна).
 
 С предлогами: *il quale / la quale* с артиклем слитно: *al quale, alla quale, ai quali, nel quale, con la quale.*
 
@@ -3912,21 +3910,21 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **chi** | тот, кто | *Chi parla troppo, sbaglia.* |
-| **quanto** | всё, что | *Quanto dici è vero.* |
-| **quello che / ciò che** | то, что | *Quello che dici è vero.* |
-| **tutto quello che** | всё, что | *Tutto quello che voglio.* |
-| **chiunque** | кто бы ни | *Chiunque venga.* |
-| **dove** | где | *Dove vado, sono ben accolto.* |
+| **chi** | тот, кто | *Chi parla troppo, sbaglia.* — Кто много говорит, тот ошибается. |
+| **quanto** | всё, что | *Quanto dici è vero.* — Всё, что ты говоришь, правда. |
+| **quello che / ciò che** | то, что | *Quello che dici è vero.* — То, что ты говоришь, правда. |
+| **tutto quello che** | всё, что | *Tutto quello che voglio.* — Всё, чего я хочу. |
+| **chiunque** | кто бы ни | *Chiunque venga.* — Кто бы ни пришёл. |
+| **dove** | где | *Dove vado, sono ben accolto.* — Куда ни приду, меня хорошо встречают. |
 
 ### Относительные в живой речи {level=B1}
 
 | Учебник | Разговор |
 |---|---|
-| *La città in cui abito.* | *La città che abito.* / *La città dove abito.* |
-| *Il giorno in cui sono arrivato.* | *Il giorno che sono arrivato.* |
-| *Il ragazzo di cui parlo.* | *Il ragazzo che parlo* (ошибка) / *il ragazzo che ti parlavo* |
-| *La persona a cui ho scritto.* | *La persona che le ho scritto.* |
+| *La città in cui abito.* — Город, в котором я живу. | *La città dove abito.* |
+| *Il giorno in cui sono arrivato.* — День, когда я приехал. | *Il giorno che sono arrivato.* |
+| *Il ragazzo di cui ti parlavo.* — Парень, о котором я тебе говорил. | *Il ragazzo che ti parlavo.* (нестандартно, в письме — ошибка) |
+| *La persona a cui ho scritto.* — Человек, которому я написал. | *La persona che le ho scritto.* (нестандартно, в письме — ошибка) |
 
 ### Сравнение
 
@@ -3951,17 +3949,17 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Слово | Значение | Пример |
 |---|---|---|
 | **chi** | кто | *Chi è?* — Кто это? |
-| **che / che cosa / cosa** | что | *Che fai? Che cosa vuoi? Cosa dici?* |
-| **quale / quali** | какой, который (из) | *Quale vuoi? Quali libri leggi?* |
-| **quanto / quanta / quanti / quante** | сколько | *Quanto costa? Quanti anni hai?* |
-| **dove** | где, куда | *Dove vai? Dov'è?* |
-| **quando** | когда | *Quando arrivi?* |
-| **come** | как | *Come stai?* |
-| **perché** | почему | *Perché ridi?* |
+| **che / che cosa / cosa** | что | *Che fai? Che cosa vuoi? Cosa dici?* — Что ты делаешь? Чего ты хочешь? Что ты говоришь? |
+| **quale / quali** | какой, который (из) | *Quale vuoi? Quali libri leggi?* — Какой ты хочешь? Какие книги ты читаешь? |
+| **quanto / quanta / quanti / quante** | сколько | *Quanto costa? Quanti anni hai?* — Сколько стоит? Сколько тебе лет? |
+| **dove** | где, куда | *Dove vai? Dov'è?* — Куда ты идёшь? Где это? |
+| **quando** | когда | *Quando arrivi?* — Когда ты приедешь? |
+| **come** | как | *Come stai?* — Как дела? |
+| **perché** | почему | *Perché ridi?* — Почему ты смеёшься? |
 
 ### Che, cosa, che cosa {level=A1}
 
-*Che, cosa, che cosa* — одно и то же, разница в регистре: *che cosa* — нейтрально, *cosa* — разговорно, *che* — коротко и часто в восклицаниях: *Che fai? = Cosa fai? = Che cosa fai?*
+*Che, cosa, che cosa* — одно и то же, разница в регистре: *che cosa* — нейтрально, *cosa* — разговорно, *che* — коротко и часто в восклицаниях: *Che fai? = Cosa fai? = Che cosa fai?* — Что ты делаешь?
 
 ### Che, quale {level=A2}
 
@@ -3974,50 +3972,50 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Quanto {level=A2}
 
-*Quanto* согласуется с существительным: *Quanto tempo? Quanta acqua? Quanti libri? Quante persone?* Как наречие не изменяется: *Quanto costa?*
+*Quanto* согласуется с существительным: *Quanto tempo? Quanta acqua? Quanti libri? Quante persone?* — Сколько времени? Сколько воды? Сколько книг? Сколько человек? Как наречие не изменяется: *Quanto costa?* — Сколько стоит?
 
 ### Вопросы с предлогами {level=A2}
 
-Предлог стоит перед вопросительным словом: *Con chi parli? Di che cosa parli? A chi scrivi? Da dove vieni? Per quanto tempo? Fino a quando?*
+Предлог стоит перед вопросительным словом: *Con chi parli? Di che cosa parli? A chi scrivi? Da dove vieni? Per quanto tempo? Fino a quando?* — С кем ты говоришь? О чём ты говоришь? Кому ты пишешь? Откуда ты? На сколько времени? До каких пор?
 
 ### Восклицания {level=B1}
 
 - *Che bello!* — Как красиво! *Che bella casa!* — Какой красивый дом!
 - *Quanto è bello!* — Как это красиво!
-- *Come sei bravo!* — Как ты молодец!
+- *Come sei bravo!* — Какой ты молодец!
 
 ### Косвенные вопросы {level=B1}
 
-- *Non so dove sia.* — Не знаю, где он (*congiuntivo* допустимо). *Non so dov'è.* (индикатив нормален).
+- *Non so dove sia.* — Не знаю, где он (congiuntivo — книжнее). *Non so dov'è.* — то же (indicativo в речи нормален).
 - *Mi chiedo se venga.* — Интересно, придёт ли он.
 - *Dimmi cosa vuoi.* — Скажи, что ты хочешь.
 
 ### Утвердительные вопросы {level=A2}
 
-Вопрос от утверждения: только интонация. *Vieni? Hai fame? Parli italiano?* Для подтверждения: *vero? no? eh?* — *Vieni, vero?*
+Вопрос от утверждения: только интонация. *Vieni? Hai fame? Parli italiano?* — Придёшь? Ты голоден? Говоришь по-итальянски? Для подтверждения: *vero? no? eh?* — «правда? да? а?»: *Vieni, vero?* — Ты придёшь, правда?
 
 ### Больше вопросов {level=A2}
 
 | Вопрос | Ответ | Перевод |
 |---|---|---|
-| *Che ore sono?* | *Sono le tre.* | Который час? |
-| *Che giorno è oggi?* | *È lunedì.* | Какой сегодня день? |
-| *Quanti anni hai?* | *Ho venti anni.* | Сколько тебе лет? |
-| *Quanto costa?* | *Costa dieci euro.* | Сколько стоит? |
-| *Da quanto tempo?* | *Da due anni.* | Как давно? |
-| *Come mai?* | *Perché ero stanco.* | Почему так? |
-| *Perché no?* | *Perché sì.* | Почему нет? |
+| *Che ore sono?* | *Sono le tre.* — Три часа. | Который час? |
+| *Che giorno è oggi?* | *È lunedì.* — Понедельник. | Какой сегодня день? |
+| *Quanti anni hai?* | *Ho venti anni.* — Мне двадцать лет. | Сколько тебе лет? |
+| *Quanto costa?* | *Costa dieci euro.* — Десять евро. | Сколько стоит? |
+| *Da quanto tempo?* | *Da due anni.* — Уже два года. | Как давно? |
+| *Come mai?* | *Perché ero stanco.* — Потому что я устал. | Почему так? |
+| *Perché no?* | *Perché sì.* — Потому что так. | Почему нет? |
 | *Come si dice…?* | *Si dice…* | Как сказать…? |
 | *Che significa…?* | *Significa…* | Что значит…? |
-| *Di che colore?* | *Rosso.* | Какого цвета? |
+| *Di che colore?* | *Rosso.* — Красного. | Какого цвета? |
 
 ### Вопросы с предлогами {level=A2}
 
 | Вопрос | Значение |
 |---|---|
 | *Di dove sei?* | Откуда ты? |
-| *Da dove vieni?* | Откуда ты приходишь? |
-| *A che ora?* | Во сколько? |
+| *Da dove vieni?* — Откуда ты идёшь? | Откуда ты приходишь? |
+| *A che ora?* — Во сколько? | Во сколько? |
 | *Con chi?* | С кем? |
 | *Per chi?* | Для кого? |
 | *Di che cosa si tratta?* | В чём дело? |
@@ -4032,23 +4030,23 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Che + сущ. + прил.** | *Che bella giornata!* | Какой чудесный день! |
 | **Quanto + прил.** | *Quanto è bello!* | Как красиво! |
 | **Come + глагол** | *Come sei bravo!* | Какой ты молодец! |
-| **Cosa + inf.** | *Cosa dici!* | Что ты говоришь! |
+| **Ma cosa / che + глагол** | *Ma cosa dici!* | Да что ты говоришь! |
 
 ### Косвенные вопросы {level=B1}
 
 | Прямой | Косвенный |
 |---|---|
-| *Dove vai?* | *Mi chiedo dove vada / vai.* |
-| *Chi è?* | *Non so chi sia / è.* |
-| *Quando arrivi?* | *Dimmi quando arrivi.* |
-| *Che fai?* | *Non so che cosa fai.* |
-| *Vieni?* | *Mi chiede se vengo.* |
+| *Dove vai?* — Куда ты идёшь? | *Mi chiedo dove vada / vai.* — Интересно, куда ты идёшь. |
+| *Chi è?* — Кто это? | *Non so chi sia / è.* — Не знаю, кто это. |
+| *Quando arrivi?* — Когда ты приедешь? | *Dimmi quando arrivi.* — Скажи, когда приедешь. |
+| *Che fai?* — Что ты делаешь? | *Non so che cosa fai.* — Не знаю, что ты делаешь. |
+| *Vieni?* — Придёшь? | *Mi chiede se vengo.* — Он спрашивает, приду ли я. |
 
 После *chiedersi, non sapere, dubitare* допустим congiuntivo в книжном стиле.
 
 ### Вопросительные частицы {level=B1}
 
-*Eh? Vero? No? Giusto? Ti piace, no?* — «верно?» В конце вопроса.
+*Eh? Vero? No? Giusto?* — «а? правда? да? верно?» Ставятся в конце вопроса: *Ti piace, no?* — Тебе же нравится, да?
 
 ## 27. Сравнения, превосходная степень и прилагательные {#сравнения-и-прилагательные}
 
@@ -4062,11 +4060,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | **più… di** | больше, чем (с существительным или местоимением) | *Marco è più alto di Paolo.* — Марко выше Паоло. |
 | **più… che** | больше, чем (с прилагательными, глаголами, предлогами) | *È più intelligente che bello.* — Он скорее умный, чем красивый. |
-| **meno… di / che** | меньше | *Ho meno tempo di te.* |
+| **meno… di / che** | меньше | *Ho meno tempo di te.* — У меня меньше времени, чем у тебя. |
 | **così… come, tanto… quanto** | так же, как | *Sono alto come te.* — Я такой же высокий, как ты. |
-| **uguale a, come** | такой же | *È uguale a me.* |
+| **uguale a, come** | такой же | *È uguale a me.* — Он такой же, как я. |
 
-**Di или che:** *Di* — перед существительным, местоимением, числом: *più di te, più di dieci*. *Che* — между двумя прилагательными, существительными (в сравнении количества), глаголами, наречиями: *più libri che penne*, *più bello che utile*, *è meglio parlare che tacere.*
+**Di или che:** *Di* — перед существительным, местоимением, числом: *più di te, più di dieci* — больше, чем ты; больше десяти. *Che* — между двумя прилагательными, существительными (в сравнении количества), глаголами, наречиями: *più libri che penne* — больше книг, чем ручек; *più bello che utile* — скорее красивый, чем полезный; *è meglio parlare che tacere* — лучше говорить, чем молчать.
 
 ### Превосходная степень {level=A2}
 
@@ -4074,9 +4072,9 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | **Относительная** | **il più + прил. + di / tra** | *Il più alto della classe.* — Самый высокий в классе. |
 | **Абсолютная** | **-issimo** или **molto + прил.** | *Bellissimo! = molto bello.* — Очень красивый. |
-| **Абсолютная (приставки)** | *stra-, super-, arci-* | *stracarico, superveloce, arcistufo* |
+| **Абсолютная (приставки)** | *stra-, super-, arci-* | *stracarico, superveloce, arcistufo* — перегруженный, сверхбыстрый, сытый по горло |
 
-Образование на *-issimo*: *alto → altissimo, bello → bellissimo, grande → grandissimo, felice → felicissimo.* Прилагательные на *-co, -go*: *ricco → ricchissimo, lungo → lunghissimo.* Для *-io*: *vecchio → vecchissimo, savio → saggissimo.*
+Образование на *-issimo*: *alto → altissimo, bello → bellissimo, grande → grandissimo, felice → felicissimo.* Прилагательные на *-co, -go*: *ricco → ricchissimo, lungo → lunghissimo.* Для *-io*: *vecchio → vecchissimo, saggio → saggissimo.*
 
 ### Неправильные степени {level=A2}
 
@@ -4091,7 +4089,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 Наречия: *bene → meglio → ottimamente / benissimo; male → peggio → pessimamente / malissimo; molto → più → moltissimo; poco → meno → pochissimo.*
 
-**Migliore / meglio:** *Migliore* — прилагательное (*il libro migliore*), *meglio* — наречие и предикатив (*Sto meglio. È meglio così.*).
+**Migliore / meglio:** *Migliore* — прилагательное (*il libro migliore* — лучшая книга), *meglio* — наречие и предикатив (*Sto meglio. È meglio così.* — Мне лучше. Так лучше).
 
 ### Положение прилагательного {level=A2}
 
@@ -4102,22 +4100,22 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *un uomo grande* — высокий / большой человек | *un grand'uomo / un grande uomo* — выдающийся человек | физический vs качественный смысл |
 | *un amico vecchio* — старый (по возрасту) друг | *un vecchio amico* — давний друг | возраст vs давность |
 | *un uomo povero* — бедный (без денег) | *un povero uomo* — бедняга | материальное vs жалость |
-| *una donna sola* — одинокая | *una sola donna* — одна-единственная | |
-| *una notizia certa* — достоверная | *una certa notizia* — некая | |
+| *una donna sola* — одинокая | *una sola donna* — одна-единственная | без пары vs число |
+| *una notizia certa* — достоверная | *una certa notizia* — некая | надёжность vs неопределённость |
 
-Часто ставятся **перед**: *bello, brutto, buono, cattivo, grande, piccolo, giovane, vecchio, nuovo* (но *nuovo* — после, когда «новенький»), а также порядковые и *altro*: *un bel giorno, una buona idea, il nuovo anno*.
+Часто ставятся **перед**: *bello, brutto, buono, cattivo, grande, piccolo, giovane, vecchio, nuovo* (но *nuovo* — после, когда «новенький»), а также порядковые и *altro*: *un bel giorno, una buona idea, il nuovo anno* — один прекрасный день, хорошая идея, новый год.
 
 ### Усечённые формы {level=B1}
 
 | Полная | Усечённая | Пример |
 |---|---|---|
-| **buono** | **buon** (м.), **buon'** (ж. + гласная) | *un buon amico, una buon'amica* |
-| **bello** | **bel** | *un bel libro* |
-| **grande** | **gran** | *un gran giorno* |
-| **santo** | **san** | *San Marco, Sant'Antonio* |
-| **quello** | **quel** | *quel libro* |
+| **buono** | **buon** (м.), **buon'** (ж. + гласная) | *un buon amico, una buon'amica* — хороший друг, хорошая подруга |
+| **bello** | **bel** | *un bel libro* — красивая книга |
+| **grande** | **gran** | *un gran giorno* — великий день |
+| **santo** | **san** | *San Marco, Sant'Antonio* — святой Марк, святой Антоний |
+| **quello** | **quel** | *quel libro* — та книга |
 
-### Цвета и «вещество» {level=B1}
+### Материал: *di* + существительное {level=B1}
 
 *Una camicia di cotone, una borsa di pelle.* — Рубашка из хлопка, сумка из кожи.
 
@@ -4141,7 +4139,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | meno… di | *Ha meno anni di me.* | Ему меньше лет, чем мне. |
 | meno… che | *Ho meno libri che penne.* | Книг у меня меньше, чем ручек. |
 | tanto… quanto | *È tanto bello quanto utile.* | Красиво и полезно. |
-| così… come | *È così alto come te.* | Такой же высокий, как ты. |
+| così… come | *È (così) alto come te.* | Такой же высокий, как ты. |
 | più… di quanto | *È più difficile di quanto pensassi.* | Труднее, чем я думал. |
 | più… di quello che | *È più caro di quello che pensavo.* | Дороже, чем я думал. |
 | *come* | *È bello come il sole.* | Красив, как солнце. |
@@ -4152,14 +4150,14 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Сравниваем | Слово | Пример |
 |---|---|---|
-| Два лица (имена, местоимения) | **di** | *Più alto di Paolo, più veloce di te.* |
-| Два прилагательных | **che** | *Più simpatico che bello.* |
-| Два существительных (количество) | **che** | *Più libri che penne.* |
-| Два глагола | **che** (или **di**) | *È più facile dire che fare.* |
-| Два наречия | **che** | *Più spesso che prima.* |
-| С предлогами | **che** | *Più a Roma che a Milano.* |
-| С числом | **di** | *Più di dieci.* |
-| С придаточным | **di quanto / di quello che** | *Più di quanto pensi.* |
+| Два лица (имена, местоимения) | **di** | *Più alto di Paolo, più veloce di te.* — Выше Паоло, быстрее тебя. |
+| Два прилагательных | **che** | *Più simpatico che bello.* — Скорее приятный, чем красивый. |
+| Два существительных (количество) | **che** | *Più libri che penne.* — Больше книг, чем ручек. |
+| Два глагола | **che** | *È più facile dire che fare.* — Легче сказать, чем сделать. |
+| Два наречия | **che** | *Meglio tardi che mai.* — Лучше поздно, чем никогда. |
+| С предлогами | **che** | *Più a Roma che a Milano.* — Больше в Риме, чем в Милане. |
+| С числом | **di** | *Più di dieci.* — Больше десяти. |
+| С придаточным | **di quanto / di quello che** | *Più di quanto pensi.* — Больше, чем ты думаешь. |
 
 ### Абсолютный превосходный {level=B1}
 
@@ -4174,7 +4172,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *ricco* | *ricchissimo* | очень богатый |
 | *facile* | *facilissimo* | очень лёгкий |
 
-**Наречия:** *benissimo, malissimo, tantissimo, pochissimo, prestissimo.* **Усилители:** *molto, assai, estremamente, straordinariamente.* **В разговоре:** *troppo bello, da morire, un sacco bello.*
+**Наречия:** *benissimo, malissimo, tantissimo, pochissimo, prestissimo* — отлично, ужасно, очень много, очень мало, очень скоро. **Усилители:** *molto, assai, estremamente, straordinariamente* — очень, весьма, крайне, необычайно. **В разговоре:** *troppo bello, da morire, un sacco bello* — ужас какой красивый, до смерти, жутко красивый.
 
 ### Чем больше, тем лучше: *più…, più…* {#чем-больше level=B1}
 
@@ -4192,11 +4190,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Тип прилагательных | Положение | Пример |
 |---|---|---|
-| Цвет, форма, национальность | после | *una casa rossa, un uomo italiano* |
-| Оценочные, частые | до или после | *una bella casa / una casa bella* |
-| Определяющие (число, местоимения) | до | *tre libri, molti amici, ogni giorno* |
-| *Stesso, altro, ultimo, primo* | до | *lo stesso libro, l'ultimo giorno* |
-| Эмоциональное выделение | до | *una magnifica giornata* |
+| Цвет, форма, национальность | после | *una casa rossa, un uomo italiano* — красный дом, итальянец |
+| Оценочные, частые | до или после | *una bella casa / una casa bella* — красивый дом |
+| Определяющие (число, местоимения) | до | *tre libri, molti amici, ogni giorno* — три книги, много друзей, каждый день |
+| *Stesso, altro, ultimo, primo* | до | *lo stesso libro, l'ultimo giorno* — та же книга, последний день |
+| Эмоциональное выделение | до | *una magnifica giornata* — великолепный день |
 
 ### Прилагательные: разное значение до и после {level=B2}
 
@@ -4207,10 +4205,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *povero* | бедняга | бедный |
 | *nuovo* | другой | новый |
 | *certo* | некий | достоверный |
-| *diverso* | разные | не такой |
+| *diverso* | несколько, разные (мн. ч.) | не такой, другой |
 | *unico* | единственный | уникальный |
 | *semplice* | простой, обычный | лёгкий |
-| *alto* | | высокий |
+| *alto* | верхний, высокопоставленный | высокий |
 | *caro* | дорогой (сердцу) | дорогой (цена) |
 
 - *Un caro amico* — дорогой друг; *un libro caro* — дорогая (по цене) книга.
@@ -4235,14 +4233,14 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Слово | Значение | Пример |
 |---|---|---|
 | **mai** | никогда (с *non*), когда-либо (в вопросе) | *Non vado mai.* — Никогда не хожу. *Sei mai stato in Italia?* — Ты когда-нибудь был в Италии? |
-| **sempre** | всегда | *Vado sempre al mare.* |
-| **spesso** | часто | *Esco spesso.* |
-| **qualche volta, a volte** | иногда | *Qualche volta resto a casa.* |
-| **raramente, di rado** | редко | *Esco raramente.* |
+| **sempre** | всегда | *Vado sempre al mare.* — Я всегда езжу на море. |
+| **spesso** | часто | *Esco spesso.* — Я часто выхожу. |
+| **qualche volta, a volte** | иногда | *Qualche volta resto a casa.* — Иногда я остаюсь дома. |
+| **raramente, di rado** | редко | *Esco raramente.* — Я редко выхожу. |
 
 ### Двойное отрицание {level=B1}
 
-В итальянском (как и в русском) отрицание **удваивается**: *Non vedo nessuno. Non ho mai visto niente. Non vado da nessuna parte.* Если отрицательное слово стоит **перед** глаголом, *non* не нужно: *Nessuno viene. Mai vedo nulla* → *Non vedo mai nulla.*
+В итальянском (как и в русском) отрицание **удваивается**: *Non vedo nessuno. Non ho mai visto niente. Non vado da nessuna parte.* — Я никого не вижу. Я никогда ничего не видел. Я никуда не иду. Но, в отличие от русского, если отрицательное слово стоит **перед** глаголом, *non* не нужно: *Nessuno viene.* — Никто не приходит (= *Non viene nessuno*).
 
 | Отрицание | Значение |
 |---|---|
@@ -4260,20 +4258,20 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **anche** | тоже, также, даже | *Vengo anche io.* — Я тоже приду. |
 | **neanche, nemmeno, neppure** | тоже не, даже не | *Non vengo neanche io.* — Я тоже не приду. *Non ha nemmeno chiamato.* — Он даже не позвонил. |
 | **pure** | тоже (разг.), «пожалуйста» | *Prendi pure.* — Бери, пожалуйста. |
-| **persino, perfino** | даже | *Perfino lui l'ha capito.* |
+| **persino, perfino** | даже | *Perfino lui l'ha capito.* — Даже он это понял. |
 
 ### Molto, tanto, troppo, poco, abbastanza {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **molto** | много, очень | *Mangio molto. È molto bello.* |
-| **tanto** | так много, столько | *Ho tanto lavoro.* |
+| **molto** | много, очень | *Mangio molto. È molto bello.* — Я много ем. Это очень красиво. |
+| **tanto** | так много, столько | *Ho tanto lavoro.* — У меня столько работы. |
 | **troppo** | слишком | *È troppo caro.* — Слишком дорого. |
-| **poco** | мало | *Ho poco tempo.* |
-| **abbastanza** | достаточно | *È abbastanza grande.* |
-| **un po'** | немного | *Parlo un po' d'italiano.* |
+| **poco** | мало | *Ho poco tempo.* — У меня мало времени. |
+| **abbastanza** | достаточно | *È abbastanza grande.* — Он довольно большой. |
+| **un po'** | немного | *Parlo un po' d'italiano.* — Я немного говорю по-итальянски. |
 
-Как прилагательные они согласуются: *molta gente, molti libri, tante cose, troppo tempo, troppa acqua.*
+Как прилагательные они согласуются: *molta gente, molti libri, tante cose, troppo tempo, troppa acqua* — много людей, много книг, много всего, слишком много времени, слишком много воды.
 
 ### Appena, proprio, mica, giusto {level=B1}
 
@@ -4283,27 +4281,27 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **proprio** | именно, действительно | *Proprio così!* — Именно так! *Non è proprio facile.* — Это не так уж и просто. |
 | **mica** | разг. отрицание | *Non sono mica stupido.* — Я вовсе не глупый. |
 | **giusto** | как раз | *Giusto in tempo.* — В самый раз. |
-| **soltanto, solo, solamente** | только | *Ho solo un euro.* |
+| **soltanto, solo, solamente** | только | *Ho solo un euro.* — У меня только один евро. |
 
 ### Ormai, intanto, ancora {level=B1}
 
 - *Ormai è tardi.* — Теперь уже поздно.
 - *Intanto aspetta.* — А пока подожди.
 
-### Больше о paired words {level=B1}
+### Ещё пары {level=B1}
 
 | Пара | Различие | Пример |
 |---|---|---|
-| **già / ancora** | уже / ещё | *Hai già mangiato? — No, non ancora.* |
-| **ancora / di nuovo** | ещё / снова | *Ancora una volta. Di nuovo qui!* |
-| **mai / sempre** | никогда / всегда | *Non vado mai. Vado sempre.* |
-| **mai (вопрос)** | когда-нибудь | *Sei mai stato a Roma?* |
-| **più / di più** | больше | *Voglio di più.* |
-| **non più / ancora** | больше не / всё ещё | *Non lavoro più. Lavoro ancora.* |
-| **ormai / già** | теперь уже / уже | *Ormai è tardi.* |
-| **appena / non appena** | только что / как только | *Sono appena arrivato. Non appena arrivo, ti chiamo.* |
-| **ancora / pure / perfino** | ещё / тоже / даже | |
-| **mica / affatto** | вовсе не | *Non sono mica stanco. Non è affatto vero.* |
+| **già / ancora** | уже / ещё | *Hai già mangiato? — No, non ancora.* — Ты уже поел? — Нет ещё. |
+| **ancora / di nuovo** | ещё / снова | *Ancora una volta. Di nuovo qui!* — Ещё раз. Снова здесь! |
+| **mai / sempre** | никогда / всегда | *Non vado mai. Vado sempre.* — Я никогда не хожу. Я всегда хожу. |
+| **mai (вопрос)** | когда-нибудь | *Sei mai stato a Roma?* — Ты когда-нибудь был в Риме? |
+| **più / di più** | больше | *Voglio di più.* — Я хочу больше. |
+| **non più / ancora** | больше не / всё ещё | *Non lavoro più. Lavoro ancora.* — Я больше не работаю. Я ещё работаю. |
+| **ormai / già** | теперь уже / уже | *Ormai è tardi.* — Теперь уже поздно. |
+| **appena / non appena** | только что / как только | *Sono appena arrivato. Non appena arrivo, ti chiamo.* — Я только что приехал. Как только приеду, позвоню. |
+| **ancora / pure / perfino** | опять / тоже / даже | *Ancora lui! Pure lui! Perfino lui!* — Опять он! И он тоже! Даже он! |
+| **mica / affatto** | вовсе не | *Non sono mica stanco. Non è affatto vero.* — Я вовсе не устал. Это совсем не так. |
 
 ### Anche, neanche: схема {level=A2}
 
@@ -4315,17 +4313,17 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Отрицание о другом | *Non viene neanche lui.* | Он тоже не придёт. |
 | Усиление | *Non ha nemmeno chiamato.* | Он даже не позвонил. |
 
-*Neanche, nemmeno, neppure* — синонимы; при глаголе после них *non* не нужно, если они стоят перед глаголом: *Neanche lui viene.* (= *Non viene neanche lui.*)
+*Neanche, nemmeno, neppure* — синонимы. Если они стоят перед глаголом, *non* не нужно: *Neanche lui viene.* — Он тоже не придёт (= *Non viene neanche lui.*).
 
 ### Molto, tanto, troppo, poco: употребление {level=A2}
 
 | | Прилагательное (согласуется) | Наречие (не меняется) |
 |---|---|---|
-| **molto** | *molti libri, molta gente* | *molto bello, parlo molto* |
-| **tanto** | *tanti amici, tanta pazienza* | *tanto bello, ho tanto lavorato* |
-| **troppo** | *troppi libri, troppa fretta* | *troppo caro, mangia troppo* |
-| **poco** | *pochi amici, poca acqua* | *poco bello, dorme poco* |
-| **abbastanza** | *abbastanza soldi* | *abbastanza bene* |
+| **molto** | *molti libri, molta gente* — много книг, много людей | *molto bello, parlo molto* — очень красивый, я много говорю |
+| **tanto** | *tanti amici, tanta pazienza* — много друзей, много терпения | *tanto bello, ho tanto lavorato* — такой красивый, я столько работал |
+| **troppo** | *troppi libri, troppa fretta* — слишком много книг, слишком большая спешка | *troppo caro, mangia troppo* — слишком дорогой, он слишком много ест |
+| **poco** | *pochi amici, poca acqua* — мало друзей, мало воды | *poco bello, dorme poco* — не очень красивый, он мало спит |
+| **abbastanza** | *abbastanza soldi* — достаточно денег | *abbastanza bene* — довольно хорошо |
 
 ### Molti или tanti: в чём разница {level=B1}
 
@@ -4359,7 +4357,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Слово | Пример | Значение |
 |---|---|---|
-| **mica** | *Non è mica male.* | вовсе не плохо |
+| **mica** | *Non è mica male.* — Совсем неплохо. | вовсе не плохо |
 | **proprio** | *Proprio ora!* | именно сейчас |
 | **affatto** | *Non è affatto vero.* | совсем не |
 | **per niente** | *Non mi piace per niente.* | совсем не нравится |
@@ -4391,20 +4389,20 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **bensì** | а (после отрицания) | *Non è bianco, bensì nero.* — Он не белый, а чёрный. |
 | **invece** | а, напротив | *Io esco, lui invece resta.* — Я выхожу, а он остаётся. |
 | **anzi** | даже, напротив | *Non mi dà fastidio, anzi, mi piace.* — Меня это не беспокоит, наоборот, нравится. |
-| **tuttavia, comunque** | тем не менее | *Tuttavia, ha ragione.* |
-| **eppure** | и всё же | *Eppure si muove.* |
+| **tuttavia, comunque** | тем не менее | *Tuttavia, ha ragione.* — Тем не менее он прав. |
+| **eppure** | и всё же | *Eppure si muove.* — И всё-таки она вертится. |
 
-**Sino / ma:** *Non X ma Y*: *Non è stanco, ma triste.* Если стоят два утверждения, противопоставленные по смыслу, предпочтителен *bensì* или *ma*.
+**«Не X, а Y»:** *Non è stanco, ma triste.* — Он не усталый, а грустный. В этой схеме возможны *ma* и книжное *bensì*, но не *però*.
 
 ### Perché, poiché, siccome, dato che, visto che {level=B1}
 
 | Слово | Значение | Позиция | Пример |
 |---|---|---|---|
-| **perché** | потому что, почему, чтобы | в начале, в середине | *Non vengo perché sono stanco.* |
-| **poiché** | поскольку | обычно в начале | *Poiché è tardi, vado.* |
-| **siccome** | так как | в начале | *Siccome piove, resto a casa.* |
-| **dato che, visto che** | раз, поскольку | в начале | *Visto che sei qui, aiutami.* |
-| **perché + congiuntivo** | чтобы | цель | *Lo dico perché tu capisca.* |
+| **perché** | потому что, почему, чтобы | «потому что» — после главной части | *Non vengo perché sono stanco.* — Я не приду, потому что устал. |
+| **poiché** | поскольку | обычно в начале | *Poiché è tardi, vado.* — Поскольку уже поздно, я пойду. |
+| **siccome** | так как | в начале | *Siccome piove, resto a casa.* — Раз идёт дождь, я остаюсь дома. |
+| **dato che, visto che** | раз, поскольку | в начале | *Visto che sei qui, aiutami.* — Раз ты здесь, помоги мне. |
+| **perché + congiuntivo** | чтобы | цель | *Lo dico perché tu capisca.* — Говорю это, чтобы ты понял. |
 
 *Perché* — «почему» (вопрос) и «потому что» (ответ). В письме нет разделения, как в испанском (*por qué / porque*).
 
@@ -4412,79 +4410,79 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **se** | если, ли | *Se vieni, ti aspetto. Non so se viene.* |
+| **se** | если, ли | *Se vieni, ti aspetto. Non so se viene.* — Если придёшь, я тебя подожду. Не знаю, придёт ли он. |
 | **sé** | себя (ударное) | *Pensa solo a sé.* — Думает только о себе. |
-| **sì** | да | *Sì, vengo.* |
-| **si** | себя, безличное | *Si lava. Si dice che…* |
+| **sì** | да | *Sì, vengo.* — Да, приду. |
+| **si** | себя, безличное | *Si lava. Si dice che…* — Он моется. Говорят, что… |
 
 ### Che как союз {level=B1}
 
-*Che* — «что» (союз), «чем» (сравнение), «чтобы» (с congiuntivo): *Dico che vengo. È più alto che bello. Voglio che tu venga.*
+*Che* — «что» (союз), «чем» (сравнение), «чтобы» (с congiuntivo): *Dico che vengo. È più bello che utile. Voglio che tu venga.* — Я говорю, что приду. Это скорее красиво, чем полезно. Хочу, чтобы ты пришёл.
 
 ### Quindi, dunque, perciò, allora {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **quindi** | поэтому, итак | *Ho fame, quindi mangio.* |
-| **dunque** | итак | *Dunque, cominciamo.* |
-| **perciò** | поэтому | *Era tardi, perciò sono uscito.* |
-| **allora** | тогда, итак | *Allora, che facciamo?* |
+| **quindi** | поэтому, итак | *Ho fame, quindi mangio.* — Я голоден, поэтому ем. |
+| **dunque** | итак | *Dunque, cominciamo.* — Итак, начнём. |
+| **perciò** | поэтому | *Era tardi, perciò sono uscito.* — Было поздно, поэтому я ушёл. |
+| **allora** | тогда, итак | *Allora, che facciamo?* — Ну, что будем делать? |
 
 ### Ma, però, anzi: оттенки {level=B2}
 
 | Слово | Оттенок | Пример |
 |---|---|---|
 | **ma** | прямое противопоставление | *È bravo ma pigro.* — Способный, но ленивый. |
-| **però** | смягчённое «но» | *È caro, però è buono.* |
-| **bensì** | «а» после отрицания | *Non è lui, bensì lei.* |
-| **anzi** | наоборот, даже | *Non è brutto, anzi è bellissimo.* |
-| **invece** | противопоставление | *Io mangio, lui invece dorme.* |
-| **mentre** | тогда как | *Io lavoro, mentre lui dorme.* |
-| **tuttavia** | тем не менее | *Tuttavia ha ragione.* |
-| **comunque** | всё равно | *Comunque vada, ti aiuto.* |
-| **eppure** | а всё-таки | *Eppure è vero.* |
-| **piuttosto** | скорее | *Piuttosto che stare qui, esco.* |
-| **al contrario** | наоборот | *Al contrario, è molto gentile.* |
-| **d'altra parte** | с другой стороны | *D'altra parte, è vero.* |
+| **però** | смягчённое «но» | *È caro, però è buono.* — Дорого, зато вкусно. |
+| **bensì** | «а» после отрицания | *Non è lui, bensì lei.* — Это не он, а она. |
+| **anzi** | наоборот, даже | *Non è brutto, anzi è bellissimo.* — Это не некрасиво, наоборот, прекрасно. |
+| **invece** | противопоставление | *Io mangio, lui invece dorme.* — Я ем, а он спит. |
+| **mentre** | тогда как | *Io lavoro, mentre lui dorme.* — Я работаю, тогда как он спит. |
+| **tuttavia** | тем не менее | *Tuttavia ha ragione.* — Тем не менее он прав. |
+| **comunque** | всё равно | *Comunque vada, ti aiuto.* — Как бы ни вышло, я тебе помогу. |
+| **eppure** | а всё-таки | *Eppure è vero.* — И всё-таки это правда. |
+| **piuttosto** | скорее | *Piuttosto che stare qui, esco.* — Чем сидеть здесь, лучше выйду. |
+| **al contrario** | наоборот | *Al contrario, è molto gentile.* — Наоборот, он очень любезен. |
+| **d'altra parte** | с другой стороны | *D'altra parte, è vero.* — С другой стороны, это правда. |
 
 ### Perché: «почему» и «потому что» {level=B1}
 
 | Значение | Конструкция | Пример |
 |---|---|---|
-| Вопрос | *Perché?* | *Perché ridi?* |
-| Ответ | *Perché + ind.* | *Perché sono felice.* |
-| Цель | *Perché + cong.* | *Lo dico perché tu capisca.* |
-| Причина (формально) | *Poiché, siccome, dato che* | *Poiché piove…* |
-| Результат | *Per cui, cosicché* | *Era tardi, per cui sono uscito.* |
+| Вопрос | *Perché?* | *Perché ridi?* — Почему ты смеёшься? |
+| Ответ | *Perché + ind.* | *Perché sono felice.* — Потому что я счастлив. |
+| Цель | *Perché + cong.* | *Lo dico perché tu capisca.* — Говорю это, чтобы ты понял. |
+| Причина (формально) | *Poiché, siccome, dato che* | *Poiché piove…* — Поскольку идёт дождь… |
+| Результат | *Per cui, cosicché* | *Era tardi, per cui sono uscito.* — Было поздно, так что я ушёл. |
 
 ### Se / sé / sì {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **se** | если, ли | *Se vieni, ti aspetto. Non so se viene.* |
-| **sé** | себя (после предлога) | *Pensa solo a sé.* |
-| **sì** | да | *Sì, vengo.* |
-| **si** | себя (безуд.) | *Si lava.* |
-| **ne** | из этого | *Ne ho.* |
-| **né** | ни | *Né lui né lei.* |
-| **ci** | нас, там | *Ci vedono. Ci vado.* |
-| **là / la** | там / артикль | *Là c'è la casa.* |
-| **lì / li** | там / их | *Li vedo lì.* |
-| **tè / te** | чай / тебя | *Il tè è per te.* |
-| **dà / da** | даёт / от | *Dà da bere.* |
+| **se** | если, ли | *Se vieni, ti aspetto. Non so se viene.* — Если придёшь, я тебя подожду. Не знаю, придёт ли он. |
+| **sé** | себя (после предлога) | *Pensa solo a sé.* — Он думает только о себе. |
+| **sì** | да | *Sì, vengo.* — Да, приду. |
+| **si** | себя (безуд.) | *Si lava.* — Он моется. |
+| **ne** | из этого | *Ne ho.* — У меня есть (немного этого). |
+| **né** | ни | *Né lui né lei.* — Ни он, ни она. |
+| **ci** | нас, там | *Ci vedono. Ci vado.* — Они нас видят. Я туда иду. |
+| **là / la** | там / артикль | *Là c'è la casa.* — Там дом. |
+| **lì / li** | там / их | *Li vedo lì.* — Я вижу их там. |
+| **tè / te** | чай / тебя | *Il tè è per te.* — Чай — для тебя. |
+| **dà / da** | даёт / от | *Dà da bere.* — Он даёт попить. |
 
 ### Che: многофункциональное слово {level=B2}
 
 | Функция | Пример |
 |---|---|
-| Относительное местоимение | *Il libro che leggo.* |
-| Союз «что» | *Dico che vengo.* |
-| «Чем» в сравнении | *Più bello che utile.* |
-| Союз в желании | *Voglio che tu venga.* |
-| В восклицании | *Che bello!* |
-| «Что» вопросительное | *Che fai?* |
-| «Потому что» (разг.) | *Vieni, che è tardi.* |
-| «Чтобы» (разг.) | *Corri che non lo perdi.* |
+| Относительное местоимение | *Il libro che leggo.* — Книга, которую я читаю. |
+| Союз «что» | *Dico che vengo.* — Говорю, что приду. |
+| «Чем» в сравнении | *Più bello che utile.* — Скорее красиво, чем полезно. |
+| Союз в желании | *Voglio che tu venga.* — Хочу, чтобы ты пришёл. |
+| В восклицании | *Che bello!* — Как красиво! |
+| «Что» вопросительное | *Che fai?* — Что ты делаешь? |
+| «Потому что» (разг.) | *Vieni, che è tardi.* — Идём, а то поздно. |
+| «А то» (разг.) | *Corri, che perdi il treno!* — Беги, а то опоздаешь на поезд! |
 
 ## 30. Предлоги: per, da, a, in, di, su, con, tra / fra {#предлоги}
 
@@ -4500,7 +4498,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Причина** | *Per questo motivo.* — По этой причине. *Grazie per l'aiuto.* — Спасибо за помощь. |
 | **Путь, через** | *Passo per Roma.* — Еду через Рим. |
 | **Срок, на** | *Per due settimane.* — На две недели. |
-| **Цена, за** | *Pago per questo.* |
+| **Цена, за** | *Pago per questo.* — Я за это плачу. |
 | **Направление, в** | *Parto per Roma.* — Еду в Рим. |
 | **Per + инфинитив** | *Studio per imparare.* — Учусь, чтобы научиться. |
 
@@ -4510,11 +4508,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|
 | **Отправная точка** | *Vengo da Roma.* — Я из Рима. |
 | **Время с** | *Da lunedì.* — С понедельника. *Da due anni.* — Уже два года. |
-| **Агент пассива** | *Scritto da Eco.* |
+| **Агент пассива** | *Scritto da Eco.* — Написано Эко. |
 | **К, у (человека)** | *Vado dal medico.* — Иду к врачу. |
 | **Назначение** | *Una tazza da tè.* — Чайная чашка. |
 | **Как, в качестве** | *Da bambino.* — Ребёнком. |
-| **Следствие** | *Tanto da…* |
+| **Следствие** | *Ero stanco tanto da non parlare.* — Я так устал, что не мог говорить. |
 
 ### Per или da (о времени) {level=B1}
 
@@ -4529,45 +4527,45 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Значение | A | In |
 |---|---|---|
-| Город | *a Roma* | — |
-| Страна | — | *in Italia* |
-| Время суток | *a mezzanotte, alle otto* | *in mattinata* |
-| Месяц, год, сезон | — | *in maggio, nel 2020, in estate* |
-| Транспорт | *a piedi, a cavallo* | *in treno, in macchina* |
-| Здание | *a scuola, a teatro* | *in chiesa, in banca* |
-| Цель | *Vado a mangiare* | — |
+| Город | *a Roma* — в Риме | — |
+| Страна | — | *in Italia* — в Италии |
+| Время суток | *a mezzanotte, alle otto* — в полночь, в восемь | *in mattinata* — в течение утра |
+| Месяц, год, сезон | *a maggio* — в мае | *in maggio, nel 2020, in estate* — в мае, в 2020 году, летом |
+| Транспорт | *a piedi, a cavallo* — пешком, верхом | *in treno, in macchina* — на поезде, на машине |
+| Здание | *a scuola, a teatro* — в школе, в театре | *in chiesa, in banca* — в церкви, в банке |
+| Цель | *Vado a mangiare* — Иду поесть | — |
 
 ### Di {level=A2}
 
 | Значение | Пример |
 |---|---|
-| **Принадлежность** | *Il libro di Maria.* |
-| **Материал** | *Una borsa di pelle.* |
-| **Тема** | *Parlo di te.* |
-| **Происхождение** | *Sono di Roma.* |
-| **Сравнение** | *Più alto di me.* |
-| **Время** | *Di sera, di mattina.* |
-| **Количество** | *Un chilo di pane.* |
+| **Принадлежность** | *Il libro di Maria.* — Книга Марии. |
+| **Материал** | *Una borsa di pelle.* — Кожаная сумка. |
+| **Тема** | *Parlo di te.* — Говорю о тебе. |
+| **Происхождение** | *Sono di Roma.* — Я из Рима. |
+| **Сравнение** | *Più alto di me.* — Выше меня. |
+| **Время** | *Di sera, di mattina.* — Вечером, утром. |
+| **Количество** | *Un chilo di pane.* — Килограмм хлеба. |
 
 ### Su {level=A2}
 
 | Значение | Пример |
 |---|---|
-| **На** | *Il libro è sul tavolo.* |
-| **О (о теме)** | *Un libro sulla storia.* |
-| **Около (о числе)** | *Su cento persone.* |
+| **На** | *Il libro è sul tavolo.* — Книга на столе. |
+| **О (о теме)** | *Un libro sulla storia.* — Книга об истории. |
+| **Около (о числе)** | *Un uomo sui quarant'anni.* — Мужчина лет сорока. |
 
 ### Con {level=A2}
 
 | Значение | Пример |
 |---|---|
-| **С (вместе)** | *Esco con Maria.* |
-| **С (инструментом)** | *Scrivo con la penna.* |
-| **С (манера)** | *Parla con calma.* |
+| **С (вместе)** | *Esco con Maria.* — Выхожу с Марией. |
+| **С (инструментом)** | *Scrivo con la penna.* — Пишу ручкой. |
+| **С (манера)** | *Parla con calma.* — Он говорит спокойно. |
 
 ### Tra, fra {level=A2}
 
-*Tra* и *fra* — одно и то же: «между, среди, через». *Tra amici. Fra me e te. Tra due ore.* Выбирают по благозвучию (избегая повторения *tra… tra*).
+*Tra* и *fra* — одно и то же: «между, среди, через». *Tra amici. Fra me e te. Tra due ore.* — Среди друзей. Между мной и тобой. Через два часа. Выбирают по благозвучию (избегая повторения *tra… tra*).
 
 ### Сравнение с испанским por/para
 
@@ -4603,61 +4601,60 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Значение | Пример |
 |---|---|
-| Из, от | *Vengo da Roma. Da qui a lì.* |
-| К, у человека | *Vado dal dentista. Sto da mia madre.* |
-| С (времени) | *Da lunedì. Da quando sei qui?* |
-| Агент | *Scritto da Dante.* |
-| Назначение | *Una camera da letto. Una macchina da scrivere.* |
-| Для (целью) | *Qualcosa da bere. Niente da mangiare.* |
-| Как | *Da bambino. Da amico.* |
-| Следствие | *Così stanco da non parlare.* |
-| Отличие | *Diverso da me.* |
-| Вид | *Un uomo dai capelli neri.* |
+| Из, от | *Vengo da Roma. Da qui a lì.* — Я из Рима. Отсюда дотуда. |
+| К, у человека | *Vado dal dentista. Sto da mia madre.* — Иду к зубному. Я у мамы. |
+| С (времени) | *Da lunedì. Da quando sei qui?* — С понедельника. С каких пор ты здесь? |
+| Агент | *Scritto da Dante.* — Написано Данте. |
+| Назначение | *Una camera da letto. Una macchina da scrivere.* — Спальня. Пишущая машинка. |
+| Для (целью) | *Qualcosa da bere. Niente da mangiare.* — Что-нибудь попить. Нечего есть. |
+| Как | *Da bambino. Da amico.* — В детстве. Как друг. |
+| Следствие | *Così stanco da non parlare.* — Такой усталый, что не говорит. |
+| Отличие | *Diverso da me.* — Не такой, как я. |
+| Вид | *Un uomo dai capelli neri.* — Мужчина с чёрными волосами. |
 
 ### In или a: детали {level=B1}
 
 | | A | IN |
 |---|---|---|
 | Города | *a Roma* | — |
-| Страны | — | *in Italia* |
-| Острова мелкие | *a Capri* | |
-| Острова крупные | | *in Sicilia* |
+| Страны | — | *in Italia* — в Италии |
+| Острова мелкие | *a Capri* | — |
+| Острова крупные | — | *in Sicilia* |
 | Места | *a scuola, a casa, a teatro* | *in ufficio, in banca, in chiesa* |
-| Улицы | *in via, in corso* | *a via* — редко |
-| Площади | *in piazza* | |
+| Улицы, площади | — | *in via Roma, in corso Italia, in piazza* |
 | Время | *alle otto* | *in estate, in giugno* |
-| Транспорт | *a piedi, a cavallo* | *in treno, in macchina, in aereo* |
+| Транспорт | *a piedi, a cavallo* — пешком, верхом | *in treno, in macchina, in aereo* |
 | Материал, способ | *a mano, a macchina* | *in legno, in oro* |
 
 ### Di: детали {level=B1}
 
 | Значение | Пример |
 |---|---|
-| Принадлежность | *il libro di Marco* |
-| Место | *Sono di Roma.* |
-| Материал | *una casa di legno* |
-| Содержание | *un bicchiere di vino* |
-| Тема | *Parlo di politica.* |
-| Время | *di notte, di giorno* |
-| Причина | *Muoio di fame.* |
-| Сравнение | *più grande di me* |
-| Размер | *una strada di dieci metri* |
-| Партитив | *del pane* |
+| Принадлежность | *il libro di Marco* — книга Марко |
+| Место | *Sono di Roma.* — Я из Рима. |
+| Материал | *una casa di legno* — деревянный дом |
+| Содержание | *un bicchiere di vino* — бокал вина |
+| Тема | *Parlo di politica.* — Говорю о политике. |
+| Время | *di notte, di giorno* — ночью, днём |
+| Причина | *Muoio di fame.* — Умираю с голоду. |
+| Сравнение | *più grande di me* — больше меня |
+| Размер | *una strada di dieci metri* — дорога в десять метров |
+| Партитив | *del pane* — (немного) хлеба |
 
 ### Con, su, tra: детали {level=B1}
 
 | Предлог | Значение | Пример |
 |---|---|---|
-| **con** | вместе | *Esco con Maria.* |
-| | инструмент | *Scrivo con la penna.* |
-| | манера | *Parla con calma.* |
-| | содержание | *Un caffè con latte.* |
-| **su** | на | *Il libro è sul tavolo.* |
-| | о | *Un libro su Roma.* |
-| | приблизительно | *Su cento persone.* |
-| **tra / fra** | между | *Tra me e te.* |
-| | через (время) | *Tra due ore.* |
-| | среди | *Tra amici.* |
+| **con** | вместе | *Esco con Maria.* — Выхожу с Марией. |
+| | инструмент | *Scrivo con la penna.* — Пишу ручкой. |
+| | манера | *Parla con calma.* — Он говорит спокойно. |
+| | содержание | *Un caffè con latte.* — Кофе с молоком. |
+| **su** | на | *Il libro è sul tavolo.* — Книга на столе. |
+| | о | *Un libro su Roma.* — Книга о Риме. |
+| | приблизительно | *Costa sui cento euro.* — Стоит около ста евро. |
+| **tra / fra** | между | *Tra me e te.* — Между мной и тобой. |
+| | через (время) | *Tra due ore.* — Через два часа. |
+| | среди | *Tra amici.* — Среди друзей. |
 
 ### Сравнение с испанским por/para
 
@@ -4683,66 +4680,66 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Глагол | Перевод | Пример |
 |---|---|---|
-| *pensare a* | думать о | *Penso a te.* |
-| *credere a* | верить кому | *Credo a Maria.* |
-| *rispondere a* | отвечать | *Rispondo alla lettera.* |
-| *telefonare a* | звонить | *Telefono a Paolo.* |
-| *assomigliare a* | быть похожим | *Assomiglia a suo padre.* |
-| *aiutare a* + inf. | помогать | *Ti aiuto a studiare.* |
-| *cominciare a* + inf. | начинать | *Comincio a capire.* |
-| *imparare a* + inf. | учиться | *Imparo a guidare.* |
-| *riuscire a* + inf. | удаваться | *Riesco a dormire.* |
-| *continuare a* + inf. | продолжать | *Continuo a leggere.* |
-| *invitare a* | приглашать | *Ti invito a cena.* |
-| *abituarsi a* | привыкать | *Mi abituo al freddo.* |
-| *rinunciare a* | отказываться | *Rinuncio al viaggio.* |
+| *pensare a* | думать о | *Penso a te.* — Думаю о тебе. |
+| *credere a* | верить кому | *Credo a Maria.* — Верю Марии. |
+| *rispondere a* | отвечать | *Rispondo alla lettera.* — Отвечаю на письмо. |
+| *telefonare a* | звонить | *Telefono a Paolo.* — Звоню Паоло. |
+| *assomigliare a* | быть похожим | *Assomiglia a suo padre.* — Он похож на своего отца. |
+| *aiutare a* + inf. | помогать | *Ti aiuto a studiare.* — Помогаю тебе учиться. |
+| *cominciare a* + inf. | начинать | *Comincio a capire.* — Начинаю понимать. |
+| *imparare a* + inf. | учиться | *Imparo a guidare.* — Учусь водить. |
+| *riuscire a* + inf. | удаваться | *Riesco a dormire.* — Мне удаётся поспать. |
+| *continuare a* + inf. | продолжать | *Continuo a leggere.* — Продолжаю читать. |
+| *invitare a* | приглашать | *Ti invito a cena.* — Приглашаю тебя на ужин. |
+| *abituarsi a* | привыкать | *Mi abituo al freddo.* — Привыкаю к холоду. |
+| *rinunciare a* | отказываться | *Rinuncio al viaggio.* — Отказываюсь от поездки. |
 
 ### С предлогом di {level=B1}
 
 | Глагол | Перевод | Пример |
 |---|---|---|
-| *parlare di* | говорить о | *Parlo di sport.* |
-| *pensare di* + inf. | думать (собираться) | *Penso di partire.* |
-| *dipendere da* | зависеть от | *Dipende da te.* |
-| *finire di* | заканчивать | *Finisco di lavorare.* |
-| *smettere di* | бросить | *Smetto di fumare.* |
-| *decidere di* | решить | *Ho deciso di partire.* |
-| *dimenticare di* | забыть | *Ho dimenticato di chiamare.* |
-| *ricordarsi di* | помнить | *Mi ricordo di te.* |
-| *avere bisogno di* | нуждаться | *Ho bisogno di aiuto.* |
-| *innamorarsi di* | влюбиться | *Mi sono innamorato di lei.* |
-| *sognare di* | мечтать | *Sogno di viaggiare.* |
-| *accorgersi di* | заметить | *Mi sono accorto dell'errore.* |
-| *dubitare di* | сомневаться | *Dubito di lui.* |
-| *vergognarsi di* | стыдиться | *Mi vergogno di me.* |
-| *aver paura di* | бояться | *Ho paura del buio.* |
+| *parlare di* | говорить о | *Parlo di sport.* — Говорю о спорте. |
+| *pensare di* + inf. | думать (собираться) | *Penso di partire.* — Думаю уехать. |
+| *finire di* | заканчивать | *Finisco di lavorare.* — Заканчиваю работать. |
+| *smettere di* | бросить | *Smetto di fumare.* — Бросаю курить. |
+| *decidere di* | решить | *Ho deciso di partire.* — Я решил уехать. |
+| *dimenticare di* | забыть | *Ho dimenticato di chiamare.* — Я забыл позвонить. |
+| *ricordarsi di* | помнить | *Mi ricordo di te.* — Я помню о тебе. |
+| *avere bisogno di* | нуждаться | *Ho bisogno di aiuto.* — Мне нужна помощь. |
+| *innamorarsi di* | влюбиться | *Mi sono innamorato di lei.* — Я в неё влюбился. |
+| *sognare di* | мечтать | *Sogno di viaggiare.* — Мечтаю путешествовать. |
+| *accorgersi di* | заметить | *Mi sono accorto dell'errore.* — Я заметил ошибку. |
+| *dubitare di* | сомневаться | *Dubito di lui.* — Я в нём сомневаюсь. |
+| *vergognarsi di* | стыдиться | *Mi vergogno di me.* — Мне за себя стыдно. |
+| *aver paura di* | бояться | *Ho paura del buio.* — Я боюсь темноты. |
 
-### С предлогом su, in, con, per {level=B1}
+### С предлогами su, in, con, per, da {level=B1}
 
 | Глагол | Перевод | Пример |
 |---|---|---|
-| *contare su* | рассчитывать на | *Conto su di te.* |
-| *credere in* | верить в | *Credo in Dio.* |
-| *consistere in* | состоять в | *Consiste in tre parti.* |
-| *entrare in* | войти в | *Entro in casa.* |
-| *sposarsi con* | жениться на | *Si sposa con Maria.* |
-| *scusarsi per* | извиняться за | *Mi scuso per il ritardo.* |
-| *ringraziare per* | благодарить за | *Ti ringrazio per l'aiuto.* |
-| *litigare con* | ссориться с | *Ho litigato con lui.* |
-| *arrabbiarsi con / per* | злиться | *Mi arrabbio con te per questo.* |
+| *contare su* | рассчитывать на | *Conto su di te.* — Рассчитываю на тебя. |
+| *credere in* | верить в | *Credo in Dio.* — Я верю в Бога. |
+| *consistere in* | состоять в | *Consiste in tre parti.* — Состоит из трёх частей. |
+| *dipendere da* | зависеть от | *Dipende da te.* — Это зависит от тебя. |
+| *entrare in* | войти в | *Entro in casa.* — Вхожу в дом. |
+| *sposarsi con* | жениться на | *Si sposa con Maria.* — Он женится на Марии. |
+| *scusarsi per* | извиняться за | *Mi scuso per il ritardo.* — Прошу прощения за опоздание. |
+| *ringraziare per* | благодарить за | *Ti ringrazio per l'aiuto.* — Благодарю тебя за помощь. |
+| *litigare con* | ссориться с | *Ho litigato con lui.* — Я с ним поссорился. |
+| *arrabbiarsi con / per* | злиться | *Mi arrabbio con te per questo.* — Я злюсь на тебя за это. |
 
 ### Без предлога {level=A2}
 
 | Глагол | Перевод | Пример |
 |---|---|---|
-| *amare* | любить | *Amo Maria.* |
-| *ascoltare* | слушать | *Ascolto la musica.* |
-| *aspettare* | ждать | *Aspetto il treno.* |
-| *cercare* | искать | *Cerco le chiavi.* |
-| *guardare* | смотреть | *Guardo la TV.* |
-| *pagare* | платить | *Pago il conto.* |
-| *prendere* | брать | *Prendo il treno.* |
-| *volere, potere, dovere, sapere* + inf. | хотеть, мочь… | *Voglio mangiare.* |
+| *amare* | любить | *Amo Maria.* — Я люблю Марию. |
+| *ascoltare* | слушать | *Ascolto la musica.* — Слушаю музыку. |
+| *aspettare* | ждать | *Aspetto il treno.* — Жду поезд. |
+| *cercare* | искать | *Cerco le chiavi.* — Ищу ключи. |
+| *guardare* | смотреть | *Guardo la TV.* — Смотрю телевизор. |
+| *pagare* | платить | *Pago il conto.* — Плачу по счёту. |
+| *prendere* | брать | *Prendo il treno.* — Еду на поезде. |
+| *volere, potere, dovere, sapere* + inf. | хотеть, мочь… | *Voglio mangiare.* — Хочу есть. |
 
 ### Различающиеся значения {level=B2}
 
@@ -4763,31 +4760,31 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Глагол + предлог | Перевод | Пример |
 |---|---|---|
-| *abituarsi a* | привыкать | *Mi abituo al freddo.* |
-| *accorgersi di* | заметить | *Mi sono accorto dell'errore.* |
-| *adattarsi a* | приспосабливаться | *Si adatta a tutto.* |
-| *approfittare di* | воспользоваться | *Approfitto dell'occasione.* |
-| *avere bisogno di* | нуждаться | *Ho bisogno di aiuto.* |
-| *badare a* | присматривать | *Bada ai bambini.* |
-| *fidarsi di* | доверять | *Mi fido di te.* |
-| *interessarsi a / di* | интересоваться | *Mi interesso di arte.* |
-| *lamentarsi di* | жаловаться | *Si lamenta del lavoro.* |
-| *occuparsi di* | заниматься | *Mi occupo di finanza.* |
-| *partecipare a* | участвовать | *Partecipo alla riunione.* |
-| *pentirsi di* | раскаиваться | *Mi pento di averlo detto.* |
-| *preoccuparsi di / per* | беспокоиться | *Mi preoccupo per te.* |
-| *proseguire a* | продолжать | |
-| *rendersi conto di* | осознавать | *Mi rendo conto del problema.* |
-| *ridere di* | смеяться над | *Ridono di me.* |
-| *servirsi di* | пользоваться | *Mi servo del dizionario.* |
-| *soffrire di* | страдать | *Soffre di mal di testa.* |
-| *vivere di* | жить на | *Vive di rendita.* |
-| *assistere a* | присутствовать | *Assisto alla lezione.* |
-| *assomigliare a* | быть похожим | *Assomiglia a suo padre.* |
-| *appartenere a* | принадлежать | *Appartiene a Maria.* |
-| *ubbidire a* | слушаться | *Ubbidisce ai genitori.* |
-| *giocare a* | играть (в игру) | *Gioco a calcio.* |
-| *suonare* | играть (на инструменте) | *Suono il pianoforte.* |
+| *abituarsi a* | привыкать | *Mi abituo al freddo.* — Привыкаю к холоду. |
+| *accorgersi di* | заметить | *Mi sono accorto dell'errore.* — Я заметил ошибку. |
+| *adattarsi a* | приспосабливаться | *Si adatta a tutto.* — Он ко всему приспосабливается. |
+| *approfittare di* | воспользоваться | *Approfitto dell'occasione.* — Пользуюсь случаем. |
+| *avere bisogno di* | нуждаться | *Ho bisogno di aiuto.* — Мне нужна помощь. |
+| *badare a* | присматривать | *Bada ai bambini.* — Он присматривает за детьми. |
+| *fidarsi di* | доверять | *Mi fido di te.* — Я тебе доверяю. |
+| *interessarsi a / di* | интересоваться | *Mi interesso di arte.* — Я интересуюсь искусством. |
+| *lamentarsi di* | жаловаться | *Si lamenta del lavoro.* — Он жалуется на работу. |
+| *occuparsi di* | заниматься | *Mi occupo di finanza.* — Я занимаюсь финансами. |
+| *partecipare a* | участвовать | *Partecipo alla riunione.* — Участвую в совещании. |
+| *pentirsi di* | раскаиваться | *Mi pento di averlo detto.* — Жалею, что сказал это. |
+| *preoccuparsi di / per* | беспокоиться | *Mi preoccupo per te.* — Я за тебя беспокоюсь. |
+| *proseguire con* | продолжать | *Proseguiamo con la lezione.* — Продолжим урок. |
+| *rendersi conto di* | осознавать | *Mi rendo conto del problema.* — Я осознаю проблему. |
+| *ridere di* | смеяться над | *Ridono di me.* — Надо мной смеются. |
+| *servirsi di* | пользоваться | *Mi servo del dizionario.* — Пользуюсь словарём. |
+| *soffrire di* | страдать | *Soffre di mal di testa.* — Он страдает от головных болей. |
+| *vivere di* | жить на | *Vive di rendita.* — Он живёт на ренту. |
+| *assistere a* | присутствовать | *Assisto alla lezione.* — Присутствую на уроке. |
+| *assomigliare a* | быть похожим | *Assomiglia a suo padre.* — Он похож на своего отца. |
+| *appartenere a* | принадлежать | *Appartiene a Maria.* — Это принадлежит Марии. |
+| *ubbidire a* | слушаться | *Ubbidisce ai genitori.* — Он слушается родителей. |
+| *giocare a* | играть (в игру) | *Gioco a calcio.* — Играю в футбол. |
+| *suonare* | играть (на инструменте) | *Suono il pianoforte.* — Играю на пианино. |
 
 ### Предлог после существительных и прилагательных {level=B2}
 
@@ -4837,30 +4834,30 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Слово | Значение | Пример |
 |---|---|---|
 | **sopra** | над, сверху | *Il libro è sopra il tavolo.* — Книга над столом / на столе. |
-| **sotto** | под | *Il gatto è sotto il tavolo.* |
-| **su** | на, вверх | *Il libro è sul tavolo. Salgo su.* |
-| **giù** | вниз | *Scendo giù.* |
-| **dentro** | внутри | *Il gatto è dentro la scatola.* |
-| **fuori** | снаружи | *Il gatto è fuori.* |
-| **davanti** | перед, впереди | *Davanti alla casa.* |
-| **dietro** | за, сзади | *Dietro la porta.* |
-| **accanto a** | рядом с | *Accanto a me.* |
-| **vicino a** | близко | *Vicino alla stazione.* |
-| **lontano da** | далеко от | *Lontano da casa.* |
-| **in mezzo a** | посередине | *In mezzo alla strada.* |
-| **tra / fra** | между | *Tra la casa e il giardino.* |
-| **di fronte a, davanti a** | напротив | *Di fronte alla scuola.* |
-| **a destra, a sinistra** | справа, слева | *A destra della porta.* |
-| **qui, qua** | здесь | *Vieni qui.* |
-| **lì, là** | там | *Va' là.* |
+| **sotto** | под | *Il gatto è sotto il tavolo.* — Кот под столом. |
+| **su** | на, вверх | *Il libro è sul tavolo. Salgo su.* — Книга на столе. Поднимаюсь наверх. |
+| **giù** | вниз | *Scendo giù.* — Спускаюсь вниз. |
+| **dentro** | внутри | *Il gatto è dentro la scatola.* — Кот внутри коробки. |
+| **fuori** | снаружи | *Il gatto è fuori.* — Кот на улице. |
+| **davanti** | перед, впереди | *Davanti alla casa.* — Перед домом. |
+| **dietro** | за, сзади | *Dietro la porta.* — За дверью. |
+| **accanto a** | рядом с | *Accanto a me.* — Рядом со мной. |
+| **vicino a** | близко | *Vicino alla stazione.* — Около вокзала. |
+| **lontano da** | далеко от | *Lontano da casa.* — Далеко от дома. |
+| **in mezzo a** | посередине | *In mezzo alla strada.* — Посреди улицы. |
+| **tra / fra** | между | *Tra la casa e il giardino.* — Между домом и садом. |
+| **di fronte a, davanti a** | напротив | *Di fronte alla scuola.* — Напротив школы. |
+| **a destra, a sinistra** | справа, слева | *A destra della porta.* — Справа от двери. |
+| **qui, qua** | здесь | *Vieni qui.* — Иди сюда. |
+| **lì, là** | там | *Va' là.* — Иди туда. |
 
 ### Su и sopra {level=A2}
 
-*Su* — «на» (контакт) и предлог места: *sul tavolo*. *Sopra* — «над» (без контакта) и наречие: *Il quadro è sopra il divano.* *Su* может быть наречием: *Vieni su!* *Di sopra* — «наверху» (в доме): *Abita di sopra.*
+*Su* — «на» (контакт) и предлог места: *sul tavolo*. *Sopra* — «над» (без контакта) и наречие: *Il quadro è sopra il divano.* — Картина над диваном. *Su* может быть наречием: *Vieni su!* — Поднимайся! *Di sopra* — «наверху» (в доме): *Abita di sopra.* — Он живёт этажом выше.
 
 ### Giù и sotto {level=A2}
 
-*Giù* — «вниз» (наречие); *sotto* — «под». *Scendi giù. Il gatto è sotto.*
+*Giù* — «вниз» (наречие); *sotto* — «под». *Scendi giù. Il gatto è sotto.* — Спускайся вниз. Кот внизу.
 
 ### Di sopra, di sotto {level=B1}
 
@@ -4868,20 +4865,20 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### In alto, in basso {level=A2}
 
-- *In alto* — вверху. *Guarda in alto.*
-- *In basso* — внизу. *Guarda in basso.*
+- *In alto* — вверху. *Guarda in alto.* — Посмотри вверх.
+- *In basso* — внизу. *Guarda in basso.* — Посмотри вниз.
 
 ### Fuori / dentro с предлогом {level=A2}
 
-*Fuori di casa, fuori da, dentro a, dentro di*: *Sono fuori casa. Esco fuori dalla porta.*
+*Fuori casa / fuori di casa* — вне дома, *fuori da* — из, за пределами, *dentro a* — внутри (чего), *dentro di* — внутри (о человеке): *Sono fuori casa. Il cane è fuori dalla porta. Dentro di me lo sapevo.* — Меня нет дома. Собака за дверью. В душе я это знал.
 
-### Direzione {level=B1}
+### Направление {level=B1}
 
 | Вопрос | Ответ |
 |---|---|
-| *Dove sei?* (где) | *Sono a casa. Sono qui.* |
-| *Dove vai?* (куда) | *Vado a casa. Vado lì.* |
-| *Da dove vieni?* (откуда) | *Vengo da casa. Vengo da lì.* |
+| *Dove sei?* — Где ты? (где) | *Sono a casa. Sono qui.* — Я дома. Я здесь. |
+| *Dove vai?* — Куда ты идёшь? (куда) | *Vado a casa. Vado lì.* — Иду домой. Иду туда. |
+| *Da dove vieni?* — Откуда ты идёшь? (откуда) | *Vengo da casa. Vengo da lì.* — Иду из дома. Иду оттуда. |
 
 ### Сравнение с русским и испанским
 
@@ -4911,56 +4908,56 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Конструкция | Значение | Пример |
 |---|---|---|
-| **a** + час | в (час) | *Alle otto.* — В восемь. *A mezzanotte.* |
-| **in** + месяц, год | в | *In maggio. Nel 2020.* |
-| **il** + дата | числа | *Il 5 aprile.* |
-| **di** + время суток | в | *Di sera.* |
-| **tra / fra** | через | *Tra due ore.* |
-| **fa** | назад | *Due giorni fa.* |
+| **a** + час | в (час) | *Alle otto.* — В восемь. *A mezzanotte.* — В полночь. |
+| **in** + месяц, год | в | *In maggio. Nel 2020.* — В мае. В 2020 году. |
+| **il** + дата | числа | *Il 5 aprile.* — Пятого апреля. |
+| **di** + время суток | в | *Di sera.* — Вечером. |
+| **tra / fra** | через | *Tra due ore.* — Через два часа. |
+| **fa** | назад | *Due giorni fa.* — Два дня назад. |
 | **entro** | к, не позднее | *Entro lunedì.* — Не позднее понедельника. |
 | **verso** | около, к | *Verso le otto.* — Около восьми. |
-| **dopo / prima** | после / до | *Dopo cena. Prima di partire.* |
+| **dopo / prima** | после / до | *Dopo cena. Prima di partire.* — После ужина. Перед отъездом. |
 
 ### Как долго {level=B1}
 
 | Конструкция | Значение | Пример |
 |---|---|---|
-| **per** + срок | в течение | *Ho lavorato per due ore.* |
+| **per** + срок | в течение | *Ho lavorato per due ore.* — Я работал два часа. |
 | **da** + срок | уже (до сих пор) | *Lavoro da due ore.* — Работаю уже два часа. |
-| **durante** | во время | *Durante la lezione.* |
-| **mentre** | пока | *Mentre mangio, leggo.* |
-| **fino a** | до | *Fino a domani.* |
+| **durante** | во время | *Durante la lezione.* — Во время урока. |
+| **mentre** | пока | *Mentre mangio, leggo.* — Я ем и читаю. |
+| **fino a** | до | *Fino a domani.* — До завтра. |
 | **per tutto** | всё (время) | *Per tutto il giorno.* — Весь день. |
-| **ci vuole, ci vogliono** | требуется | *Ci vogliono due ore.* |
-| **ci metto** | я трачу | *Ci metto un'ora.* |
+| **ci vuole, ci vogliono** | требуется | *Ci vogliono due ore.* — Нужно два часа. |
+| **ci metto** | я трачу | *Ci metto un'ora.* — Мне нужен час. |
 
 ### Порядок: prima, dopo, poi, allora, adesso {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **prima** | сначала, раньше | *Prima mangio, poi esco.* |
-| **dopo** | потом, после | *Dopo ti chiamo.* |
-| **poi** | потом, затем | *Poi vado a casa.* |
-| **allora** | тогда | *Allora ero giovane.* |
-| **adesso, ora** | сейчас | *Adesso vado.* |
-| **subito** | сразу | *Vengo subito.* |
-| **presto** | рано, скоро | *Mi alzo presto.* |
-| **tardi** | поздно | *È tardi.* |
-| **ancora** | ещё | *Non è ancora arrivato.* |
-| **finora** | до сих пор | *Finora tutto bene.* |
-| **ormai** | уже (теперь) | *Ormai è tardi.* |
-| **appena** | как только | *Appena arrivo, ti chiamo.* |
+| **prima** | сначала, раньше | *Prima mangio, poi esco.* — Сначала поем, потом выйду. |
+| **dopo** | потом, после | *Dopo ti chiamo.* — Потом тебе позвоню. |
+| **poi** | потом, затем | *Poi vado a casa.* — Потом пойду домой. |
+| **allora** | тогда | *Allora ero giovane.* — Тогда я был молод. |
+| **adesso, ora** | сейчас | *Adesso vado.* — Сейчас пойду. |
+| **subito** | сразу | *Vengo subito.* — Сейчас приду. |
+| **presto** | рано, скоро | *Mi alzo presto.* — Я встаю рано. |
+| **tardi** | поздно | *È tardi.* — Поздно. |
+| **ancora** | ещё | *Non è ancora arrivato.* — Он ещё не приехал. |
+| **finora** | до сих пор | *Finora tutto bene.* — Пока всё хорошо. |
+| **ormai** | уже (теперь) | *Ormai è tardi.* — Теперь уже поздно. |
+| **appena** | как только | *Appena arrivo, ti chiamo.* — Как только приеду, позвоню. |
 
 ### Время суток по часам {level=A1}
 
-- *Che ore sono? / Che ora è?* — Который час? *Sono le tre. È l'una. È mezzogiorno. È mezzanotte.*
+- *Che ore sono? / Che ora è?* — Который час? *Sono le tre. È l'una. È mezzogiorno. È mezzanotte.* — Три часа. Час. Полдень. Полночь.
 - *Alle tre e un quarto* — в 3:15; *alle tre e mezza* — в 3:30; *alle quattro meno un quarto* — в 3:45.
 
 ### Время и глагол {level=A2}
 
-- Привычка: imperfetto (*Ogni sera guardavo la TV*).
-- Один раз: passato prossimo (*Ieri ho guardato la TV*).
-- Продолжается до сих пор: presente + *da* (*Studio da due anni*).
+- Привычка: imperfetto (*Ogni sera guardavo la TV* — каждый вечер я смотрел телевизор).
+- Один раз: passato prossimo (*Ieri ho guardato la TV* — вчера я посмотрел телевизор).
+- Продолжается до сих пор: presente + *da* (*Studio da due anni* — я учусь уже два года).
 
 ### Сравнение
 
@@ -4975,42 +4972,42 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Выражение | Значение | Пример |
 |---|---|---|
-| **fra poco / tra poco** | скоро | *Arrivo tra poco.* |
-| **poco fa** | только что | *Ha telefonato poco fa.* |
-| **qualche tempo fa** | некоторое время назад | |
-| **un tempo** | когда-то | *Un tempo abitavo qui.* |
-| **una volta** | как-то раз / раньше | *Una volta andavo spesso.* |
-| **di recente** | недавно | *L'ho visto di recente.* |
-| **recentemente** | недавно | |
-| **ultimamente** | в последнее время | *Ultimamente lavoro molto.* |
-| **da allora** | с тех пор | *Da allora non l'ho più visto.* |
-| **fino ad ora** | до сих пор | |
-| **d'ora in poi** | с этих пор | *D'ora in poi, studio.* |
-| **nel frattempo** | тем временем | |
-| **di tanto in tanto** | время от времени | |
-| **ogni tanto** | иногда | |
-| **ormai** | уже | |
-| **intanto** | пока | |
-| **al più presto** | как можно скорее | |
-| **in ritardo / in anticipo** | с опозданием / раньше срока | *Sono in ritardo.* |
-| **in orario / puntuale** | вовремя | *Il treno è in orario.* |
+| **fra poco / tra poco** | скоро | *Arrivo tra poco.* — Скоро буду. |
+| **poco fa** | только что | *Ha telefonato poco fa.* — Он только что звонил. |
+| **qualche tempo fa** | некоторое время назад | *L'ho letto qualche tempo fa.* — Я читал это некоторое время назад. |
+| **un tempo** | когда-то | *Un tempo abitavo qui.* — Когда-то я здесь жил. |
+| **una volta** | как-то раз / раньше | *Una volta andavo spesso.* — Раньше я часто ходил. |
+| **di recente** | недавно | *L'ho visto di recente.* — Я его недавно видел. |
+| **recentemente** | недавно | *Recentemente ha cambiato lavoro.* — Недавно он сменил работу. |
+| **ultimamente** | в последнее время | *Ultimamente lavoro molto.* — В последнее время я много работаю. |
+| **da allora** | с тех пор | *Da allora non l'ho più visto.* — С тех пор я его больше не видел. |
+| **fino ad ora** | до сих пор | *Fino ad ora non ha risposto.* — До сих пор он не ответил. |
+| **d'ora in poi** | с этих пор | *D'ora in poi, studio.* — Отныне я буду учиться. |
+| **nel frattempo** | тем временем | *Nel frattempo preparo il caffè.* — А я пока сварю кофе. |
+| **di tanto in tanto** | время от времени | *Ci vediamo di tanto in tanto.* — Мы видимся время от времени. |
+| **ogni tanto** | иногда | *Ogni tanto vado a teatro.* — Иногда я хожу в театр. |
+| **ormai** | теперь уже | *Ormai lo sanno tutti.* — Теперь это уже все знают. |
+| **intanto** | пока | *Tu apparecchia, io intanto cucino.* — Ты накрывай, а я пока приготовлю. |
+| **al più presto** | как можно скорее | *Mi risponda al più presto.* — Ответьте мне как можно скорее. |
+| **in ritardo / in anticipo** | с опозданием / раньше срока | *Sono in ritardo.* — Я опаздываю. |
+| **in orario / puntuale** | вовремя | *Il treno è in orario.* — Поезд идёт по расписанию. |
 
 ### Периоды {level=B1}
 
 | Период | Выражение |
 |---|---|
-| Секунда | *un secondo, un attimo* |
-| Минута | *un minuto* |
-| Час | *un'ora, mezz'ora, un quarto d'ora* |
-| День | *un giorno, tutto il giorno* |
-| Неделя | *una settimana, una quindicina (две недели)* |
-| Месяц | *un mese* |
+| Секунда | *un secondo, un attimo* — секунда, мгновение |
+| Минута | *un minuto* — минута |
+| Час | *un'ora, mezz'ora, un quarto d'ora* — час, полчаса, четверть часа |
+| День | *un giorno, tutto il giorno* — день, весь день |
+| Неделя | *una settimana, una quindicina di giorni* (около двух недель) |
+| Месяц | *un mese* — месяц |
 | Год | *un anno, un biennio (2 года), un triennio (3 года), un decennio, un secolo* |
-| Поколение | *una generazione* |
+| Поколение | *una generazione* — поколение |
 
 ### Дни недели и месяцы {level=A2}
 
-*lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica; gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre.* Времена года: *la primavera, l'estate, l'autunno, l'inverno.* Предлоги: *in estate, d'estate, in primavera, a gennaio / in gennaio.*
+Дни недели с понедельника по воскресенье: *lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica.* Месяцы с января по декабрь: *gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre.* Времена года: *la primavera, l'estate, l'autunno, l'inverno* — весна, лето, осень, зима. Предлоги: *in estate, d'estate, in primavera, a gennaio / in gennaio* — летом, весной, в январе.
 
 ### Время суток: расширенное {level=A2}
 
@@ -5029,12 +5026,12 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Пара | Различие | Пример |
 |---|---|---|
-| **fa / prima** | назад (от сейчас) / раньше (от момента) | *Due anni fa. Due anni prima.* |
-| **tra / dopo** | через (от сейчас) / после (от момента) | *Tra due ore. Due ore dopo.* |
-| **da / per** | уже / на (срок) | *Da due anni. Per due anni.* |
-| **durante / mentre** | во время (сущ.) / пока (глагол) | *Durante la cena. Mentre cenavo.* |
-| **fino a / entro** | до (процесс) / к (срок) | *Fino a lunedì. Entro lunedì.* |
-| **a / in** + время | в (час) / в (период) | *Alle tre. In estate.* |
+| **fa / prima** | назад (от сейчас) / раньше (от момента) | *Due anni fa. Due anni prima.* — Два года назад. Двумя годами раньше. |
+| **tra / dopo** | через (от сейчас) / после (от момента) | *Tra due ore. Due ore dopo.* — Через два часа. Два часа спустя. |
+| **da / per** | уже / на (срок) | *Da due anni. Per due anni.* — Уже два года. Два года (и закончилось). |
+| **durante / mentre** | во время (сущ.) / пока (глагол) | *Durante la cena. Mentre cenavo.* — Во время ужина. Пока я ужинал. |
+| **fino a / entro** | до (процесс) / к (срок) | *Fino a lunedì. Entro lunedì.* — До понедельника. Не позднее понедельника. |
+| **a / in** + время | в (час) / в (период) | *Alle tre. In estate.* — В три. Летом. |
 
 ## 34. Связующие слова (Connettori) {#коннекторы}
 
@@ -5042,10 +5039,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **e, inoltre, in più** | и, кроме того | *Inoltre, costa poco.* |
-| **per di più** | более того | *Per di più, è gentile.* |
-| **anche, pure** | тоже | *Vengo anche io.* |
-| **oltre a** | кроме | *Oltre a lui, c'era Maria.* |
+| **e, inoltre, in più** | и, кроме того | *Inoltre, costa poco.* — Кроме того, это недорого. |
+| **per di più** | более того | *Per di più, è gentile.* — К тому же он любезен. |
+| **anche, pure** | тоже | *Vengo anche io.* — Я тоже приду. |
+| **oltre a** | кроме | *Oltre a lui, c'era Maria.* — Кроме него, была Мария. |
 
 ### Противопоставление {level=B1}
 
@@ -5131,64 +5128,64 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Функция | Слово | Пример |
 |---|---|---|
-| Добавление | *inoltre, in aggiunta, per giunta* | *Inoltre, costa poco.* |
-| Пример | *ad esempio, per esempio, come* | *Mi piacciono i frutti, come le mele.* |
-| Уточнение | *cioè, ovvero, ossia* | *Domani, cioè lunedì.* |
-| Противопоставление | *ma, però, tuttavia, eppure* | *È caro, ma buono.* |
-| Уступка | *nonostante, benché, sebbene, anche se* | *Nonostante la pioggia, usciamo.* |
-| Причина | *perché, poiché, siccome, dato che, visto che* | *Poiché piove, resto.* |
-| Следствие | *quindi, perciò, dunque, pertanto, di conseguenza* | *Pioveva, perciò sono rimasto.* |
-| Цель | *per, affinché, in modo che* | *Lo dico affinché tu capisca.* |
-| Условие | *se, qualora, purché* | *Se vieni, ti aspetto.* |
-| Время | *quando, mentre, appena, dopo che, prima che* | *Quando arrivi, chiama.* |
-| Порядок | *prima, poi, infine, alla fine, per prima cosa* | *Prima mangio, poi esco.* |
-| Вывод | *insomma, in conclusione, allora* | *Insomma, non viene.* |
-| Эмфаза | *proprio, davvero, assolutamente* | *È proprio bello.* |
-| Оговорка | *almeno, comunque, in ogni caso* | *Almeno ci proviamo.* |
+| Добавление | *inoltre, in aggiunta, per giunta* | *Inoltre, costa poco.* — Кроме того, это недорого. |
+| Пример | *ad esempio, per esempio, come* | *Mi piace la frutta, per esempio le mele.* — Я люблю фрукты, например яблоки. |
+| Уточнение | *cioè, ovvero, ossia* | *Domani, cioè lunedì.* — Завтра, то есть в понедельник. |
+| Противопоставление | *ma, però, tuttavia, eppure* | *È caro, ma buono.* — Дорого, но вкусно. |
+| Уступка | *nonostante, benché, sebbene, anche se* | *Nonostante la pioggia, usciamo.* — Несмотря на дождь, мы выходим. |
+| Причина | *perché, poiché, siccome, dato che, visto che* | *Poiché piove, resto.* — Поскольку идёт дождь, я останусь. |
+| Следствие | *quindi, perciò, dunque, pertanto, di conseguenza* | *Pioveva, perciò sono rimasto.* — Шёл дождь, поэтому я остался. |
+| Цель | *per, affinché, in modo che* | *Lo dico affinché tu capisca.* — Говорю это, чтобы ты понял. |
+| Условие | *se, qualora, purché* | *Se vieni, ti aspetto.* — Если придёшь, я тебя подожду. |
+| Время | *quando, mentre, appena, dopo che, prima che* | *Quando arrivi, chiama.* — Когда приедешь, позвони. |
+| Порядок | *prima, poi, infine, alla fine, per prima cosa* | *Prima mangio, poi esco.* — Сначала поем, потом выйду. |
+| Вывод | *insomma, in conclusione, allora* | *Insomma, non viene.* — В общем, он не придёт. |
+| Эмфаза | *proprio, davvero, assolutamente* | *È proprio bello.* — Это действительно красиво. |
+| Оговорка | *almeno, comunque, in ogni caso* | *Almeno ci proviamo.* — По крайней мере попробуем. |
 
 ### Разговорные «филлеры» {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **allora** | ну, итак | *Allora, che si fa?* |
-| **cioè** | то есть | *Cioè, non so.* |
-| **tipo** | типа | *Tipo, due ore.* |
-| **praticamente** | практически | *Praticamente, no.* |
-| **insomma** | в общем | *Insomma, va bene.* |
-| **diciamo** | скажем | *Diciamo, domani.* |
-| **magari** | может быть, если бы | *Magari!* |
-| **ecco** | вот | *Ecco, è così.* |
-| **ovvio** | очевидно | *Ovvio!* |
-| **mah** | не знаю | *Mah!* |
-| **beh** | ну | *Beh, vediamo.* |
-| **vabbè** | ну ладно | *Vabbè, andiamo.* |
-| **dai** | давай, ну | *Dai, forza!* |
+| **allora** | ну, итак | *Allora, che si fa?* — Ну, что делаем? |
+| **cioè** | то есть | *Cioè, non so.* — То есть я не знаю. |
+| **tipo** | типа | *Tipo, due ore.* — Типа два часа. |
+| **praticamente** | практически | *Praticamente, no.* — Практически нет. |
+| **insomma** | в общем | *Insomma, va bene.* — В общем, хорошо. |
+| **diciamo** | скажем | *Diciamo, domani.* — Скажем, завтра. |
+| **magari** | может быть, если бы | *Magari!* — Хорошо бы! |
+| **ecco** | вот | *Ecco, è così.* — Вот, так и есть. |
+| **ovvio** | очевидно | *Ovvio!* — Естественно! |
+| **mah** | не знаю | *Mah!* — Кто его знает! |
+| **beh** | ну | *Beh, vediamo.* — Ну, посмотрим. |
+| **vabbè** | ну ладно | *Vabbè, andiamo.* — Ну ладно, пошли. |
+| **dai** | давай, ну | *Dai, forza!* — Давай, вперёд! |
 
 ### Начало и конец речи {level=B2}
 
 | Функция | Выражения |
 |---|---|
-| Начать | *Allora, cominciamo. Dunque… Senti… Guarda…* |
-| Привлечь внимание | *Scusa! Senti! Ehi!* |
-| Перебить | *Scusa se ti interrompo…* |
-| Подтвердить | *Esatto. Già. Certo.* |
-| Закончить | *Ecco, è tutto. Questo è quanto.* |
-| Перейти к теме | *A proposito di… Per quanto riguarda…* |
-| Подвести итог | *In conclusione, in sintesi, insomma.* |
+| Начать | *Allora, cominciamo. Dunque… Senti… Guarda…* — Ну, начнём. Итак… Слушай… Смотри… |
+| Привлечь внимание | *Scusa! Senti! Ehi!* — Извини! Слушай! Эй! |
+| Перебить | *Scusa se ti interrompo…* — Извини, что перебиваю… |
+| Подтвердить | *Esatto. Già. Certo.* — Именно. Ну да. Конечно. |
+| Закончить | *Ecco, è tutto. Questo è quanto.* — Вот и всё. На этом всё. |
+| Перейти к теме | *A proposito di… Per quanto riguarda…* — Кстати о… Что касается… |
+| Подвести итог | *In conclusione, in sintesi, insomma.* — В заключение, вкратце, в общем. |
 
 ## 35. Разговорные русские выражения: как передать мысль по-итальянски {#русские-выражения}
 
 | Русское выражение | Итальянский эквивалент | Замечание |
 |---|---|---|
-| «Как бы» | *quasi, una specie di* | *È una specie di scusa.* |
-| «Типа» | *tipo* | *Tipo, non so.* |
-| «Вообще-то» | *in realtà, veramente* | *In realtà non lo so.* |
+| «Как бы» | *quasi, una specie di* | *È una specie di scusa.* — Это как бы извинение. |
+| «Типа» | *tipo* | *Tipo, non so.* — Ну, типа, не знаю. |
+| «Вообще-то» | *in realtà, veramente* | *In realtà non lo so.* — Вообще-то я не знаю. |
 | «В принципе» | *in linea di principio, in teoria* | |
 | «Ну ладно» | *va bene, d'accordo, vabbè* | |
 | «Да ладно!» | *ma dai! ma va'!* | выражает недоверие |
 | «Ничего себе!» | *accidenti! però! mamma mia!* | |
 | «Кстати» | *a proposito* | |
-| «Наверное» | *forse, probabilmente, sarà* | *Sarà stanco.* |
+| «Наверное» | *forse, probabilmente, sarà* | *Sarà stanco.* — Он, наверное, устал. |
 | «Конечно» | *certo, certamente, ovvio* | |
 | «Ладно, поехали» | *dai, andiamo* | |
 | «Не за что» | *prego, di niente, figurati* | |
@@ -5196,7 +5193,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | «Пожалуйста» (просьба) | *per favore, per piacere* | |
 | «Пожалуйста» (при передаче) | *prego* | |
 | «Приятного аппетита» | *buon appetito* | |
-| «Будьте здоровы» | *salute!, a te!* (при чихании: *salute!*) | |
+| «Будьте здоровы» | *salute!* | при чихании; о еде и питье — тост |
 | «Ну и что?» | *e allora? e quindi?* | |
 | «Как дела?» | *come va? come stai?* | |
 | «Всё хорошо» | *tutto bene* | |
@@ -5213,8 +5210,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Русский | Итальянский | Пояснение |
 |---|---|---|
-| «У меня есть» | *ho; ce l'ho* | *Ce l'hai? — Sì, ce l'ho.* |
-| «У меня болит» | *mi fa male* | *Mi fa male la testa.* |
+| «У меня есть» | *ho; ce l'ho* | *Ce l'hai? — Sì, ce l'ho.* — У тебя есть? — Да, есть. |
+| «У меня болит» | *mi fa male* | *Mi fa male la testa.* — У меня болит голова. |
 | «Мне нужно» | *devo; mi serve; ho bisogno di* | |
 | «Мне кажется» | *mi sembra; mi pare* | + congiuntivo |
 | «Мне холодно» | *ho freddo* | |
@@ -5265,7 +5262,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | «У меня нет времени» | *non ho tempo* |
 | «Не получается» | *non ci riesco* |
 | «Не хочется» | *non ho voglia* |
-| «Мне лень» | *ho pigrizia / non mi va* |
+| «Мне лень» | *non ne ho voglia; non mi va* |
 | «Руки не доходят» | *non trovo il tempo* |
 | «С меня хватит» | *ne ho abbastanza* |
 | «Не за что» | *di niente* |
@@ -5281,11 +5278,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Суффикс | Значение | Пример |
 |---|---|---|
-| **-ino, -ina** | маленький, милый | *gattino, casina, ragazzino* |
-| **-etto, -etta** | маленький | *libretto, casetta* |
-| **-ello, -ella** | маленький, симпатичный | *fratello → fratellino; stella → stelletta* |
-| **-uccio, -uccia** | милый, жалостливый | *caruccio* |
-| **-olo, -ola** | маленький | *figliolo* |
+| **-ino, -ina** | маленький, милый | *gattino, casina, ragazzino* — котёнок, домик, мальчишка |
+| **-etto, -etta** | маленький | *libretto, casetta* — книжечка, домик |
+| **-ello, -ella** | маленький, симпатичный | *alberello, finestrella, storiella* — деревце, окошко, историйка |
+| **-uccio, -uccia** | милый, жалостливый | *caruccio* — миленький |
+| **-olo, -ola** | маленький | *figliolo* — сынок |
 
 - *Un caffè → un caffettino.* — Кофеёк.
 - *Una casa → una casetta.* — Домик.
@@ -5295,10 +5292,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Суффикс | Значение | Пример |
 |---|---|---|
-| **-one, -ona** | большой | *librone, casona, ragazzone* |
-| **-accio, -accia** | пренебрежительный | *ragazzaccio, parolaccia, tempaccio* |
-| **-astro, -astra** | неприятный оттенок | *giovanastro, poetastro* |
-| **-ucolo, -ucola** | жалкий | *poetucolo* |
+| **-one, -ona** | большой | *librone, casona, ragazzone* — толстенная книга, домина, верзила |
+| **-accio, -accia** | пренебрежительный | *ragazzaccio, parolaccia, tempaccio* — сорванец, ругательство, скверная погода |
+| **-astro, -astra** | неприятный оттенок | *giovinastro, poetastro* — шалопай, рифмоплёт |
+| **-ucolo, -ucola** | жалкий | *poetucolo* — поэтишка |
 
 - *Una parola → una parolaccia.* — Ругательство.
 - *Un libro → un librone.* — Толстенная книга.
@@ -5306,29 +5303,29 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Лексикализованные {level=B2}
 
-Некоторые слова с суффиксами имеют **отдельное значение**: *il telefonino* — мобильный телефон; *il fornello* — плита; *la cartina* — карта; *il pannello*; *il bottone* — пуговица; *il cartone* — картон; *il portone* — ворота; *la finestrella*; *il mattone* — кирпич.
+Некоторые слова с суффиксами имеют **отдельное значение**: *il telefonino* — мобильный телефон; *il fornello* — конфорка, плита (от *forno* — печь); *la cartina* — карта местности (от *carta* — бумага); *il pannello* — панель (от *panno* — ткань); *il cartone* — картон; *il portone* — ворота, парадная дверь (от *porta* — дверь).
 
 ### Образование существительных {level=B1}
 
 | Суффикс | Значение | Пример |
 |---|---|---|
-| **-ista** | профессия | *dentista, pianista, artista* |
-| **-tore, -trice** | деятель | *attore, pittore, scrittore* |
-| **-ata** | действие | *passeggiata, mangiata, giornata* |
-| **-zione** | процесс | *informazione, stazione* |
-| **-mento** | результат | *movimento, pagamento* |
-| **-ezza, -ità** | свойство | *bellezza, felicità* |
-| **-eria** | место | *pasticceria, libreria* |
-| **-aio** | продавец, место | *panettiere, giornalaio, fornaio* |
+| **-ista** | профессия | *dentista, pianista, artista* — зубной врач, пианист, художник |
+| **-tore, -trice** | деятель | *attore, pittore, scrittore* — актёр, живописец, писатель |
+| **-ata** | действие | *passeggiata, mangiata, giornata* — прогулка, обильная трапеза, день |
+| **-zione** | процесс | *informazione, stazione* — информация, вокзал |
+| **-mento** | результат | *movimento, pagamento* — движение, оплата |
+| **-ezza, -ità** | свойство | *bellezza, felicità* — красота, счастье |
+| **-eria** | место | *pasticceria, libreria* — кондитерская, книжный магазин |
+| **-aio** | продавец, место | *fornaio, giornalaio, benzinaio* — пекарь, продавец газет, заправщик |
 
 ### Образование прилагательных и наречий {level=B1}
 
 | Суффикс | Значение | Пример |
 |---|---|---|
-| **-oso** | полный | *famoso, noioso, rumoroso* |
-| **-ale, -are** | относящийся к | *nazionale, familiare* |
-| **-mente** | наречие | *lentamente, facilmente* |
-| **-evole** | способный | *piacevole, amichevole* |
+| **-oso** | полный | *famoso, noioso, rumoroso* — знаменитый, скучный, шумный |
+| **-ale, -are** | относящийся к | *nazionale, familiare* — национальный, семейный |
+| **-mente** | наречие | *lentamente, facilmente* — медленно, легко |
+| **-evole** | способный | *piacevole, amichevole* — приятный, дружеский |
 
 Наречия: прилагательное на *-o* → *-amente* (*lento → lentamente*); на *-e* → *-mente* (*facile → facilmente*), если на *-le*/*-re* — теряет *e* (*gentile → gentilmente, particolare → particolarmente*).
 
@@ -5336,39 +5333,39 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Приставка | Значение | Пример |
 |---|---|---|
-| **in-, im-, s-, dis-** | отрицание | *possibile → impossibile; felice → infelice; fare → disfare* |
-| **ri-** | снова | *fare → rifare; leggere → rileggere* |
-| **pre-** | до | *pre-istoria* |
-| **ex-** | бывший | *ex-marito* |
-| **extra-, super-, ultra-** | сверх | *superveloce* |
+| **in-, im-, s-, dis-** | отрицание | *possibile → impossibile; felice → infelice; fare → disfare* — невозможный; несчастный; разрушить, разобрать |
+| **ri-** | снова | *fare → rifare; leggere → rileggere* — переделать; перечитать |
+| **pre-** | до | *preistoria* — доисторические времена |
+| **ex** | бывший | *ex marito* — бывший муж |
+| **extra-, super-, ultra-** | сверх | *superveloce* — сверхбыстрый |
 
 ### Больше суффиксов {level=B1}
 
 | Суффикс | Значение | Пример |
 |---|---|---|
-| **-ino** | маленький | *tavolino, gattino, bambino* |
-| **-etto** | маленький | *casetta, libretto, ometto* |
-| **-ello** | маленький, милый | *alberello, campanello* |
-| **-uccio** | милый | *caruccio, bellucci* |
-| **-otto** | крепкий | *giovanotto, grassotto* |
-| **-one** | большой | *librone, boccone* |
-| **-accio** | уничижительный | *tempaccio, ragazzaccio* |
-| **-astro** | неприятный | *giovinastro, rossastro* |
-| **-aglia** | собирательно | *ferraglia, gentaglia* |
-| **-ume** | собирательное, часто пренебр. | *fogliame, vecchiume* |
-| **-ismo** | учение, явление | *comunismo, turismo* |
-| **-ista** | профессия, приверженец | *giornalista, comunista* |
-| **-ante, -ente** | деятель | *studente, cantante* |
-| **-tore / -trice** | деятель | *lavoratore, direttrice* |
-| **-aio / -aia** | профессия, место | *fornaio, giornalaio, scaffale* |
-| **-iere / -iera** | профессия | *cameriere, infermiera* |
-| **-eria** | место, магазин | *libreria, gelateria, panetteria* |
-| **-ata** | действие, содержимое | *mangiata, cucchiaiata, giornata* |
-| **-ura** | результат | *cottura, chiusura, pittura* |
-| **-zione / -sione** | процесс | *informazione, decisione* |
-| **-mento** | результат | *movimento, sentimento* |
-| **-tà / -ità** | качество | *felicità, bontà, novità* |
-| **-ezza** | качество | *bellezza, tristezza* |
+| **-ino** | маленький | *tavolino, gattino, bambino* — столик, котёнок, ребёнок |
+| **-etto** | маленький | *casetta, libretto, ometto* — домик, книжечка, человечек |
+| **-ello** | маленький, милый | *alberello, campanello* — деревце, звонок |
+| **-uccio** | милый | *caruccio, calduccio* — миленький, приятное тепло |
+| **-otto** | крепкий | *giovanotto, grassotto* — молодой человек, полноватый |
+| **-one** | большой | *librone, boccone* — толстенная книга, кусок (сколько помещается в рот) |
+| **-accio** | уничижительный | *tempaccio, ragazzaccio* — скверная погода, сорванец |
+| **-astro** | неприятный | *giovinastro, rossastro* — шалопай, красноватый |
+| **-aglia** | собирательно | *ferraglia, gentaglia* — железный лом, сброд |
+| **-ume** | собирательное, часто пренебр. | *fogliame, vecchiume* — листва, старьё |
+| **-ismo** | учение, явление | *comunismo, turismo* — коммунизм, туризм |
+| **-ista** | профессия, приверженец | *giornalista, comunista* — журналист, коммунист |
+| **-ante, -ente** | деятель | *studente, cantante* — студент, певец |
+| **-tore / -trice** | деятель | *lavoratore, direttrice* — трудящийся, директриса |
+| **-aio / -aia** | профессия, место | *fornaio, giornalaio, pollaio* — пекарь, продавец газет, курятник |
+| **-iere / -iera** | профессия | *cameriere, infermiera* — официант, медсестра |
+| **-eria** | место, магазин | *libreria, gelateria, panetteria* — книжный магазин, кафе-мороженое, булочная |
+| **-ata** | действие, содержимое | *mangiata, cucchiaiata, giornata* — обильная трапеза, ложка (чего-то), день |
+| **-ura** | результат | *cottura, chiusura, pittura* — варка, закрытие, живопись |
+| **-zione / -sione** | процесс | *informazione, decisione* — информация, решение |
+| **-mento** | результат | *movimento, sentimento* — движение, чувство |
+| **-tà / -ità** | качество | *felicità, bontà, novità* — счастье, доброта, новость |
+| **-ezza** | качество | *bellezza, tristezza* — красота, грусть |
 
 ### Наречия: образование {level=B1}
 
@@ -5389,34 +5386,33 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Приставка | Значение | Пример |
 |---|---|---|
-| **a-, an-** | без | *asociale, analfabeta* |
-| **dis-, s-, in-** | противоположность | *disonesto, sfortunato, incapace* |
-| **ri-** | снова | *rifare, ricominciare* |
-| **pre-** | перед | *prevedere, prenotare* |
-| **post-** | после | *postscritto* |
-| **sotto-, sopra-** | под, над | *sottovalutare, soprannome* |
-| **contro-** | против | *controcorrente* |
-| **extra-** | вне | *extraeuropeo* |
-| **inter-** | между | *internazionale* |
-| **auto-** | сам | *autobiografia* |
-| **bi-, tri-** | два, три | *bilingue, triangolo* |
-| **mega-, super-, iper-** | очень | *supermercato, ipermercato* |
-| **ex-** | бывший | *ex-marito* |
+| **a-, an-** | без | *asociale, analfabeta* — асоциальный, неграмотный |
+| **dis-, s-, in-** | противоположность | *disonesto, sfortunato, incapace* — нечестный, невезучий, неспособный |
+| **ri-** | снова | *rifare, ricominciare* — переделать, начать заново |
+| **pre-** | перед | *prevedere, prenotare* — предвидеть, забронировать |
+| **post-** | после | *postscritto* — постскриптум |
+| **sotto-, sopra-** | под, над | *sottovalutare, soprannome* — недооценивать, прозвище |
+| **contro-** | против | *controcorrente* — против течения |
+| **extra-** | вне | *extraeuropeo* — неевропейский |
+| **inter-** | между | *internazionale* — международный |
+| **auto-** | сам | *autobiografia* — автобиография |
+| **bi-, tri-** | два, три | *bilingue, triangolo* — двуязычный, треугольник |
+| **mega-, super-, iper-** | очень | *supermercato, ipermercato* — супермаркет, гипермаркет |
+| **ex** | бывший | *ex marito* — бывший муж |
 
 ### Лексикализованные суффиксы {level=B2}
 
 | Слово | Значение | Не путать с |
 |---|---|---|
-| *il bottone* | пуговица | *bottone* от *botte* — бочка |
 | *il cartone* | картон | *carta* — бумага |
 | *il fornello* | плита | *forno* — печь |
-| *il telefonino* | мобильный | *telefono* |
-| *la cartina* | карта | *carta* |
-| *il mattone* | кирпич | |
+| *il telefonino* | мобильный | *telefono* — телефон |
+| *la cartina* | карта местности | *carta* — бумага |
+| *il mattone* | кирпич | *matto* — сумасшедший |
 | *il portone* | ворота | *porta* — дверь |
-| *il cappello / cappellino* | шляпа / шапочка | |
-| *il ragazzino* | подросток | *ragazzo* |
-| *la parolaccia* | ругательство | *parola* |
+| *il cappello / cappellino* | шляпа / шапочка | *capello* — волос |
+| *il ragazzino* | подросток, мальчишка | *ragazzo* — парень |
+| *la parolaccia* | ругательство | *parola* — слово |
 
 ## 37. Ложные друзья переводчика {#ложные-друзья}
 
@@ -5459,20 +5455,14 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **camera** | камера | комната, спальня |
 | **firma** | фирма | подпись |
 | **magazzino** | магазин | склад |
-| **fattoria** | фабрика | ферма |
-| **cantina** | кантина | подвал, погреб |
-| **morbido** | морбидный | мягкий |
-| **educato** | образованный | вежливый (воспитанный) |
+| **fattoria** | фактория | ферма |
+| **cantina** | кантина (столовая, бар) | подвал, погреб |
 | **simpatico** | симпатичный | приятный, обаятельный |
-| **parenti** | паренти | родственники (а не родители) |
-| **libreria** | либрерия | книжный магазин (не библиотека) |
 | **stampa** | штамп | печать, пресса |
-| **burro** | бурро | масло |
-| **pittura** | питтура | живопись |
 | **lista** | лист | список |
 | **foglio** | фольга | лист |
 | **argomento** | аргумент | тема |
-| **ordinare** | — | заказать, приказать |
+| **ordinare** | ординарный | заказать, приказать |
 
 ### Английский → итальянский {level=B1}
 
@@ -5505,12 +5495,12 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **burro** | burro (осёл) | масло |
 | **salire** | salir (выйти) | подняться |
 | **guardare** | guardar (хранить) | смотреть |
-| **cercare** | cercar (приближать) | искать |
-| **sapere** | saber | знать |
-| **fregare** | fregar (мыть) | тереть |
+| **cercare** | cercar (огораживать) | искать |
+| **gamba** | gamba (креветка) | нога |
+| **fregare** | fregar (мыть посуду) | тереть; [разг.] надуть, стащить |
 | **largo** | largo (длинный) | широкий |
 | **sito** | sitio (место) | сайт, место |
-| **piacere** | placer | нравиться |
+| **topo** | topo (крот) | мышь |
 
 ### Правило
 
@@ -5522,10 +5512,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | **abito** | habit (англ.) | костюм, платье |
 | **ape** | ape (англ.) | пчела |
-| **confetto** | confetti | драже |
-| **ginnasio** | gymnasium | старшая школа |
-| **rata** | rat | рассрочка |
-| **vacanza** | vacancy | отпуск, каникулы |
+| **confetto** | confetti (англ.) | драже, миндаль в сахаре |
+| **ginnasio** | gymnasium (англ.) — спортзал | первые два класса классического лицея |
+| **rata** | rat (англ.) — крыса | очередной взнос при рассрочке |
+| **vacanza** | vacancy (англ.) — вакансия | отпуск, каникулы |
 
 ### «Ложные друзья» и русский {level=B1}
 
@@ -5543,13 +5533,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *premio* | премия → приз |
 | *carta* | карта → бумага |
 | *stampa* | штамп → печать |
-| *tema* | тема → сочинение |
+| *tema* | тема → тема, но и школьное сочинение |
 
 ### Правило: проверка
 
 1. Слово похоже на английское или русское? Проверьте в словаре, **особенно** если слово — из быта, не науки.
 2. Слова с *-zione, -ità, -ista, -ismo* обычно значат то же.
-3. Опасные корни: *camera, firma, parenti, educato, libreria, stampa, caldo*.
+3. Опасные корни: *camera, firma, parenti, educato, libreria, stampa* и *caldo* — «горячий», а не *cold*.
 
 ## 38. Вежливость и обращения {#вежливость}
 
@@ -5561,11 +5551,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Обращение | Когда | Пример |
 |---|---|---|
-| **tu** | друзья, семья, дети, молодёжь | *Come stai?* |
+| **tu** | друзья, семья, дети, молодёжь | *Come stai?* — Как дела? |
 | **Lei** | незнакомые, старшие, формально | *Come sta?* — Как вы поживаете? |
-| **voi** | множественное; региональное вежливое (юг) | *Come state?* |
+| **voi** | множественное; региональное вежливое (юг) | *Come state?* — Как вы? |
 
-**Lei** (с заглавной в письме) — **единственное число**, глагол в 3 л. ед.: *Lei parla italiano.* — Вы говорите по-итальянски. Именно поэтому местоимения *La, Le* (дополнения) пишутся с заглавной: *La ringrazio.*
+**Lei** (с заглавной в письме) — **единственное число**, глагол в 3 л. ед.: *Lei parla italiano.* — Вы говорите по-итальянски. Именно поэтому местоимения *La, Le* (дополнения) пишутся с заглавной: *La ringrazio.* — Благодарю Вас.
 
 ### Формулы вежливости {level=A2}
 
@@ -5601,22 +5591,22 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Форма | Тон | Пример |
 |---|---|---|
-| **Imperativo** | прямо | *Mi dia un caffè.* |
-| **Può / Potrebbe + inf.** | вежливо | *Potrebbe aprire la finestra?* |
-| **Vorrei** | вежливо | *Vorrei un caffè.* |
-| **Mi scusi, + вопрос** | очень вежливо | *Mi scusi, sa dov'è la stazione?* |
-| **Le dispiace se…** | очень вежливо | *Le dispiace se apro la finestra?* |
+| **Imperativo** | прямо | *Mi dia un caffè.* — Дайте мне кофе. |
+| **Può / Potrebbe + inf.** | вежливо | *Potrebbe aprire la finestra?* — Не могли бы вы открыть окно? |
+| **Vorrei** | вежливо | *Vorrei un caffè.* — Я бы хотел кофе. |
+| **Mi scusi, + вопрос** | очень вежливо | *Mi scusi, sa dov'è la stazione?* — Извините, вы не знаете, где вокзал? |
+| **Le dispiace se…** | очень вежливо | *Le dispiace se apro la finestra?* — Вы не против, если я открою окно? |
 
 ### Формулы переписки {level=B1}
 
 | Начало | Конец |
 |---|---|
-| *Gentile signor Rossi,* | *Distinti saluti,* |
-| *Egregio dottore,* | *Cordiali saluti,* |
-| *Caro Paolo,* | *Un abbraccio, A presto,* |
-| *Spettabile ditta,* | *Con osservanza,* |
+| *Gentile signor Rossi,* — Уважаемый господин Росси, | *Distinti saluti,* — С уважением, |
+| *Egregio dottore,* — Глубокоуважаемый доктор, | *Cordiali saluti,* — С наилучшими пожеланиями, |
+| *Caro Paolo,* — Дорогой Паоло, | *Un abbraccio, A presto,* — Обнимаю, До скорого, |
+| *Spettabile ditta,* — Уважаемая фирма, | *Con osservanza,* — С глубоким почтением, |
 
-В письме *Lei* — с заглавной (*Le scrivo per…*); *Vi* и *Voi* — тоже с заглавной в формальном письме.
+В письме *Lei* — с заглавной (*Le scrivo per…* — пишу Вам, чтобы…); *Vi* и *Voi* — тоже с заглавной в формальном письме.
 
 ### Сравнение
 
@@ -5661,21 +5651,21 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Врач, юрист | *Lei* |
 | Официальные письма | *Lei* |
 
-Предложение перейти на «ты»: *Possiamo darci del tu?* — «Можно на ты?» Ответ: *Certo, volentieri!*
+Предложение перейти на «ты»: *Possiamo darci del tu?* — «Можно на ты?» Ответ: *Certo, volentieri!* — Конечно, с удовольствием!
 
 ### Вежливые формы просьбы {level=A2}
 
 | Градация | Фраза | Тон |
 |---|---|---|
-| 1 | *Dammi un caffè.* | грубо (tu, imperativo) |
-| 2 | *Mi dai un caffè?* | нейтрально |
-| 3 | *Vorrei un caffè.* | вежливо |
-| 4 | *Mi può portare un caffè, per favore?* | очень вежливо |
-| 5 | *Sarebbe così gentile da portarmi un caffè?* | церемонно |
+| 1 | *Dammi un caffè.* — Дай мне кофе. | прямо, по-свойски (tu, imperativo) |
+| 2 | *Mi dai un caffè?* — Дашь мне кофе? | нейтрально |
+| 3 | *Vorrei un caffè.* — Я бы хотел кофе. | вежливо |
+| 4 | *Mi può portare un caffè, per favore?* — Вы можете принести мне кофе, пожалуйста? | очень вежливо |
+| 5 | *Sarebbe così gentile da portarmi un caffè?* — Не будете ли вы так любезны принести мне кофе? | церемонно |
 
 ### Заглавные в письме {level=B1}
 
-В официальной переписке местоимения *Lei, Le, La, Suo, Sua, Voi, Vi, Vostro* пишутся с заглавной: *La ringrazio per la Sua lettera.* В SMS и сообщениях — обычно со строчной.
+В официальной переписке местоимения *Lei, Le, La, Suo, Sua, Voi, Vi, Vostro* пишутся с заглавной: *La ringrazio per la Sua lettera.* — Благодарю Вас за Ваше письмо. В SMS и сообщениях — обычно со строчной.
 
 ### Титулы {level=B1}
 
@@ -5689,7 +5679,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *architetto* | архитектор | *Architetto Rossi* |
 | *onorevole* | депутат | *Onorevole Conti* |
 
-В женском роде с профессиональным титулом: *la dottoressa, la professoressa, l'avvocata / l'avvocato, l'ingegnera / l'ingegnere.* Употребление может различаться.
+В женском роде с профессиональным титулом: *la dottoressa, la professoressa, l'avvocata / l'avvocato, l'ingegnera / l'ingegnere* — врач, преподаватель, адвокат, инженер (о женщине). Употребление может различаться.
 
 # Часть 3. Написание и произношение {.part}
 
@@ -5776,29 +5766,29 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **h** | не читается | *ho, hai, ha, hanno* |
 | **qu** | [кв] | *questo, quando* |
 
-**Двойные согласные** произносятся **долго**: *pala / palla; caro / carro; pena / penna; nono / nonno.* Это один из самых трудных моментов для русскоязычных: смысл меняется.
+**Двойные согласные** произносятся **долго**: *pala / palla; caro / carro; pena / penna; nono / nonno* — лопата / мяч; дорогой / воз; печаль / ручка; девятый / дедушка. Это один из самых трудных моментов для русскоязычных: смысл меняется.
 
 ### Ударение {level=A2}
 
 - В большинстве слов ударение на **предпоследнем** слоге: *amìco, italiàno, parlàre.*
 - Слова с ударением на **последнем** слоге пишутся со знаком: *città, caffè, perché, però, più.*
-- Ударение на **третьем от конца** слоге (проклитики, формы глаголов): *telèfono, màcchina, abitano, parlano.*
+- Ударение на **третьем от конца** слоге знаком обычно не отмечается: *telèfono, màcchina, pàrlano* — телефон, машина, они говорят.
 - На письме ударение отмечается **только** в конце слова (и в немногих различающих парах): *è / e, dà / da, sì / si, là / la.*
 
 ### Слоги {level=A1}
 
-В итальянском слог открытый (на гласную), за исключением случаев с удвоенными согласными: *ca-sa, ma-dre, pa-ro-la, tut-to, bel-lo.* Сочетания *s* + согласная делятся: *pa-sta, ca-stel-lo.*
+Слог в итальянском чаще открытый (на гласную): *ca-sa, ma-dre, pa-ro-la.* Закрывают его первая из двух двойных согласных (*tut-to, bel-lo*) и *l, m, n, r* перед другой согласной (*al-to, can-to, par-te*). Сочетания *s* + согласная делятся: *pa-sta, ca-stel-lo.*
 
 ### Дифтонги {level=A2}
 
-*Ai, ei, oi, au, eu* — дифтонги: *mai, lei, voi, auto, Europa.* *Ia, ie, io, iu, ua, ue, uo* — слоги с *i/u* как полугласными: *piano, tuo, cuore, uomo.*
+*Ai, ei, oi, au, eu* — дифтонги: *mai, lei, voi, auto, Europa.* *Ia, ie, io, iu, ua, ue, uo* — слоги с *i/u* как полугласными: *piano, buono, cuore, uomo.*
 
 ### Распространённые ошибки русскоязычных {level=A2}
 
 | Ошибка | Правильно |
 |---|---|
 | Редукция гласных (*о* → *а*) | произносить *o* как *о* (не *а*) |
-| Мягкие согласные (*т'* , *д'*) | итальянские согласные твёрдые, кроме *gn, gl* |
+| Смягчение согласных перед *e, i* (*т’, д’*) | итальянские согласные твёрдые, кроме *gn, gl* |
 | Недолгие двойные согласные | удлинять: *nonno* |
 | Читать *z* всегда как [ц] | *zero* [дз], *pizza* [тц] |
 | Чтение *h* | не читается |
@@ -5809,10 +5799,10 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|---|
 | **Parole piane** (на предпоследнем) | большинство слов | *amìco, parlàre, bèllo, casa* |
 | **Parole tronche** (на последнем) | пишется знак | *città, caffè, perché, così, più* |
-| **Parole sdrucciole** (на третьем от конца) | знак не пишется | *tàvolo, màcchina, ùltimo, tèlefono* |
-| **Bisdrucciole** (на четвёртом) | редко | *càpitano, ìndicano, màngiano* |
+| **Parole sdrucciole** (на третьем от конца) | знак не пишется | *tàvolo, màcchina, ùltimo, telèfono* |
+| **Bisdrucciole** (на четвёртом) | редко | *càpitano, ìndicano, telèfonano, àbitano* |
 
-**Формы глаголов:** *parlano* (**pàrlano**), *telefonano*, *abitano* — ударение на третьем от конца.
+**Формы глаголов:** в 3-м лице мн. числа ударение там же, где в ед. числе: *pàrla — pàrlano, àbita — àbitano, telèfona — telèfonano*.
 
 ### Фонетические трудности для русскоязычных {level=A2}
 
@@ -5858,14 +5848,14 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *pésca* | закрытое *e* | рыбалка |
 | *bótte* | закрытое *o* | бочка |
 | *bòtte* | открытое *o* | удары |
-| *còlto* | открытое | образованный |
-| *cólto* | закрытое | сорванный |
+| *còlto* | открытое *o* | сорванный, собранный |
+| *cólto* | закрытое *o* | образованный |
 
 В повседневной речи различие часто не слышно (особенно на юге) и редко мешает пониманию.
 
 ### Интонация {level=B1}
 
-Повествование: падение. Вопрос: повышение к концу. Восклицание: резкое падение. *Vieni?* (↗) — *Vieni.* (↘).
+Повествование: падение. Вопрос: повышение к концу. Восклицание: резкое падение. *Vieni?* (↗) — Ты придёшь? *Vieni.* (↘) — Ты придёшь.
 
 ## 40. Правила написания {#правила-написания}
 
@@ -5891,7 +5881,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### D эвфоническое {level=B1}
 
-Перед гласной *e, a, o* иногда добавляется *d*: *ad, ed, od*: *ad Anna, ed Elena, od oggi.* В современном языке это встречается только при **одинаковой гласной**: *ed è, ad andare, ad Anna.*
+Перед гласной *e, a, o* иногда добавляется *d*: *ad, ed, od*: *ad Anna, ed Elena, od oggi.* Сейчас советуют ставить *d* только перед **такой же гласной**: *ed è, ad andare, ad Anna* — и есть, идти, Анне.
 
 ### Заглавные буквы {level=A2}
 
@@ -5907,28 +5897,25 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Слитно | Раздельно |
 |---|---|
-| *perché* (потому что) | *per che cosa* |
-| *tuttavia* | *tutt'altro* |
-| *soprattutto* | *sopra tutto* |
-| *dopodomani* | *dopo domani* |
-| *siccome* | |
-| *sebbene* | *se bene* |
-| *affatto* | *a fatto* |
-| *quindi* | |
+| *perché* — почему, потому что | *per che cosa* — для чего |
+| *tuttavia* — однако | *tutt'altro* — совсем наоборот |
+| *soprattutto* — прежде всего | *sopra tutto* — поверх всего |
+| *dopodomani* — послезавтра | *dopo cena* — после ужина |
+| *affatto* — совсем (не) | *a fianco* — рядом |
 
-Нельзя ставить пробел внутри *anzitutto, insomma, finora, d'accordo* (с апострофом).
+Без пробела пишутся *anzitutto, insomma, finora* — прежде всего, в общем, до сих пор; *d'accordo* (согласен) — с апострофом и тоже без пробела.
 
 ### Знаки препинания {level=B1}
 
-- Запятая перед придаточным с *che*: не нужна: *Penso che sia tardi.*
+- Запятая перед придаточным с *che*: не нужна: *Penso che sia tardi.* — Думаю, уже поздно.
 - Кавычки: «…» или “…”.
-- Тире: *— Ciao, — disse.* — для диалога.
+- Тире для диалога: *— Ciao — disse.* (— Привет, — сказал он.)
 - Точка с запятой и двоеточие — как в русском.
 - Многоточие: …
 
 ### Слоги и перенос {level=A2}
 
-Перенос по слогам: *ca-sa, pa-ro-la, ta-vo-lo, bel-lo, sco-la.* Двойные согласные делятся: *tut-to.* *S* + согласная переходит на следующий: *pa-sta.* Не переносите *gn, gl, sc*: *fa-mi-glia, ba-gno.*
+Перенос по слогам: *ca-sa, pa-ro-la, ta-vo-lo, bel-lo, scuo-la.* Двойные согласные делятся: *tut-to.* *S* + согласная переходит на следующий: *pa-sta.* Не разрывайте *gn, gl, sc*: *fa-mi-glia, ba-gno.*
 
 ### Числа и даты на письме {level=A2}
 
@@ -5939,13 +5926,13 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | Тип | Правило | Пример |
 |---|---|---|
 | **Элизия артикля** | *lo, la, una* перед гласной | *l'amico, l'amica, un'amica* |
-| **Элизия предлога** | *di, da, a* | *d'accordo, dell'amico, d'altra parte* |
-| **Элизия *ci, ne*** | перед гласной | *c'è, c'era, n'è* |
-| **Элизия *quello, bello*** | перед гласной | *quell'uomo, bell'amico* |
-| **Усечение (troncamento)** | без апострофа | *un buon amico, un bel libro, nessun errore* |
-| **Усечение *po'*** | *un po' di* | *Un po' di pane.* |
-| **Императив** | *va', fa', di', da', sta'* | *Va' via!* |
-| **Усечение *qual*** | перед гласной нельзя ставить апостроф | *Qual è? Qual era?* (не *quale è*) |
+| **Элизия предлога** | *di*, реже *da* | *d'accordo, d'estate, d'ora in poi* — согласен, летом, отныне |
+| **Элизия *ci, ne*** | перед гласной | *c'è, c'era, ce n'è* — есть, было, есть (этого) |
+| **Элизия *quello, bello*** | перед гласной | *quell'uomo, bell'amico* — тот человек, хороший друг |
+| **Усечение (troncamento)** | без апострофа | *un buon amico, un bel libro, nessun errore* — хороший друг, красивая книга, ни одной ошибки |
+| **Усечение *po'*** | *un po' di* | *Un po' di pane.* — Немного хлеба. |
+| **Императив** | *va', fa', di', da', sta'* | *Va' via!* — Уходи! |
+| **Усечение *qual*** | перед гласной нельзя ставить апостроф | *Qual è? Qual era?* — Какой? Какой был? (не *qual'è*) |
 
 ### Заглавные и строчные {level=A2}
 
@@ -5965,7 +5952,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | **Запятая** | перед *ma, però, anzi*, при перечислении, при вводных словах; **не нужна** перед *che* (союз) |
 | **Точка с запятой** | между частями сложного предложения |
 | **Двоеточие** | перед перечислением, прямой речью |
-| **Тире, «»** | прямая речь: *— Ciao, — disse.* / *«Ciao», disse.* |
+| **Тире, «»** | прямая речь: *— Ciao — disse.* / *«Ciao», disse.* (— Привет, — сказал он.) |
 | **Многоточие** | пауза, недосказанность |
 | **Скобки** | уточнения |
 | **Кавычки** | «…» или “…” |
@@ -5990,16 +5977,16 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Слитное и раздельное написание {level=B1}
 
-| Слитно | Раздельно |
+| Всегда слитно | Перевод |
 |---|---|
-| *perciò, quindi, dunque* | *per questo, per cui* |
-| *siccome, sebbene, benché* | *se bene* (редко) |
-| *soprattutto, anzitutto, dappertutto* | *sopra tutto* (редко) |
-| *affatto, abbastanza* | *a fatto* |
-| *tuttavia, nonostante* | *tutta via, non ostante* |
-| *dopodomani, ventitré* | *dopo domani* |
-| *finora, ormai* | *fin ora* |
-| *anzi, insomma* | *in somma* |
+| *perciò, quindi* (но *per questo, per cui* раздельно) | поэтому |
+| *siccome, sebbene, benché* | так как, хотя |
+| *soprattutto, anzitutto, dappertutto* | прежде всего, в первую очередь, везде |
+| *affatto, abbastanza* | совсем (не), достаточно |
+| *tuttavia, nonostante* | однако, несмотря на |
+| *dopodomani, ventitré* | послезавтра, двадцать три |
+| *finora, ormai* | до сих пор, теперь уже |
+| *anzi, insomma* | наоборот, в общем |
 
 # Часть 4. Числа, время, даты {.part}
 
@@ -6029,40 +6016,40 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 - **21–29, 31–39…** — десяток + единица; перед *uno* и *otto* гласная десятка опускается: *ventuno, ventotto, trentuno, trentotto.* *Ventidue, ventitré, trentatré* (*tré* пишется с ударением в составных).
 - *101 centouno, 125 centoventicinque, 1000 mille, 2000 duemila, 1.000.000 un milione, 2.000.000 due milioni.*
-- *Mille* → *mila* во множественном: *tremila, cinquemila.*
-- *Milione, miliardo* — существительные, требуют *di*: *un milione di euro, due miliardi di persone.*
-- *Cento* перед *anni* пишется с апострофом: *cent'anni*; в составных числах — слитно: *centotto, centottanta*.
+- *Mille* → *mila* во множественном: *tremila, cinquemila* — три тысячи, пять тысяч.
+- *Milione, miliardo* — существительные, требуют *di*: *un milione di euro, due miliardi di persone* — миллион евро, два миллиарда человек.
+- *Cento* перед *anni* пишется с апострофом: *cent'anni* — сто лет; в составных числах — слитно: *centotto, centottanta*.
 
 ### Uno, un, una {level=A1}
 
-*Uno* — числительное и местоимение; *un* — артикль и числительное перед существительным м.р.; *una* — ж.р.: *un libro, una casa, uno studente.* Числительное *uno* в составных числах: *ventun giorni* (с существительным), *ventuno* (отдельно).
+*Uno* — числительное и местоимение; *un* — артикль и числительное перед существительным м.р.; *una* — ж.р.: *un libro, una casa, uno studente* — одна книга, один дом, один студент. Числительное *uno* в составных числах: *ventun giorni* (с существительным: двадцать один день), *ventuno* (отдельно).
 
 ### Количество и согласование {level=A1}
 
-- *Mille* не согласуется с существительным: *mille euro* (не *mille euros*).
-- *Un milione di* + существительное: *un milione di persone.*
-- *Due, tre…* — без согласования: *due libri, tre case.*
-- Только *uno / una* согласуются: *una casa, ventuna case.*
+- *Mille* не согласуется с существительным: *mille euro* — тысяча евро. Само *euro* тоже не меняется: *due euro*.
+- *Un milione di* + существительное: *un milione di persone* — миллион человек.
+- *Due, tre…* — без согласования: *due libri, tre case* — две книги, три дома.
+- Только *uno / una* согласуются: *una casa, ventuna case* — один дом, двадцать один дом (говорят и *ventuno case*).
 
 ### Неопределённые количества {level=A2}
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **molto, molti** | много | *molti libri* |
-| **poco, pochi** | мало | *pochi amici* |
-| **tanto** | так много | *tanto tempo* |
-| **troppo** | слишком много | *troppa gente* |
-| **alcuni, qualche** | несколько | *alcuni amici, qualche amico* |
-| **ogni** | каждый | *ogni giorno* |
-| **tutto** | весь | *tutto il giorno* |
-| **ciascuno, ognuno** | каждый | *ognuno ha il suo.* |
-| **nessuno** | никакой | *nessun libro* |
-| **diversi, parecchi** | довольно много | *parecchi amici* |
-| **un paio di** | пара | *un paio di giorni* |
+| **molto, molti** | много | *molti libri* — много книг |
+| **poco, pochi** | мало | *pochi amici* — мало друзей |
+| **tanto** | так много | *tanto tempo* — столько времени |
+| **troppo** | слишком много | *troppa gente* — слишком много людей |
+| **alcuni, qualche** | несколько | *alcuni amici, qualche amico* — несколько друзей |
+| **ogni** | каждый | *ogni giorno* — каждый день |
+| **tutto** | весь | *tutto il giorno* — весь день |
+| **ciascuno, ognuno** | каждый | *ognuno ha il suo.* — у каждого своё. |
+| **nessuno** | никакой | *nessun libro* — ни одной книги |
+| **diversi, parecchi** | довольно много | *parecchi amici* — довольно много друзей |
+| **un paio di** | пара | *un paio di giorni* — пара дней |
 
 ### Примерное количество {level=A2}
 
-*Una decina* (около десяти), *una ventina, una trentina, un centinaio, un migliaio, centinaia, migliaia.* *Una cinquantina di persone.* — Человек пятьдесят.
+*Una decina* (около десяти), *una ventina, una trentina, un centinaio, un migliaio, centinaia, migliaia* — десятка два, десятка три, около сотни, около тысячи, сотни, тысячи. *Una cinquantina di persone.* — Человек пятьдесят.
 
 ### Возраст и цена {level=A1}
 
@@ -6071,22 +6058,22 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Арифметика {level=A2}
 
-*Due più due fa quattro.* — Два плюс два равно четыре. *Meno, per, diviso.* *Dieci meno tre fa sette.*
+*Due più due fa quattro.* — Два плюс два равно четыре. *Meno, per, diviso* — минус, умножить на, разделить на. *Dieci meno tre fa sette.* — Десять минус три — семь.
 
 ### Больше о числах {level=A2}
 
 | Выражение | Пример | Замечание |
 |---|---|---|
-| **Согласование *-uno*** | *ventuno libri, ventuna case* | *un* перед сущ. м.р. |
+| **Согласование *-uno*** | *ventuno libri, ventuna case* — двадцать одна книга, двадцать один дом | перед сущ. м.р. говорят и *ventun libri* |
 | **Тысячи** | *mille, duemila, tremila* | *mila* во мн. |
 | **Миллион, миллиард** | *un milione, due milioni di euro* | с *di* |
 | **Сто** | *cento, centouno, centodue* | не меняется |
 | **Дробные числа** | *tre virgola cinque (3,5)* | запятая |
 | **Тысячный разделитель** | *1.000* (точка) | |
-| **Отрицательные** | *meno cinque* | |
-| **Сумма** | *due più due fa quattro* | |
-| **Умножение** | *tre per quattro fa dodici* | |
-| **Деление** | *dieci diviso due fa cinque* | |
+| **Отрицательные** | *meno cinque* — минус пять | |
+| **Сумма** | *due più due fa quattro* — два плюс два — четыре | |
+| **Умножение** | *tre per quattro fa dodici* — трижды четыре — двенадцать | |
+| **Деление** | *dieci diviso due fa cinque* — десять разделить на два — пять | |
 
 ### Числа: прочтение {level=A2}
 
@@ -6106,20 +6093,20 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Слово | Согласование | Пример |
 |---|---|---|
-| **un, uno, una** | с родом | *un libro, una casa* |
-| **due, tre…** | не меняется | *due libri, tre case* |
-| **mille** | не меняется | *mille euro* |
+| **un, uno, una** | с родом | *un libro, una casa* — одна книга, один дом |
+| **due, tre…** | не меняется | *due libri, tre case* — две книги, три дома |
+| **mille** | не меняется | *mille euro* — тысяча евро |
 | **mila** | во множ. | *due mila* → *duemila* |
-| **un milione di** | с *di* | *un milione di persone* |
-| **centinaia / migliaia di** | с *di* | *centinaia di persone* |
-| **una dozzina di** | с *di* | *una dozzina di uova* |
-| **un paio di** | с *di* | *un paio di scarpe* |
+| **un milione di** | с *di* | *un milione di persone* — миллион человек |
+| **centinaia / migliaia di** | с *di* | *centinaia di persone* — сотни людей |
+| **una dozzina di** | с *di* | *una dozzina di uova* — дюжина яиц |
+| **un paio di** | с *di* | *un paio di scarpe* — пара туфель |
 
 **«Оба» и «по одному»:** *Entrambi i fratelli vivono all'estero.* — Оба брата живут за границей: артикль обязателен. В разговоре чаще *tutti e due*: *Vengono tutti e due.* — Придут оба. *Hanno ricevuto due biglietti ciascuno.* — Они получили по два билета.
 
 ### Номера и обозначения {level=A2}
 
-*Il numero uno, il numero due.* Слова: *un numero, una cifra* (цифра), *un numerale*. Нумерация: *n. 5, n° 5.* Телефоны: *tre-tre-tre-uno-due-tre-quattro-cinque-sei-sette* или группами.
+*Il numero uno, il numero due.* *Il numero* — номер, число, *la cifra* — цифра, *il numerale* — числительное. Нумерация: *n. 5, n° 5.* Телефоны: *tre-tre-tre-uno-due-tre-quattro-cinque-sei-sette* или группами.
 
 ### Деньги и цены {level=A2}
 
@@ -6127,7 +6114,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|
 | *Costa 5 euro.* | Стоит 5 евро. |
 | *Costa 5,50 euro.* | Стоит 5,50. |
-| *Cinque euro e cinquanta (centesimi).* | |
+| *Cinque euro e cinquanta (centesimi).* | Пять евро пятьдесят (центов). |
 | *Ho venti euro.* | У меня 20 евро. |
 | *Quanto costa? Quanto fa?* | Сколько стоит? |
 | *È troppo caro. È economico.* | Слишком дорого. Дёшево. |
@@ -6155,18 +6142,18 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Согласование {level=A2}
 
-Порядковые согласуются как прилагательные: *il primo libro, la prima volta, i primi giorni, le prime case.*
+Порядковые согласуются как прилагательные: *il primo libro, la prima volta, i primi giorni, le prime case* — первая книга, первый раз, первые дни, первые дома.
 
 ### Употребление {level=A2}
 
 | Ситуация | Пример |
 |---|---|
-| **Дата (1 число)** | *il primo maggio* — первое мая; остальные — количественные: *il due maggio.* |
-| **Века** | *il Novecento* (XX век), *il Duecento* (XIII век), *il Quattrocento* (XV век) — слитно (*il secolo ventesimo* тоже возможно). |
-| **Короли, папы** | *Vittorio Emanuele II (secondo), Papa Giovanni Paolo II (secondo)* — читается порядковым, пишется римскими цифрами. |
+| **Дата (1 число)** | *il primo maggio* — первое мая; остальные — количественные: *il due maggio* — второе мая. |
+| **Века** | *il Novecento* (XX век), *il Duecento* (XIII век), *il Quattrocento* (XV век) — с заглавной (*il ventesimo secolo* тоже возможно). |
+| **Короли, папы** | *Vittorio Emanuele II (secondo), Papa Giovanni Paolo II (secondo)* — Виктор Эммануил II, папа Иоанн Павел II: читается порядковым, пишется римскими цифрами. |
 | **Этажи** | *il primo piano* — второй этаж (в Италии *piano terra* — первый этаж, *primo piano* — второй). |
 | **Классы** | *la prima elementare* — первый класс. |
-| **Музыка, спорт** | *il primo violino, il secondo tempo.* |
+| **Музыка, спорт** | *il primo violino, il secondo tempo* — первая скрипка, второй тайм. |
 
 ### Века: таблица {level=B1}
 
@@ -6184,7 +6171,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Сокращённая запись {level=B1}
 
-*1º, 2ª, 3º.* Для римских цифр после имён — без знака: *Giovanni XXIII.* Читается: *Giovanni ventitreesimo.*
+*1º, 2ª, 3º.* Для римских цифр после имён — без знака: *Giovanni XXIII* — Иоанн XXIII. Читается: *Giovanni ventitreesimo.*
 
 ### Сравнение
 
@@ -6200,22 +6187,22 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Дробь | Итальянский | Пример |
 |---|---|---|
-| ½ | **mezzo / metà** | *mezzo chilo; la metà della torta* |
-| ⅓ | **un terzo** | *un terzo del salario* |
-| ¼ | **un quarto** | *un quarto d'ora* |
-| ⅕ | **un quinto** | |
-| ⅙ | **un sesto** | |
-| ⅔ | **due terzi** | |
-| ¾ | **tre quarti** | *tre quarti del totale* |
-| 1/10 | **un decimo** | |
-| 1/100 | **un centesimo** | |
+| ½ | **mezzo / metà** | *mezzo chilo; la metà della torta* — полкило; половина торта |
+| ⅓ | **un terzo** | *un terzo del salario* — треть зарплаты |
+| ¼ | **un quarto** | *un quarto d'ora* — четверть часа |
+| ⅕ | **un quinto** | *un quinto degli studenti* — пятая часть студентов |
+| ⅙ | **un sesto** | *un sesto della torta* — шестая часть торта |
+| ⅔ | **due terzi** | *due terzi della classe* — две трети класса |
+| ¾ | **tre quarti** | *tre quarti del totale* — три четверти от общего |
+| 1/10 | **un decimo** | *un decimo del prezzo* — десятая часть цены |
+| 1/100 | **un centesimo** | *un centesimo di secondo* — сотая доля секунды |
 
-Образование: **числитель (количественное) + знаменатель (порядковое во мн. числе)**: *due quinti, tre decimi.*
+Образование: **числитель (количественное) + знаменатель (порядковое во мн. числе)**: *due quinti, tre decimi* — две пятых, три десятых.
 
 ### Mezzo и metà {level=A2}
 
-- **mezzo** — прилагательное, «половина (чего-то)»: *mezzo litro, mezza giornata, mezz'ora.* Согласуется.
-- **metà** — существительное «половина»: *la metà di dieci è cinque.*
+- **mezzo** — прилагательное, «половина (чего-то)»: *mezzo litro, mezza giornata, mezz'ora* — пол-литра, полдня, полчаса. Согласуется.
+- **metà** — существительное «половина»: *la metà di dieci è cinque* — половина от десяти — пять.
 
 ### Десятичные дроби {level=B1}
 
@@ -6223,29 +6210,29 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Проценты {level=A2}
 
-*Il 10 per cento (10%)*; *Il venti per cento.* Согласование: *Il 50% degli studenti è / sono…* (допустимы оба).
+*Il 10 per cento (10%)* — десять процентов; *il venti per cento* — двадцать процентов. Согласование: *Il 50% degli studenti è / sono…* — 50 % студентов… (допустимы оба числа).
 
 ### Кратные числительные {level=B1}
 
 | Слово | Значение | Пример |
 |---|---|---|
-| **doppio** | двойной | *una camera doppia* |
-| **triplo** | тройной | *il triplo del prezzo* |
-| **quadruplo** | четверной | |
-| **semplice** | простой, одинарный | |
-| **due volte, tre volte** | дважды, трижды | *due volte al giorno* |
-| **il doppio di** | вдвое больше | *Costa il doppio.* |
-| **la metà di** | вдвое меньше | *Costa la metà.* |
-| **un paio** | пара | |
-| **un duetto, un trio** | дуэт, трио | |
+| **doppio** | двойной | *una camera doppia* — двухместный номер |
+| **triplo** | тройной | *il triplo del prezzo* — тройная цена |
+| **quadruplo** | четверной | *il quadruplo della somma* — вчетверо большая сумма |
+| **semplice** | простой, одинарный | *un biglietto semplice* — билет в один конец |
+| **due volte, tre volte** | дважды, трижды | *due volte al giorno* — два раза в день |
+| **il doppio di** | вдвое больше | *Costa il doppio.* — Стоит вдвое дороже. |
+| **la metà di** | вдвое меньше | *Costa la metà.* — Стоит вдвое дешевле. |
+| **un paio** | пара | *un paio di occhiali* — очки |
+| **un duetto, un trio** | дуэт, трио | *un trio d'archi* — струнное трио |
 
-Для круглых групп: *una coppia* (пара), *una dozzina* (дюжина), *una decina* (десяток), *una ventina, una trentina.*
+Для круглых групп: *una coppia* (пара), *una dozzina* (дюжина), *una decina* (десяток), *una ventina* (два десятка), *una trentina* (три десятка).
 
 ### Распределение {level=B1}
 
-- *A testa* — на человека: *dieci euro a testa.*
+- *A testa* — на человека: *dieci euro a testa* — по десять евро с человека.
 - *Ciascuno, ognuno* — каждому.
-- *Per ciascuno* — по.
+- *Per ciascuno* — на каждого, для каждого.
 
 ### Сравнение
 
@@ -6263,11 +6250,11 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 | Вопрос | Ответ |
 |---|---|
-| *Che ore sono? / Che ora è?* | *Sono le due. / È l'una. / È mezzogiorno. / È mezzanotte.* |
-| *A che ora?* | *Alle due. / All'una. / A mezzogiorno.* |
-| *e un quarto, e mezzo, meno un quarto* | *Sono le tre e un quarto. Sono le tre e mezza. Sono le quattro meno un quarto.* |
-| 24-часовой формат | *Sono le quindici e trenta.* (разг. не используется, в расписаниях — да) |
-| Утро / вечер | *di mattina, di pomeriggio, di sera.* |
+| *Che ore sono? / Che ora è?* — Который час? | *Sono le due. / È l'una. / È mezzogiorno. / È mezzanotte.* — Два часа. / Час. / Полдень. / Полночь. |
+| *A che ora?* — Во сколько? | *Alle due. / All'una. / A mezzogiorno.* — В два. / В час. / В полдень. |
+| *e un quarto, e mezzo, meno un quarto* | *Sono le tre e un quarto. Sono le tre e mezza. Sono le quattro meno un quarto.* — Четверть четвёртого. Половина четвёртого. Без четверти четыре. |
+| 24-часовой формат | *Sono le quindici e trenta.* — Пятнадцать тридцать. (разг. не используется, в расписаниях — да) |
+| Утро / вечер | *di mattina, di pomeriggio, di sera.* — утром, днём, вечером. |
 
 ### Даты {level=A1}
 
@@ -6275,23 +6262,23 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 |---|---|
 | День недели | *lunedì, martedì, mercoledì, giovedì, venerdì, sabato, domenica* |
 | Месяцы | *gennaio, febbraio, marzo, aprile, maggio, giugno, luglio, agosto, settembre, ottobre, novembre, dicembre* |
-| Полная дата | *Oggi è lunedì 5 maggio 2025.* |
-| Год | *Nel duemilaventicinque.* (2025) |
-| Какое сегодня число? | *Quanti ne abbiamo oggi? — Ne abbiamo cinque.* |
+| Полная дата | *Oggi è lunedì 5 maggio 2025.* — Сегодня понедельник, 5 мая 2025 года. |
+| Год | *Nel duemilaventicinque.* — В две тысячи двадцать пятом. (2025) |
+| Какое сегодня число? | *Quanti ne abbiamo oggi? — Ne abbiamo cinque.* — Какое сегодня число? — Пятое. |
 
 ### Телефоны, адреса {level=A2}
 
-- *Il mio numero è 333 123 45 67.* — по цифрам или группам: *tre-tre-tre, uno-due-tre…*
+- *Il mio numero è 333 123 45 67.* — по цифрам или группам: *tre-tre-tre, uno-due-tre…* — Мой номер 333 123 45 67.
 - Адрес: *Via Roma 5, 00100 Roma.* *Via* — улица, *Piazza* — площадь, *Corso* — проспект, *Viale* — бульвар.
 
 ### Цены {level=A2}
 
-- *Costa 10 euro.* *Costa dieci euro e cinquanta (centesimi).* *10,50 €* — *dieci euro e cinquanta.*
-- *Quanto costa? Quanto fa? Il conto, per favore.*
+- *Costa 10 euro.* — Стоит 10 евро. *Costa dieci euro e cinquanta (centesimi).* — Стоит десять евро пятьдесят. Сумму *10,50 €* читают *dieci euro e cinquanta.*
+- *Quanto costa? Quanto fa? Il conto, per favore.* — Сколько стоит? Сколько с меня? Счёт, пожалуйста.
 
 ### Погода и температура {level=A2}
 
-- *Ci sono venti gradi.* — Двадцать градусов. *Fa freddo. Fa caldo.*
+- *Ci sono venti gradi.* — Двадцать градусов. *Fa freddo. Fa caldo.* — Холодно. Жарко.
 
 ### Возраст {level=A2}
 
@@ -6299,47 +6286,47 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Измерения {level=A2}
 
-*Un metro, un chilo, un litro.* *Quanto pesi? — Peso settanta chili.* *Quanto sei alto? — Sono alto un metro e settanta.*
+*Un metro, un chilo, un litro* — метр, килограмм, литр. *Quanto pesi? — Peso settanta chili.* — Сколько ты весишь? — Семьдесят килограммов. *Quanto sei alto? — Sono alto un metro e settanta.* — Какой у тебя рост? — Метр семьдесят.
 
 ### Больше о времени и датах {level=A2}
 
 | Выражение | Пример |
 |---|---|
-| **Расписание** | *Il treno parte alle 15:30 (quindici e trenta).* |
-| **Опоздание** | *Sono in ritardo di dieci minuti.* |
-| **Продолжительность** | *Il viaggio dura tre ore.* |
-| **Дата рождения** | *Sono nato il 5 maggio 1990.* |
-| **Возраст** | *Ho trent'anni. Ne ho trenta.* |
-| **Какое сегодня число?** | *Quanti ne abbiamo oggi? Che data è oggi?* |
-| **Сегодня…** | *Oggi è il cinque maggio.* |
-| **Времена года** | *d'estate, in estate* |
-| **Каникулы** | *le vacanze di Natale / di Pasqua / estive* |
+| **Расписание** | *Il treno parte alle 15:30 (quindici e trenta).* — Поезд отходит в 15:30. |
+| **Опоздание** | *Sono in ritardo di dieci minuti.* — Я опаздываю на десять минут. |
+| **Продолжительность** | *Il viaggio dura tre ore.* — Поездка длится три часа. |
+| **Дата рождения** | *Sono nato il 5 maggio 1990.* — Я родился 5 мая 1990 года. |
+| **Возраст** | *Ho trent'anni. Ne ho trenta.* — Мне тридцать лет. Мне тридцать. |
+| **Какое сегодня число?** | *Quanti ne abbiamo oggi? Che data è oggi?* — Какое сегодня число? |
+| **Сегодня…** | *Oggi è il cinque maggio.* — Сегодня пятое мая. |
+| **Времена года** | *d'estate, in estate* — летом |
+| **Каникулы** | *le vacanze di Natale / di Pasqua / estive* — рождественские / пасхальные / летние каникулы |
 
 ### Праздники {level=A2}
 
 | Праздник | Дата |
 |---|---|
-| *Capodanno* | 1 января |
-| *Epifania* | 6 января |
+| *Capodanno* — Новый год | 1 января |
+| *Epifania* — Богоявление | 6 января |
 | *Pasqua* | Пасха |
 | *25 aprile* | День освобождения |
 | *1° maggio* | День труда |
 | *2 giugno* | День Республики |
-| *Ferragosto* | 15 августа |
-| *Ognissanti* | 1 ноября |
-| *Natale* | 25 декабря |
-| *Santo Stefano* | 26 декабря |
+| *Ferragosto* — Успение, главный летний праздник | 15 августа |
+| *Ognissanti* — День всех святых | 1 ноября |
+| *Natale* — Рождество | 25 декабря |
+| *Santo Stefano* — День святого Стефана | 26 декабря |
 
 ### Размеры, вес, расстояния {level=A2}
 
 | Что | Фраза |
 |---|---|
-| Рост | *Sono alto un metro e ottanta.* |
-| Вес | *Peso settanta chili.* |
-| Расстояние | *È a dieci chilometri da qui.* |
-| Размер | *Che taglia porti?* |
-| Температура | *Ci sono venti gradi.* |
-| Скорость | *Vado a cento all'ora.* |
+| Рост | *Sono alto un metro e ottanta.* — Мой рост метр восемьдесят. |
+| Вес | *Peso settanta chili.* — Я вешу семьдесят килограммов. |
+| Расстояние | *È a dieci chilometri da qui.* — Это в десяти километрах отсюда. |
+| Размер | *Che taglia porti?* — Какой у тебя размер? |
+| Температура | *Ci sono venti gradi.* — Двадцать градусов. |
+| Скорость | *Vado a cento all'ora.* — Еду сто километров в час. |
 
 # Часть 5. Живая речь и регионы {.part}
 
@@ -6356,7 +6343,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | «Иметь» | *avere* | *tenere* [разг., юг] | *Tengo fame.* (Неаполь) — Я голоден. Норма: *Ho fame.* |
 | Вежливое обращение | *Lei* | *Lei*; на юге старшее поколение ещё говорит *voi* одному человеку | *Voi che desiderate?* (Юг) — Что желаете? (продавец покупателю) |
 | Открытые и закрытые *e / o* | часто не как в норме | в Тоскане и Риме ближе к норме, на юге свои системы гласных | *perché*: по норме закрытое [e], на севере часто открытое [ɛ] |
-| Удвоение согласных | ослаблено: *mamma* близко к «мама» | сильное, иногда лишнее: *la ccasa* (Рим, юг) | |
+| Удвоение согласных | ослаблено: *mamma* близко к «мама» | сильное, иногда лишнее (Рим, юг) | *robba* вместо *roba* — вещи |
 
 ### Лексика: одно понятие — разные слова {level=B2}
 
@@ -6385,8 +6372,8 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 - **Тоскана:** *gorgia toscana* — *c* между гласными звучит как [h]: *la hasa* вместо *la casa* — дом.
 - **Рим:** *l* перед согласной переходит в *r*: *er gatto* вместо *il gatto* — кот; удвоение начальных согласных.
-- **Неаполь:** редуцированные конечные гласные: *'a casa*, *buonasera* звучит «буонасэр».
-- **Милан и север:** открытые *e*, мягкое *s* между гласными: *casa* как «каза».
+- **Неаполь:** редуцированные конечные гласные: *buonasera* (добрый вечер) звучит «буонасэр».
+- **Милан и север:** открытые *e*, звонкое *s* между гласными: *casa* (дом) как «каза».
 - **Сицилия:** *dd* вместо *ll*: *beddu* вместо *bello* — красивый (в диалекте).
 
 ### Швейцарский итальянский {level=B2}
@@ -6418,7 +6405,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 | *Se avessi saputo, non sarei venuto.* | *Se lo sapevo, non venivo.* | Знай я, не пришёл бы. |
 | *Ha detto che sarebbe venuto.* | *Ha detto che veniva.* | Он сказал, что придёт. |
 | *Vorrei un caffè.* | *Volevo un caffè.* | Мне бы кофе. |
-| *Lei è arrivata.* | *Lei è arrivata. / Lui è andato via.* | подлежащее *lui / lei* вместо *egli / ella* |
+| *Egli è andato via.* | *Lui è andato via.* | Он ушёл. (*lui / lei* вместо книжных *egli / ella*) |
 | *Gli ho detto / Le ho detto* | *Gli ho detto* (и ему, и ей) | Я ему / ей сказал. |
 | *Ho dato loro il libro.* | *Gli ho dato il libro.* | Я им дал книгу. |
 | *Abbiamo un problema.* | *C'abbiamo un problema.* | У нас проблема. |
@@ -6430,7 +6417,7 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Ci attualizzante {level=B2}
 
-*Ci* присоединяется к *avere*: *Ce l'ho. Ci ho fame.* Это стандартная разговорная речь, но в письме — *Ho fame.*
+*Ci* присоединяется к *avere*: *Ce l'ho. C'ho fame.* — У меня есть. Я голоден. *Ce l'ho* — норма разговорной речи; *c'ho fame* — просторечнее, в письме только *Ho fame.*
 
 ### Gli вместо le и loro {level=B2}
 
@@ -6438,19 +6425,19 @@ Congiuntivo не имеет форм будущего. Будущее выраж
 
 ### Lui, lei, loro как подлежащее {level=B2}
 
-*Lui è partito* вместо *egli è partito*; *Lei sa* вместо *essa sa.* Это нормально.
+*Lui è partito* (он уехал) вместо *egli è partito*; *Lei sa* (она знает) вместо *ella sa.* Это норма современного языка.
 
 ### Che многофункциональное {level=B2}
 
-В разговоре *che* заменяет *in cui, a cui, di cui, quando, perché*: *Il giorno che ti ho visto, La ragione che sono qui, Corri che è tardi* (потому что).
+В разговоре *che* заменяет *in cui, a cui, di cui, quando, perché*: *Il giorno che ti ho visto* — день, когда я тебя увидел; *La ragione che sono qui* — причина, по которой я здесь; *Corri che è tardi* — беги, а то поздно.
 
 ### Dislocazione и тема {level=B2}
 
-*Il libro, l'ho letto. A Maria gliel'ho detto.* — см. [раздел 16](#пассив-и-порядок-слов).
+*Il libro, l'ho letto. A Maria gliel'ho detto.* — Книгу я прочитал. Марии я это сказал. См. [раздел 16](#пассив-и-порядок-слов).
 
 ### Imperfetto вместо других форм {level=B2}
 
-Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sapevo*), *future in the past* (*diceva che veniva*). Это основная особенность современной речи.
+Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sapevo*), будущее в прошедшем (*diceva che veniva* — он говорил, что придёт). Это основная особенность современной речи.
 
 ### Что допустимо {level=B2}
 
@@ -6490,7 +6477,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Per me la pizza.* | Мне пиццу. |
 | *Posso pagare con la carta?* | Можно оплатить картой? |
 | *È buonissimo!* | Очень вкусно! |
-| *Il resto è per lei.* | Сдачу оставьте себе. |
+| *Tenga il resto.* | Сдачу оставьте себе. |
 
 
 ### Еда по часам, menù fisso и аперитив {level=A2}
@@ -6629,7 +6616,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 **Бланк.** *Dove posso trovare il modulo?* — Где взять бланк?
 
-**Заявление.** *Ho già presentato la domanda.* — Я уже отправил заявление.
+**Заявление.** *Ho già presentato la domanda.* — Я уже подал заявление.
 
 **Подтверждение подачи.** *Posso avere una ricevuta di presentazione?* — Можете подтвердить, что получили заявление?
 
@@ -6680,7 +6667,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *Mi serve una ricetta.* | Мне нужен рецепт. |
 | *Quante volte al giorno?* | Сколько раз в день? |
 
-**Общение по сообщениям**
+**Переписка в мессенджере**
 
 | Фраза | Перевод |
 |---|---|
@@ -6760,29 +6747,29 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 |---|---|---|
 | **dai** | давай, ну же | *Dai, vieni!* — Ну давай, приходи! |
 | **figurati** | не за что, ещё бы | *Grazie! — Figurati!* — Спасибо! — Не за что. |
-| **magari** | если бы, возможно | *Vieni? — Magari!* — Придёшь? — Если бы. |
-| **boh** | не знаю | *Dov'è? — Boh.* |
-| **mah** | сомнение | *Mah, non so.* |
-| **ecco** | вот | *Ecco il libro.* |
-| **ci mancherebbe** | ну что вы | *Ti ringrazio. — Ci mancherebbe!* |
-| **ma va'** | да ну | |
-| **allora** | ну | *Allora, andiamo?* |
-| **insomma** | в общем, так себе | *Come va? — Insomma.* |
-| **mica male** | неплохо | *Non è mica male.* |
-| **beh, be'** | ну | *Beh, vedremo.* |
-| **cioè** | то есть | *Cioè, non so.* |
+| **magari** | если бы, возможно | *Vieni? — Magari!* — Придёшь? — Если бы! (Хотелось бы, но не могу.) |
+| **boh** | не знаю | *Dov'è? — Boh.* — Где это? — Не знаю. |
+| **mah** | сомнение | *Mah, non so.* — Хм, не знаю. |
+| **ecco** | вот | *Ecco il libro.* — Вот книга. |
+| **ci mancherebbe** | ну что вы | *Ti ringrazio. — Ci mancherebbe!* — Спасибо тебе. — Ну что ты! |
+| **ma va'** | да ну | *Ma va', non ci credo!* — Да ну, не верю! |
+| **allora** | ну | *Allora, andiamo?* — Ну что, пойдём? |
+| **insomma** | в общем, так себе | *Come va? — Insomma.* — Как дела? — Так себе. |
+| **mica male** | неплохо | *Non è mica male.* — Совсем неплохо. |
+| **beh, be'** | ну | *Beh, vedremo.* — Ну, посмотрим. |
+| **cioè** | то есть | *Cioè, non so.* — То есть я не знаю. |
 
 ### Мнение {level=B1}
 
 - *Secondo me…* — По-моему…
 - *A mio parere…* — На мой взгляд…
-- *Penso / credo / ritengo che…* + congiuntivo.
+- *Penso / credo / ritengo che…* + congiuntivo — Думаю / полагаю / считаю, что…
 - *Mi sembra che…* — Мне кажется, что…
 - *Per quanto mi riguarda…* — Что касается меня…
 
 ### Эмоции {level=B1}
 
-*Che bello! Che schifo! Che noia! Che fatica! Che ridere!*
+*Che bello! Che schifo! Che noia! Che fatica! Che ridere!* — Как здорово! Какая гадость! Какая скука! Как тяжело! Вот смех!
 
 ### Больше разговорных формул {level=B1}
 
@@ -7221,7 +7208,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *C'è vento. C'è nebbia.* | Ветрено. Туман. |
 | *Il cielo è nuvoloso.* | Небо облачное. |
 | *Ci sono venti gradi.* | Двадцать градусов. |
-| *Fa un caldo boia.* | Дикая жара. |
+| *Fa un caldo boia.* [разг.] | Дикая жара. |
 | *Piove a dirotto.* | Льёт как из ведра. |
 
 ### Место {level=A2}
@@ -7255,7 +7242,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 ### Прощания {level=A2}
 
-*Ciao, arrivederci, a dopo, a presto, ci vediamo, ci sentiamo, buona giornata, buona serata, buonanotte, buon viaggio, buon weekend.*
+*Ciao, arrivederci, a dopo, a presto, ci vediamo, ci sentiamo, buona giornata, buona serata, buonanotte, buon viaggio, buon weekend* — пока, до свидания, до встречи позже, до скорого, увидимся, созвонимся, хорошего дня, хорошего вечера, спокойной ночи, счастливого пути, хороших выходных.
 
 ## 54. Город, улица и транспорт {#город-и-транспорт}
 
@@ -7292,7 +7279,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 |---|---|---|
 | Светофор | *il semaforo* | *Il semaforo è rosso / verde.* — Горит красный / зелёный. |
 | Жёлтый | *il giallo* | *Passare col giallo* — проехать на жёлтый. |
-| Загорелся зелёный | *È diventato verde.* / *È scattato il verde.* | |
+| Загорелся зелёный | *È diventato verde.* / *È scattato il verde.* | *scattare* — «сработать, включиться». |
 | Проехать на красный | *passare col rosso* | *È passato col rosso.* — Он проехал на красный. |
 | Пешеходный переход | *le strisce (pedonali)* | *Attraversa sulle strisce.* — Переходи по зебре. |
 | Уступи дорогу | *Dare la precedenza* | надпись на знаке. |
@@ -7432,7 +7419,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *essere una talpa* (крот) | плохо видеть, не замечать | *Senza occhiali sono una talpa.* — Без очков я слепой как крот. |
 | *fare il pesce in barile* (рыба в бочке) | прикидываться дурачком, не вмешиваться | *Quando si parla di soldi, fa il pesce in barile.* — Когда речь о деньгах, он делает вид, что ни при чём. |
 | *Qui casca l'asino.* (здесь падает осёл) | вот в чём загвоздка | *Il piano è bello, ma qui casca l'asino: chi paga?* — План хорош, но вот загвоздка: кто платит? |
-| *essere la pecora nera* | быть паршивой овцой | *Sono sempre stato la pecora nera della famiglia.* — Я всегда был белой вороной в семье. |
+| *essere la pecora nera* | быть паршивой овцой | *Sono sempre stato la pecora nera della famiglia.* — Я всегда был паршивой овцой в семье. |
 | *quattro gatti* (четыре кошки) | горстка людей | *Alla festa c'erano quattro gatti.* — На празднике было полтора человека. |
 
 ### Деньги, работа, время {level=B2}
@@ -7470,8 +7457,8 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 ### Как учить идиомы
 
 - Учите выражение **целиком, с глаголом**: *essere al verde*, *fare il ponte*, *prendere in giro qualcuno*.
-- На *In bocca al lupo!* отвечают *Crepi!* (или *Crepi il lupo!*), а не *Grazie*.
-- *Rompere le scatole* — вежливый вариант; грубые аналоги — в разделе о ругательствах.
+- На *In bocca al lupo!* по традиции отвечают *Crepi!* или *Crepi il lupo!* — «Пусть сдохнет волк!»; *Grazie* суеверные люди считают плохой приметой.
+- *Rompere le scatole* — смягчённый вариант; грубые аналоги — в разделе о ругательствах.
 
 ## 56. Сленг и сокращения {#сленг}
 
@@ -7483,9 +7470,8 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **fico** | то же |
 | **forte** | круто |
 | **bomba** | супер |
-| **fantastico** | супер |
 | **schifo** | отвратительно |
-| **che palle** | какая скука |
+| **che palle** [груб.] | как достало, какая тоска |
 | **rompere (le scatole)** | надоедать |
 | **tipo** | типа |
 | **boh** | не знаю |
@@ -7500,30 +7486,23 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 | Сокращение | Полная форма |
 |---|---|
-| *prof* | professore |
-| *uni* | università |
-| *bici* | bicicletta |
-| *moto* | motocicletta |
-| *foto* | fotografia |
-| *tele* | televisione |
-| *cell* | cellulare |
-| *ok* | okay |
-| *ps* | post scriptum |
-| *tvb* | ti voglio bene |
-| *cmq* | comunque |
-| *xké* | perché |
-| *x* | per |
-| *nn* | non |
-| *qlcs* | qualcosa |
-| *dp* | dopo |
+| *prof* | professore — преподаватель |
+| *uni* | università — университет |
+| *bici* | bicicletta — велосипед |
+| *moto* | motocicletta — мотоцикл |
+| *foto* | fotografia — фотография |
+| *tele* | televisione — телевизор |
+| *cell* | cellulare — мобильный |
+| *ok* | okay — хорошо |
+| *ps* | post scriptum — постскриптум |
 
 ### Английские заимствования {level=B2}
 
-*Il weekend, il computer, il mouse, il software, lo smartphone, il feedback, il budget, il meeting, cool, trendy, top, mood, il social, lo stream.*
+*Il weekend, il computer, il mouse, il software, lo smartphone, il feedback, il budget, il meeting, cool, trendy, top, il mood, i social, lo streaming* — выходные, компьютер, мышь, программы, смартфон, отзыв, бюджет, совещание, круто, модно, супер, настроение, соцсети, стриминг.
 
 ### В сообщениях {level=B2}
 
-Итальянцы используют голосовые сообщения (*vocale*), эмодзи, сокращения. *Ci sentiamo dopo. Ti scrivo dopo. Mi fai uno squillo?* — Позвони, пожалуйста (дай сигнал).
+Итальянцы используют голосовые сообщения (*il vocale*), эмодзи, сокращения. *Ci sentiamo dopo. Ti scrivo dopo.* — Созвонимся позже. Напишу позже. *Mi fai uno squillo?* — Наберёшь меня? (дай сигнал).
 
 ### Больше сленга и фразеологии {level=B2}
 
@@ -7532,7 +7511,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **in bocca al lupo** | ни пуха ни пера (ответ: *crepi!*) |
 | **non c'è problema** | без проблем |
 | **che figata** | круто |
-| **che palle** | какая скука |
+| **che palle** [груб.] | как достало, какая тоска |
 | **fare il figo** | выпендриваться |
 | **stare sulle scatole** | раздражать |
 | **rompere le scatole** | надоедать |
@@ -7541,7 +7520,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **costare un occhio della testa** | стоить целое состояние |
 | **prendere in giro** | дразнить |
 | **menare il can per l'aia** | ходить вокруг да около |
-| **andare a ruba** | разбирать как горячие пирожки |
+| **andare a ruba** | разлетаться как горячие пирожки |
 | **non vedo l'ora** | не терпится |
 | **fare le ore piccole** | ложиться очень поздно |
 | **avere un diavolo per capello** | быть вне себя |
@@ -7557,34 +7536,34 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 | Сокращение | Значение |
 |---|---|
-| *cmq* | comunque |
-| *xké* | perché |
-| *nn* | non |
-| *x* | per |
-| *qlcs* | qualcosa |
-| *tvb* | ti voglio bene |
-| *tvtb* | ti voglio tanto bene |
-| *tt* | tutto |
-| *dp* | dopo |
+| *cmq* | comunque — в любом случае, впрочем |
+| *xké* | perché — почему, потому что |
+| *nn* | non — не |
+| *x* | per — для |
+| *qlcs* | qualcosa — что-то |
+| *tvb* | ti voglio bene — люблю тебя (другу, родным) |
+| *tvtb* | ti voglio tanto bene — очень тебя люблю |
+| *tt* | tutto — всё |
+| *dp* | dopo — потом |
 
 ### Англицизмы в итальянском {level=B2}
 
 | Слово | Значение |
 |---|---|
 | *il weekend* | выходные |
-| *il computer, il mouse, lo smartphone* | |
+| *il computer, il mouse, lo smartphone* | компьютер, мышь, смартфон |
 | *il meeting* | собрание |
 | *il manager* | менеджер |
 | *il brand* | бренд |
 | *il feedback* | обратная связь |
-| *il lockdown* | карантин |
+| *il lockdown* | локдаун, карантин |
 | *il bar* | бар (кафе) |
 | *lo stress* | стресс |
 | *il look* | внешний вид |
 | *il film* | фильм |
 | *lo sport* | спорт |
 | *fare shopping* | ходить по магазинам |
-| *essere cool, trendy* | |
+| *essere cool, trendy* | быть крутым, модным |
 
 ## 57. Ругательства и их смягчённые варианты {#ругательства}
 
@@ -7617,15 +7596,15 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 
 | Грубо | Мягче |
 |---|---|
-| *cazzo!* | *cavolo! caspita!* |
-| *merda!* | *mer*… *accidenti!* |
-| *stronzo* | *stupido, scemo* |
-| *coglione* | *scemo, sciocco* |
-| *vaffanculo* | *vattene, va' al diavolo* |
+| *cazzo!* | *cavolo! caspita!* — чёрт! ого! |
+| *merda!* | *accidenti! mannaggia!* — чёрт! вот чёрт! |
+| *stronzo* | *stupido, scemo* — глупый, дурак |
+| *coglione* | *scemo, sciocco* — дурак, глупый |
+| *vaffanculo* | *vattene, va' al diavolo* — уходи, иди к чёрту |
 
 ### Богохульство {level=C1}
 
-В Италии допустимо кощунство в разговоре (*porco Dio, madonna*), но оно сильно оскорбляет религиозных людей. Мягкие варианты: *porca miseria, mamma mia, Madonna santa* (в смысле удивления).
+*La bestemmia* — ругательство с именем Бога (*porco Dio, dio cane* — «свинья Бог», «собака Бог»). В некоторых областях, например в Венето и Тоскане, его слышно часто, но оно сильно оскорбляет верующих, а в общественном месте за него полагается штраф. Мягкие восклицания: *porca miseria, mamma mia* — чёрт возьми, мамочки. *Madonna!* — «Боже!» — мягче, но верующим тоже неприятно.
 
 ### Когда можно {level=B2}
 
@@ -7636,33 +7615,33 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | Слово | Регистр | Пример |
 |---|---|---|
 | *cavolo* | мягкий | *Che cavolo fai?* — Что ты, чёрт возьми, делаешь? |
-| *caspita, accidenti* | мягкий | *Accidenti, che freddo!* |
-| *mannaggia* | мягкий | *Mannaggia, ho perso il treno!* |
-| *porca miseria* | средний | *Porca miseria, che casino!* |
-| *che schifo* | средний | *Che schifo questo posto!* |
-| *stupido, scemo* | мягкое оскорбление | *Sei scemo!* |
+| *caspita, accidenti* | мягкий | *Accidenti, che freddo!* — Чёрт, как холодно! |
+| *mannaggia* | мягкий | *Mannaggia, ho perso il treno!* — Вот чёрт, я опоздал на поезд! |
+| *porca miseria* | средний | *Porca miseria, che casino!* — Чёрт возьми, какой бардак! |
+| *che schifo* | средний | *Che schifo questo posto!* — Какое мерзкое место! |
+| *stupido, scemo* | мягкое оскорбление | *Sei scemo!* — Ты дурак! |
 | *stronzo* | грубое | не употреблять |
 | *vaffanculo* | очень грубое | не употреблять |
 
 ### Дружеские «оскорбления» {level=B2}
 
-Итальянцы нередко шутливо называют друг друга *scemo, matto, pazzo, sciocco, furbo* — между друзьями это нормально, но иностранцу лучше не пробовать.
+Итальянцы нередко шутливо называют друг друга *scemo, matto, pazzo, sciocco, furbo* (дурак, чокнутый, сумасшедший, глупыш, хитрец) — между друзьями это нормально, но иностранцу лучше не пробовать.
 
 ### Эвфемизмы {level=B2}
 
 | Грубо | Эвфемизм |
 |---|---|
-| *cazzo* | *cavolo, caspita, cacchio* |
-| *puttana* | *accidenti* |
-| *porco Dio* | *porca miseria, porco cane* |
-| *dio cane* | *madonna mia* |
+| *cazzo* | *cavolo, caspita, cacchio* — чёрт, блин |
+| *porca puttana* | *porca paletta, porca miseria* — чёрт побери |
+| *porco Dio* | *porco zio, porco cane* — чёрт побери |
+| *dio cane* | *zio cane* — чёрт побери |
 
 ### Что делать иностранцу
 
 1. **Понимать**, но не употреблять.
 2. Если вам сказали грубое слово — не отвечайте тем же; сохраняйте спокойствие.
-3. Смягчённые *caspita, accidenti, mannaggia, che peccato* — безопасны.
-4. Религиозные ругательства (*porco Dio, madonna*) оскорбительны для верующих и неприемлемы в публичной речи.
+3. Смягчённые *caspita, accidenti, mannaggia* — безопасны.
+4. Религиозные ругательства (*porco Dio, dio cane*) оскорбительны для верующих и неприемлемы в публичной речи.
 
 ## 58. Семья и родство — кто есть кто {#family}
 
@@ -7998,7 +7977,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | **Просто** | *solo che; semplicemente* — *Solo che non mi va.* — Просто мне не хочется. | — |
 | **Пусть** | *che* + congiuntivo — *Che entri pure.* — Пусть войдёт. | [раздел&nbsp;3](#конгиунтиво) |
 | **Раз** (поскольку) | *visto che; dato che; siccome* | [раздел&nbsp;29](#ma-però) |
-| **Разве** | *ma… non?; mica* — *Non sei mica arrabbiato?* — Ты разве не сердишься? | [раздел&nbsp;28](#короткие-слова) |
+| **Разве** | *ma non…?* — *Ma non eri a Roma?* — Разве ты был не в Риме? | [раздел&nbsp;28](#короткие-слова) |
 
 ### С–Я {#указатель-с-я}
 
@@ -8083,7 +8062,7 @@ Imperfetto заменяет: *condizionale* (*volevo*), *congiuntivo* (*se lo sa
 | *secondo me, forse* | *Forse viene.* — Может быть, он придёт. |
 | *quando, dopo che* | *Quando arrivi, chiama.* — Когда приедешь, позвони. |
 
-**Условия:** *se ho tempo, vengo* — реальное; *se avessi tempo, verrei* — воображаемое; *se avessi avuto tempo, sarei venuto* — упущенное.
+**Условия:** *se ho tempo, vengo* — если будет время, приду (реальное); *se avessi tempo, verrei* — если бы было время, я бы пришёл (воображаемое); *se avessi avuto tempo, sarei venuto* — если бы тогда было время, я бы пришёл (упущенное).
 
 Подробно — в [разделе&nbsp;3](#конгиунтиво), [разделе&nbsp;9](#выбор-наклонения) и [разделе&nbsp;11](#условные-предложения).
 
