@@ -26,7 +26,7 @@ DOMAIN = os.environ["REFERENCE_DOMAIN"]
 DESCRIPTION = os.environ["REFERENCE_DESCRIPTION"]
 BASE_URL = f"https://{DOMAIN}/"
 # Version of everything that affects looks and the index; names assets so a fresh page never mixes versions.
-ASSET_V = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in ("site.css", "reference.md", "scripts/build-site.py", "scripts/site_search.py", "build-site.sh", "reference.conf"))).hexdigest()[:8]
+ASSET_V = hashlib.sha1(b"".join((ROOT / f).read_bytes() for f in ("site.css", "winter.css", "winter.js", "reference.md", "scripts/build-site.py", "scripts/site_search.py", "build-site.sh", "reference.conf"))).hexdigest()[:8]
 
 
 def pandoc(md: str, lua: bool = False) -> str:
@@ -127,10 +127,12 @@ def document(title: str, body: str, css_class: str = "", seo: str = "") -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 {seo}<link rel="stylesheet" href="site.css?v={ASSET_V}">
+<link rel="stylesheet" href="winter.css?v={ASSET_V}">
 {HEAD}
 </head>
 <body class="{css_class}">
 {body}
+<script src="winter.js?v={ASSET_V}"></script>
 </body>
 </html>
 """

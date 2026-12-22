@@ -14,6 +14,7 @@ BUILT_DATE="$(TZ="$REFERENCE_TIMEZONE" date '+%d.%m.%Y')"
 rm -rf "$OUTDIR"
 mkdir -p "$OUTDIR"
 cp "$ROOT/site.css" "$OUTDIR/site.css"
+cp "$ROOT/winter.css" "$ROOT/winter.js" "$OUTDIR/"
 cp "$ROOT/$REFERENCE_BOOK.pdf" "$ROOT/$REFERENCE_BOOK.epub" "$OUTDIR/" 2>/dev/null || true
 cp "$ROOT/favicon.svg" "$OUTDIR/"
 cp "$ROOT/og-image.png" "$OUTDIR/" 2>/dev/null || true
