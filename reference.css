@@ -20,7 +20,7 @@ em { font-style: italic; }
 table { border-collapse: collapse; width: 100%; margin: 1.2mm 0 2.5mm; font-size: 8.3pt; table-layout: fixed; break-inside: avoid; }
 thead { background: #2d80b4; color: white; }
 th, td { border: .4pt solid #cbd4de; padding: 2.5pt 4pt; text-align: left; }
-th:first-child, td:first-child { width: 35%; font-weight: 700; }
+th:first-child, td:first-child { font-weight: 700; }
 tr { break-inside: avoid; }
 .participio-section { break-inside: avoid; }
 .comparison { break-inside: avoid; }
@@ -62,13 +62,6 @@ tbody tr:nth-child(even) { background: #fbfcfd; }
 
 .grammar-extension li { break-inside: avoid; }
 .grammar-extension .new-page { break-before: page; }
-.ordinal-table-heading + table th:first-child,
-.ordinal-table-heading + table td:first-child { width: 13%; }
-.ordinal-table-heading + table th:nth-child(2),
-.ordinal-table-heading + table td:nth-child(2) { width: 29%; }
-.ordinal-table-heading + table th:nth-child(3),
-.ordinal-table-heading + table td:nth-child(3) { width: 13%; }
-
 .ordinal-section { font-size: 8.5pt; line-height: 1.15; }
 .ordinal-section table { font-size: 8.1pt; }
 
